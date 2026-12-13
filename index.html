@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before You Go</title>
+<meta name="description" content="Before You Go — coming soon.">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1d1b18;
+    --muted: #6f685d;
+    --rule: #cfc6b6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --ink: #efe9dd;
+      --muted: #9a9284;
+      --rule: #3a362f;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    padding: clamp(1.5rem, 5vw, 4rem);
+  }
+  main {
+    align-self: center;
+    max-width: 40rem;
+  }
+  h1 {
+    font-size: clamp(3rem, 12vw, 7.5rem);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    margin: 0 0 1.5rem;
+  }
+  h1 em { font-style: italic; }
+  p {
+    font-size: clamp(1.05rem, 2.2vw, 1.3rem);
+    line-height: 1.5;
+    color: var(--muted);
+    margin: 0;
+    max-width: 28rem;
+  }
+  footer {
+    border-top: 1px solid var(--rule);
+    padding-top: 1rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.8rem;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+</style>
+</head>
+<body>
+  <main>
+    <h1>Before<br>you <em>go</em></h1>
+    <p>Something is on its way. Check back soon.</p>
+  </main>
+  <footer>
+    <span>beforeyougo.art</span>
+    <span>Coming soon</span>
+  </footer>
+</body>
+</html>
