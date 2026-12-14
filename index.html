@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Before You Go</title>
-<meta name="description" content="Before You Go — coming soon.">
+<meta name="description" content="Before you go, know the story. An experiment in using AI so you arrive knowing what you're looking at.">
 <style>
   :root {
     --bg: #f4efe6;
@@ -49,6 +49,15 @@
     margin: 0;
     max-width: 28rem;
   }
+  p { text-wrap: pretty; }
+  p strong { font-weight: 400; color: var(--ink); }
+  .start {
+    display: inline-block; margin-top: 1.75rem;
+    font-size: clamp(1.15rem, 2.6vw, 1.45rem);
+    color: var(--ink); text-decoration: none;
+    border-bottom: 1px solid var(--ink); padding-bottom: 0.2rem;
+  }
+  .start:hover { color: var(--muted); border-color: var(--muted); }
   footer {
     border-top: 1px solid var(--rule);
     padding-top: 1rem;
@@ -65,11 +74,12 @@
 <body>
   <main>
     <h1>Before<br>you <em>go</em></h1>
-    <p>Something is on its way. Check back soon.</p>
+    <p><strong>Before you go, know the story.</strong> An experiment in using AI so you arrive knowing what you're looking at.</p>
+    <a class="start" href="/florence/">Start with Florence <span aria-hidden="true">&rarr;</span></a>
   </main>
   <footer>
     <span>beforeyougo.art</span>
-    <span>Coming soon</span>
+    <span>An experiment</span>
   </footer>
 </body>
 </html>
