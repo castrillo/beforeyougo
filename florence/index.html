@@ -142,6 +142,13 @@
   }
   figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
   .entry p:last-child { margin-bottom: 0; }
+  .closer {
+    display: block; margin-top: 1.25rem; padding: 0.8rem 1rem;
+    border: 1px solid var(--accent); border-radius: 0.5rem;
+    color: var(--accent); text-decoration: none; font-size: 1.15rem; line-height: 1.3;
+  }
+  .closer::after { content: " \2192"; }
+  .closer:hover { background: var(--accent); color: var(--bg); }
   .back { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
 
   /* Sources and footer */
@@ -287,6 +294,7 @@
         <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Florence_Duomo_from_Michelangelo_hill.jpg">Petar Milošević</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</figcaption>
       </figure>
       <p>The dome of the cathedral has eight sides, a white marble rib at each corner and a marble lantern on top. It spans about 44 meters. Large vaults of the time were built over a temporary timber frame, and Tuscany did not have timber enough for one this size. Filippo Brunelleschi, a goldsmith by training, built two brick shells, one inside the other, with nothing holding them up from below. He laid the bricks in a herringbone pattern, so each new course locked into the one before. It took more than four million bricks. The wool merchants' guild ran the cathedral works and announced the competition for the dome in 1418. The pope consecrated the cathedral on March 25, 1436.</p>
+      <a class="closer" href="dome/">Look closer at the dome</a>
       <a class="back" href="#timeline">Back to the timeline</a>
     </article>
 
