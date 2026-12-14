@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Look closer: Brunelleschi's dome · Florence · Before You Go</title>
-<meta name="description" content="A closer look at Brunelleschi's dome in Florence, starting with the Last Judgment painted inside it.">
+<meta name="description" content="A closer look at Brunelleschi's dome in Florence: the Last Judgment painted inside it, the windows of the drum and the marble walls outside.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -211,6 +211,43 @@
     .key-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 1.25rem; align-items: center; }
     .rings { margin-top: 0; }
   }
+  .marked { position: relative; display: block; background: var(--bg); min-height: 8rem; }
+  .marked img { display: block; width: 100%; height: auto; }
+  .marked .m {
+    position: absolute; transform: translate(-50%, -50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg); border: 1.5px solid var(--bg);
+    display: grid; place-items: center;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .marked.plain .m { display: none; }
+  .key figcaption { margin-top: 0.6rem; }
+  .toggle {
+    font: inherit; font-size: 0.85rem; color: var(--muted); background: none; cursor: pointer;
+    border: 1px solid var(--rule); border-radius: 0.4rem; padding: 0.3rem 0.7rem; margin-top: 0.75rem;
+  }
+  .toggle:hover { color: var(--accent); border-color: var(--accent); }
+  @media (min-width: 40rem) {
+    .marked .m { width: 1.75rem; height: 1.75rem; font-size: 0.85rem; }
+    .rings.two { columns: 2; column-gap: 1.5rem; }
+    .rings.two li { break-inside: avoid; }
+  }
+  .rings { list-style: none; margin: 1rem 0 0; padding: 0; counter-reset: ring; }
+  .rings li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; }
+  .rings li::before {
+    counter-increment: ring; content: counter(ring);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.05rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .rings li.c::before { counter-increment: none; content: ""; border-radius: 0.2rem; opacity: 0.45; }
+  .rings b { font-weight: 600; }
+  .rings span { color: var(--muted); }
+  @media (min-width: 40rem) {
+    .key { padding: 1.25rem 1.4rem 1.4rem; }
+    .key-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 1.25rem; align-items: center; }
+    .rings { margin-top: 0; }
+  }
 </style>
 </head>
 <body>
@@ -224,10 +261,11 @@
   <div class="hero">
     <div class="mono crumb"><a href="/florence/#dome">Florence</a> · Look closer</div>
     <h1>Brunelleschi's dome</h1>
-    <p class="lede">Look up and you see a duke's painting. The colored windows around its base are older by more than a century, and they are the wool merchants' own.</p>
+    <p class="lede">Look up and you see a duke's painting. The colored windows around its base are older by more than a century, and they are the wool merchants' own. Outside, the marble walls took six centuries to finish.</p>
     <nav class="jump" aria-label="On this page">
       <a href="#last-judgment">The Last Judgment</a>
       <a href="#windows">The windows of the drum</a>
+      <a href="#marble">The marble walls</a>
     </nav>
   </div>
 
@@ -422,6 +460,70 @@
       <p class="explore">Explore: <a href="https://www.duomofirenze.it/en/cupola-vetrate-cori/">the cathedral's page on its stained glass</a> · <a href="https://scholarshare.temple.edu/items/8bf299b3-8e13-4628-b15d-bf2b3e1d74ab">a study of the eight windows as one program</a></p>
       <div class="ends">
         <a class="back" href="#last-judgment">Previous: The Last Judgment</a>
+        <a class="back" href="#marble">Next: The marble walls</a>
+      </div>
+    </article>
+
+  </section>
+
+  <section id="outside">
+    <div class="mono">Outside the cathedral</div>
+    <h2>The walls under the dome</h2>
+
+    <article class="entry" id="marble">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>The marble walls</h3>
+          <p class="meta mono">1296 to 1887 · White marble, green serpentine, red limestone · The outside of the cathedral, all the way around</p>
+        </div>
+      </div>
+
+      <p><strong>What you're looking at.</strong> A coat of colored stone over a plain building. The slabs are cut flat and fitted into rectangles, bands and frames. Nothing is carved deep, so the wall reads like a drawing. There are three colors. The white is marble from Carrara, on the Tuscan coast. The green comes from hills near Prato, a few miles from Florence. The pink is a red limestone from other Tuscan quarries. Only the white is true marble, though everyone calls all three marble. Walk along the south side, from the bell tower toward the dome, and the pattern changes. The first stretch is tight, with narrow windows set close together. It dates from the first decades of building, around 1300. Farther on, the panels widen. That part dates from the 1350s and 60s, when the plan was enlarged. Then the surprise: the front, which looks oldest, is the newest part. It was finished in 1887.</p>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>The south side, from the square</h4>
+        <p class="note">The bell tower is on the left. The dome is out of the picture to the right. The oldest part of the wall is the far end, next to the tower.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Lato_Sud_1.jpg?width=1200" alt="The south side of Florence cathedral in sunlight, with the bell tower at the left: white walls ruled with green and pink bands, marked with numbers 1 to 7">
+            <span class="m" style="left: 61%; top: 56%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 56%; top: 71%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 71%; top: 66%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 38%; top: 57%;" aria-hidden="true">4</span>
+            <span class="m" style="left: 65%; top: 38%;" aria-hidden="true">5</span>
+            <span class="m" style="left: 62%; top: 22%;" aria-hidden="true">6</span>
+            <span class="m" style="left: 21%; top: 35%;" aria-hidden="true">7</span>
+          </div>
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Lato_Sud_1.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>White.</b> <span>Carrara marble. The ground of the whole design.</span></div></li>
+          <li><div><b>Green.</b> <span>Serpentine from Prato. The dark lines and frames.</span></div></li>
+          <li><div><b>Pink.</b> <span>Red limestone. The accents.</span></div></li>
+          <li><div><b>The oldest stretch.</b> <span>Tight pattern, narrow windows. Around 1300.</span></div></li>
+          <li><div><b>The later stretch.</b> <span>Wider panels, one tall window each. 1350s and 60s.</span></div></li>
+          <li><div><b>The band at the top.</b> <span>Dark green with white squares, borrowed from the Baptistery.</span></div></li>
+          <li><div><b>The bell tower.</b> <span>The same three stones. Begun in 1334.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>Why it's artistically significant.</strong> The colors are a Florentine uniform. The Baptistery, the eight-sided church across the square, wore white and green long before the cathedral was begun. The bell tower, started by the painter Giotto in 1334, added pink. The cathedral's walls follow both. So three buildings from three different centuries read as one set. It is also a different idea of a great church. Builders in northern Europe showed off the stone skeleton. Florence kept the wall flat and let color do the work.</p>
+
+      <p><strong>Why it matters for the story.</strong> The city of merchants began this church in 1296 and gave it a marble front. That front was never finished. Then came the prince. In 1587 Grand Duke Francesco I de' Medici, the same duke who had the dome's Last Judgment finished, ordered the old front taken down as out of date. His court architect designed a modern one. It was never built. For nearly 300 years the cathedral's face was bare masonry, dressed up now and then with temporary fronts for celebrations. The front you see was designed by Emilio De Fabris, a Florentine architect. His design was chosen in 1871 and unveiled in 1887, four years after his death. By then the dukes were gone and Florence belonged to a united Italy. He copied the medieval walls so closely that most visitors never notice.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The corner by the bell tower, where the 1887 front meets the medieval side</li>
+        <li>The first windows on the south side. Some are blind: a stone frame with solid wall behind</li>
+        <li>The dark green band along the top of the side walls. Turn around and find the same band on the Baptistery</li>
+        <li>The base of the dome from the southeast. One side has a white marble gallery, built in 1515. The story goes that Michelangelo compared it to a cricket cage, and work stopped</li>
+      </ul>
+
+      <p class="explore">Explore: the Opera del Duomo Museum, behind the cathedral, has a full-size model of the lost medieval front with its original statues · <a href="https://duomo.firenze.it/en/opera-magazine/post/11202/facade-stories">the cathedral's account of the old front</a> · <a href="https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Lato_Sud_1.jpg">the photo at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#windows">Previous: The windows of the drum</a>
         <a class="back" href="/florence/#dome">Back to Florence</a>
       </div>
     </article>
@@ -438,6 +540,10 @@
       <li><a href="https://duomo.firenze.it/en/151/art/scroll">Opera di Santa Maria del Fiore: Art</a></li>
       <li><a href="https://duomo.firenze.it/en/opera-magazine/post/11558/the-clock-painted-by-paolo-uccello-for-the-cathedral-of-florence">Opera Magazine: The clock painted by Paolo Uccello</a></li>
       <li><a href="https://home.ubalt.edu/NTYGFIT/ai_03_illuminating_love/ai_03_see/cathedrals/cathedral_glass_6.htm">Stained Glass: The Renaissance City, Florence</a></li>
+      <li><a href="https://duomo.firenze.it/en/opera-magazine/post/11202/facade-stories">Opera Magazine: Facade stories</a></li>
+      <li><a href="https://it.wikipedia.org/wiki/Cattedrale_di_Santa_Maria_del_Fiore">Wikipedia (Italian): Cattedrale di Santa Maria del Fiore</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Florence_Cathedral">Wikipedia: Florence Cathedral</a></li>
+      <li><a href="https://geologywriter.com/tag/florence/">David B. Williams: The Stones of Florence</a></li>
     </ul>
   </section>
 
@@ -447,5 +553,16 @@
   </footer>
 
 </div>
+<script>
+  document.querySelectorAll('.key').forEach(function (k) {
+    var b = k.querySelector('.toggle'), m = k.querySelector('.marked');
+    if (!b || !m) return;
+    b.addEventListener('click', function () {
+      var off = m.classList.toggle('plain');
+      b.textContent = off ? 'Show the numbers' : 'Hide the numbers';
+      b.setAttribute('aria-pressed', off ? 'true' : 'false');
+    });
+  });
+</script>
 </body>
 </html>
