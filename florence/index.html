@@ -80,6 +80,9 @@
   p { margin: 0 0 1.1em; text-wrap: pretty; }
   .note { color: var(--muted); font-size: 1rem; }
 
+  .listen { margin: 0 0 1.75rem; padding: 0.9rem 1rem 1rem; background: var(--card); border-radius: 0.5rem; }
+  .listen audio { display: block; width: 100%; margin-top: 0.6rem; }
+
   /* Timeline */
   .timeline { list-style: none; margin: 0; padding: 0; position: relative; }
   .timeline::before {
@@ -177,8 +180,14 @@
   </div>
 
   <section id="overview">
-    <div class="mono">Three-minute read</div>
+    <div class="mono">Read or listen</div>
     <h2>The story</h2>
+    <div class="listen">
+      <div class="mono" id="listen-label">Listen · 3 min</div>
+      <audio controls preload="metadata" src="story.mp3" aria-labelledby="listen-label">
+        <a href="story.mp3">Download the audio (MP3)</a>
+      </audio>
+    </div>
     <p>Picture a town hall built like a fortress: rough stone, small windows, battlements and a tower. Now picture who it was built to protect. A handful of merchants and craftsmen, chosen for two months at a time, moved in and governed the city from inside its walls. This was Florence around 1300, one of the richest cities in Europe, grown wealthy on wool cloth and banking. Its guilds had just passed a law shutting the old noble families out of power. No king, no duke, no great family was going to run this city.</p>
     <p>The guilds spent their money where everyone could see it. The wool merchants took charge of the cathedral, which had an opening in its roof more than forty meters across and no known way to close it. A goldsmith named Filippo Brunelleschi said he could build the dome without the wooden frame every builder relied on. He got the job.</p>
     <p>While the dome went up, one family was learning to run the republic without seeming to. The Medici were bankers. Their rivals locked Cosimo de' Medici in the tower of the town hall and sent him into exile. A year later, in 1434, Cosimo was back, and for thirty years Cosimo the banker ran Florence without any title, by making sure the right names came up for the council. His grandson Lorenzo did the same. Lorenzo's enemies came for him at Mass in the cathedral, under Brunelleschi's dome. They killed his brother. Lorenzo got away. In those same years a painter named Sandro Botticelli filled a panel three meters wide with pagan gods for a Medici house, and people still argue about what it means.</p>
