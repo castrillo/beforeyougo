@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Look closer: Brunelleschi's dome · Florence · Before You Go</title>
+<meta name="description" content="A closer look at Brunelleschi's dome in Florence, starting with the Last Judgment painted inside it.">
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1d1b18;
+    --muted: #6f685d;
+    --rule: #cfc6b6;
+    --accent: #9c3d22;
+    --card: #ece5d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --ink: #efe9dd;
+      --muted: #9a9284;
+      --rule: #3a362f;
+      --accent: #e08a66;
+      --card: #201d19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .mono {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-color: var(--accent); }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Top bar */
+  .top {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--rule);
+  }
+  .top a { text-decoration: none; }
+  .brand { font-style: italic; font-size: 1.05rem; }
+
+  /* Hero */
+  .hero { padding: clamp(2.5rem, 9vw, 5rem) 0 clamp(2rem, 6vw, 3.5rem); }
+  h1 {
+    font-size: clamp(3.5rem, 17vw, 7.5rem);
+    font-weight: 400; line-height: 0.95; letter-spacing: -0.02em;
+    margin: 0.5rem 0 1.75rem;
+  }
+  .lede {
+    font-size: clamp(1.3rem, 4.6vw, 1.7rem);
+    line-height: 1.35; margin: 0; text-wrap: pretty;
+  }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 2rem; }
+  .jump a { text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem; }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Sections */
+  section { padding: clamp(2rem, 7vw, 3.5rem) 0; border-top: 1px solid var(--rule); }
+  h2 {
+    font-size: clamp(1.7rem, 6vw, 2.3rem);
+    font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
+    margin: 0.35rem 0 1.5rem;
+  }
+  p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .note { color: var(--muted); font-size: 1rem; }
+
+  /* Top 5 entries */
+  .entry { padding: 2.25rem 0; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+  .entry:first-of-type { border-top: none; padding-top: 0; }
+  .entry:last-of-type { padding-bottom: 0; }
+  .entry-head { display: grid; grid-template-columns: auto 1fr; gap: 0.9rem; align-items: start; margin-bottom: 1.1rem; }
+  .num {
+    width: 2.4rem; height: 2.4rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.1rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1rem; font-weight: 600;
+  }
+  h3 { font-size: clamp(1.45rem, 5.4vw, 1.9rem); font-weight: 400; line-height: 1.15; margin: 0 0 0.35rem; }
+  .meta { margin: 0; line-height: 1.5; }
+  figure { margin: 0 0 1.1rem; }
+  .frame { background: var(--card); min-height: 8rem; }
+  figure img {
+    display: block; margin: 0 auto;
+    max-width: 100%; max-height: 85vh; width: auto; height: auto;
+  }
+  figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
+  .entry p:last-child { margin-bottom: 0; }
+  .back { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
+
+  /* Sources and footer */
+  .sources { font-size: 0.95rem; color: var(--muted); padding-left: 1.1rem; margin: 0; }
+  .sources li { margin-bottom: 0.4rem; }
+  footer {
+    border-top: 1px solid var(--rule); padding: 1.25rem 0 2.5rem;
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  footer a { text-decoration: none; }
+
+  /* Look-closer page */
+  h1 { font-size: clamp(2.6rem, 11.5vw, 5rem); line-height: 1; }
+  .crumb a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .crumb a:hover { color: var(--accent); border-color: var(--accent); }
+  .entry p strong { font-weight: 600; }
+  .focus { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  .focus li { padding: 0.45rem 0 0.45rem 1.4rem; border-top: 1px solid var(--rule); position: relative; font-size: 1.05rem; line-height: 1.45; }
+  .focus li:last-child { border-bottom: 1px solid var(--rule); }
+  .focus li::before { content: ""; position: absolute; left: 0.2rem; top: 1rem; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+  .label { margin: 1.6rem 0 0.6rem; }
+  .explore { font-size: 0.95rem; color: var(--muted); }
+
+  /* Reading key */
+  .key { margin: 1.75rem 0; padding: 1.1rem 1rem 1.2rem; background: var(--card); border-radius: 0.5rem; }
+  .key h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.4rem; line-height: 1.2; }
+  .key .note { margin: 0 0 0.9rem; }
+  .key svg { display: block; width: 100%; max-width: 24rem; height: auto; margin: 0 auto; }
+  .key svg text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 17px; fill: var(--muted); }
+  .key svg .ring { fill: none; stroke: var(--muted); stroke-width: 1; }
+  .key svg .edge { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+  .key svg .christ { fill: var(--accent); opacity: 0.28; }
+  .key svg .christ-t { fill: var(--ink); font-size: 18px; }
+  .key svg .n circle { fill: var(--accent); }
+  .key svg .n text { fill: var(--bg); font-size: 14px; font-weight: 600; }
+  .rings { list-style: none; margin: 1rem 0 0; padding: 0; counter-reset: ring; }
+  .rings li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; }
+  .rings li::before {
+    counter-increment: ring; content: counter(ring);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.05rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .rings li.c::before { counter-increment: none; content: ""; border-radius: 0.2rem; opacity: 0.45; }
+  .rings b { font-weight: 600; }
+  .rings span { color: var(--muted); }
+  @media (min-width: 40rem) {
+    .key { padding: 1.25rem 1.4rem 1.4rem; }
+    .key-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 1.25rem; align-items: center; }
+    .rings { margin-top: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="/">Before you go</a>
+    <span class="mono">Look closer</span>
+  </header>
+
+  <div class="hero">
+    <div class="mono crumb"><a href="/florence/#dome">Florence</a> · Look closer</div>
+    <h1>Brunelleschi's dome</h1>
+    <p class="lede">The wool merchants built the dome and left the inside plain. More than a century later, a duke had it painted.</p>
+  </div>
+
+  <section id="inside">
+    <div class="mono">Inside the dome</div>
+    <h2>What to look for</h2>
+
+    <article class="entry" id="last-judgment">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>Giorgio Vasari and Federico Zuccari, The Last Judgment</h3>
+          <p class="meta mono">1572 to 1579 · Fresco and paint on dry plaster · The inside of the dome</p>
+        </div>
+      </div>
+      <figure>
+        <div class="frame"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg?width=900" alt="The painted inside of the dome of Florence cathedral, seen from below: rings of figures rising to the opening of the lantern"></div>
+        <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg">Livioandronico2013</a>, via Wikimedia Commons</figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> The end of the world, painted across the whole inside of the dome. The cathedral works office puts it at about 3,600 square meters and more than 700 figures. It looks like chaos, but it is one pattern repeated. The dome has eight sides, and each side is stacked in bands. At the top, around the opening of the lantern, sit the 24 elders from the Book of Revelation. Below them come angels carrying the tools of Christ's crucifixion, then crowds of saints, then figures standing for the virtues. At the bottom is hell, in seven regions, one for each deadly sin. The eighth side breaks the pattern. It is the east side, behind the altar, and in place of hell it has Christ as judge, in white, arms open. The painters were Giorgio Vasari, court artist to the Medici and author of the first history of Italian art, and Federico Zuccari, who finished the job after Vasari died.</p>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>The dome from below</h4>
+        <p class="note">Stand under the center and look straight up. Every side but one repeats the same five bands.</p>
+        <div class="key-grid">
+          <svg viewBox="0 0 460 480" role="img" aria-labelledby="key-title key-desc">
+            <title id="key-title">Plan of the Last Judgment as seen from below</title>
+            <desc id="key-desc">An octagon divided into eight sides and five rings around the lantern opening. The side toward the altar is highlighted and holds Christ the judge. The rings are numbered 1 to 5 from the center outward.</desc>
+            <polygon class="christ" points="153.5,55.2 306.5,55.2 268.3,147.6 191.7,147.6"/>
+            <polygon class="edge" points="414.8,163.5 306.5,55.2 153.5,55.2 45.2,163.5 45.2,316.5 153.5,424.8 306.5,424.8 414.8,316.5"/>
+            <polyline class="ring" points="294.3,84.8 385.2,175.7 385.2,304.3 294.3,395.2 165.7,395.2 74.8,304.3 74.8,175.7 165.7,84.8"/>
+            <polyline class="ring" points="282,114.3 355.7,188 355.7,292 282,365.7 178,365.7 104.3,292 104.3,188 178,114.3"/>
+            <polygon class="ring" points="322.4,201.7 268.3,147.6 191.7,147.6 137.6,201.7 137.6,278.3 191.7,332.4 268.3,332.4 322.4,278.3"/>
+            <polygon class="ring" points="289.1,215.5 254.5,180.9 205.5,180.9 170.9,215.5 170.9,264.5 205.5,299.1 254.5,299.1 289.1,264.5"/>
+            <polygon class="edge" points="259.6,227.8 242.2,210.4 217.8,210.4 200.4,227.8 200.4,252.2 217.8,269.6 242.2,269.6 259.6,252.2"/>
+            <g class="ring">
+              <line x1="259.6" y1="227.8" x2="414.8" y2="163.5"/>
+              <line x1="242.2" y1="210.4" x2="306.5" y2="55.2"/>
+              <line x1="217.8" y1="210.4" x2="153.5" y2="55.2"/>
+              <line x1="200.4" y1="227.8" x2="45.2" y2="163.5"/>
+              <line x1="200.4" y1="252.2" x2="45.2" y2="316.5"/>
+              <line x1="217.8" y1="269.6" x2="153.5" y2="424.8"/>
+              <line x1="242.2" y1="269.6" x2="306.5" y2="424.8"/>
+              <line x1="259.6" y1="252.2" x2="414.8" y2="316.5"/>
+            </g>
+            <text class="christ-t" x="230" y="110" text-anchor="middle">Christ</text>
+            <g class="n" text-anchor="middle">
+              <circle cx="274.4" cy="240" r="11.5"/><text x="274.4" y="245">1</text>
+              <circle cx="305.8" cy="240" r="11.5"/><text x="305.8" y="245">2</text>
+              <circle cx="339" cy="240" r="11.5"/><text x="339" y="245">3</text>
+              <circle cx="370.5" cy="240" r="11.5"/><text x="370.5" y="245">4</text>
+              <circle cx="400" cy="240" r="11.5"/><text x="400" y="245">5</text>
+            </g>
+            <text x="230" y="38" text-anchor="middle">Altar side (east)</text>
+            <text x="230" y="456" text-anchor="middle">Nave side: you enter here</text>
+          </svg>
+          <ol class="rings">
+            <li><div><b>The 24 elders.</b> <span>Around the lantern opening. The part Vasari painted.</span></div></li>
+            <li><div><b>Angels.</b> <span>Each group carries a tool of the crucifixion.</span></div></li>
+            <li><div><b>Saints and the saved.</b> <span>Apostles, popes, kings, martyrs.</span></div></li>
+            <li><div><b>Virtues.</b> <span>Shown as figures, with gifts of the Holy Spirit and beatitudes.</span></div></li>
+            <li><div><b>Sins and hell.</b> <span>One deadly sin on each side.</span></div></li>
+            <li class="c"><div><b>Christ the judge.</b> <span>With Mary and John the Baptist. This side has no hell.</span></div></li>
+          </ol>
+        </div>
+      </div>
+
+      <p><strong>Why it's artistically significant.</strong> It is an old Florentine design at five times the scale. The layout of eight segments cut into horizontal bands copies the mosaic ceiling of the Baptistery, across the square. It is also two paintings in one. Vasari finished only the top ring and part of the next, in true fresco, with the color worked into wet plaster. Zuccari painted most of the rest on dry plaster, which is faster, and changed the figures, costumes and colors as he went. Florence did not thank him. The unveiling in 1579 met with scorn, and a local poet mocked the painting in verse. As late as the 20th century a leading critic proposed whitewashing the lot.</p>
+
+      <p><strong>Why it matters for the story.</strong> The wool merchants' guild built this dome and left the inside plain. For more than 130 years it stayed that way. Then came the prince. Cosimo I de' Medici, by then Grand Duke of Tuscany, decided in 1568 to have it painted. He and Vasari both died in 1574, and his son Francesco I brought in Zuccari to finish. So the guild's great public work became the duke's ceiling. Zuccari even painted the Medici into it: Cosimo and Francesco appear among the saved, alongside Vasari and Zuccari himself. The grumbling at the unveiling was the old republic's last habit, arguing in public about its cathedral.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>Christ in white on the east side, the one segment with no hell</li>
+        <li>The ring of elders at the very top, the only part that is all Vasari's</li>
+        <li>The devils at the base, which you pass at arm's length if you climb the dome</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://duomo.firenze.it/it/scopri/cattedrale-di-santa-maria-del-fiore/9152/giorgio-vasari-e-federico-zuccari-giudizio-universale">the cathedral's own page on the painting</a> (in Italian) · <a href="https://commons.wikimedia.org/wiki/File:Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg">the photo at full size</a></p>
+      <a class="back" href="/florence/#dome">Back to Florence</a>
+    </article>
+  </section>
+
+  <section id="sources">
+    <div class="mono">Where the facts come from</div>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://duomo.firenze.it/it/scopri/cattedrale-di-santa-maria-del-fiore/9152/giorgio-vasari-e-federico-zuccari-giudizio-universale">Opera di Santa Maria del Fiore: Giorgio Vasari e Federico Zuccari, Giudizio Universale</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/The_Last_Judgement_(Vasari_and_Zuccari)">Wikipedia: The Last Judgement (Vasari and Zuccari)</a></li>
+    </ul>
+  </section>
+
+  <footer class="mono">
+    <a href="/">beforeyougo.art</a>
+    <a href="/florence/">Florence</a>
+  </footer>
+
+</div>
+</body>
+</html>
