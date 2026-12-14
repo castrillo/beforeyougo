@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Look closer: Botticelli, Two Venuses · Florence · Before You Go</title>
+<meta name="description" content="A closer look at Botticelli's Primavera and The Birth of Venus in the Uffizi, Florence: who the figures are and how to read them.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1d1b18;
+    --muted: #6f685d;
+    --rule: #cfc6b6;
+    --accent: #9c3d22;
+    --card: #ece5d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --ink: #efe9dd;
+      --muted: #9a9284;
+      --rule: #3a362f;
+      --accent: #e08a66;
+      --card: #201d19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .mono {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-color: var(--accent); }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Top bar */
+  .top {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--rule);
+  }
+  .top a { text-decoration: none; }
+  .brand { font-style: italic; font-size: 1.05rem; }
+
+  /* Hero */
+  .hero { padding: clamp(2.5rem, 9vw, 5rem) 0 clamp(2rem, 6vw, 3.5rem); }
+  h1 {
+    font-size: clamp(3.5rem, 17vw, 7.5rem);
+    font-weight: 400; line-height: 0.95; letter-spacing: -0.02em;
+    margin: 0.5rem 0 1.75rem;
+  }
+  .lede {
+    font-size: clamp(1.3rem, 4.6vw, 1.7rem);
+    line-height: 1.35; margin: 0; text-wrap: pretty;
+  }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 2rem; }
+  .jump a { text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem; }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Sections */
+  section { padding: clamp(2rem, 7vw, 3.5rem) 0; border-top: 1px solid var(--rule); }
+  h2 {
+    font-size: clamp(1.7rem, 6vw, 2.3rem);
+    font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
+    margin: 0.35rem 0 1.5rem;
+  }
+  p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .note { color: var(--muted); font-size: 1rem; }
+
+  /* Top 5 entries */
+  .entry { padding: 2.25rem 0; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+  .entry:first-of-type { border-top: none; padding-top: 0; }
+  .entry:last-of-type { padding-bottom: 0; }
+  .entry-head { display: grid; grid-template-columns: auto 1fr; gap: 0.9rem; align-items: start; margin-bottom: 1.1rem; }
+  .num {
+    width: 2.4rem; height: 2.4rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.1rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1rem; font-weight: 600;
+  }
+  h3 { font-size: clamp(1.45rem, 5.4vw, 1.9rem); font-weight: 400; line-height: 1.15; margin: 0 0 0.35rem; }
+  .meta { margin: 0; line-height: 1.5; }
+  figure { margin: 0 0 1.1rem; }
+  .frame { background: var(--card); min-height: 8rem; }
+  figure img {
+    display: block; margin: 0 auto;
+    max-width: 100%; max-height: 85vh; width: auto; height: auto;
+  }
+  figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
+  .entry p:last-child { margin-bottom: 0; }
+  .back { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
+
+  /* Sources and footer */
+  .sources { font-size: 0.95rem; color: var(--muted); padding-left: 1.1rem; margin: 0; }
+  .sources li { margin-bottom: 0.4rem; }
+  footer {
+    border-top: 1px solid var(--rule); padding: 1.25rem 0 2.5rem;
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  footer a { text-decoration: none; }
+
+  /* Look-closer page */
+  h1 { font-size: clamp(2.6rem, 11.5vw, 5rem); line-height: 1; }
+  .crumb a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .crumb a:hover { color: var(--accent); border-color: var(--accent); }
+  .entry p strong { font-weight: 600; }
+  .focus { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  .focus li { padding: 0.45rem 0 0.45rem 1.4rem; border-top: 1px solid var(--rule); position: relative; font-size: 1.05rem; line-height: 1.45; }
+  .focus li:last-child { border-bottom: 1px solid var(--rule); }
+  .focus li::before { content: ""; position: absolute; left: 0.2rem; top: 1rem; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+  .label { margin: 1.6rem 0 0.6rem; }
+  .explore { font-size: 0.95rem; color: var(--muted); }
+
+  /* Reading key */
+  .key { margin: 1.75rem 0; padding: 1.1rem 1rem 1.2rem; background: var(--card); border-radius: 0.5rem; }
+  .key h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.4rem; line-height: 1.2; }
+  .key .note { margin: 0 0 0.9rem; }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 1.5rem; }
+  .jump a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .jump a:hover { color: var(--accent); border-color: var(--accent); }
+  .marked { position: relative; display: block; background: var(--bg); min-height: 8rem; }
+  .marked img { display: block; width: 100%; height: auto; }
+  .marked .m {
+    position: absolute; transform: translate(-50%, -50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg); border: 1.5px solid var(--bg);
+    display: grid; place-items: center;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .marked.plain .m { display: none; }
+  .key figcaption { margin-top: 0.6rem; }
+  .toggle {
+    font: inherit; font-size: 0.85rem; color: var(--muted); background: none; cursor: pointer;
+    border: 1px solid var(--rule); border-radius: 0.4rem; padding: 0.3rem 0.7rem; margin-top: 0.75rem;
+  }
+  .toggle:hover { color: var(--accent); border-color: var(--accent); }
+  @media (min-width: 40rem) {
+    .marked .m { width: 1.75rem; height: 1.75rem; font-size: 0.85rem; }
+    .rings.two { columns: 2; column-gap: 1.5rem; }
+    .rings.two li { break-inside: avoid; }
+  }
+  .rings { list-style: none; margin: 1rem 0 0; padding: 0; counter-reset: ring; }
+  .rings li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; }
+  .rings li::before {
+    counter-increment: ring; content: counter(ring);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.05rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .rings li.c::before { counter-increment: none; content: ""; border-radius: 0.2rem; opacity: 0.45; }
+  .rings b { font-weight: 600; }
+  .rings span { color: var(--muted); }
+  @media (min-width: 40rem) {
+    .key { padding: 1.25rem 1.4rem 1.4rem; }
+    .key-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 1.25rem; align-items: center; }
+    .rings { margin-top: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="/">Before you go</a>
+    <span class="mono">Look closer</span>
+  </header>
+
+  <div class="hero">
+    <div class="mono crumb"><a href="/florence/#primavera">Florence</a> · Look closer</div>
+    <h1>Two Venuses</h1>
+    <p class="lede">Two paintings a few years apart, with the same goddess at the center and the same wind blowing in.</p>
+    <nav class="jump mono" aria-label="On this page">
+      <a href="#primavera">Primavera</a>
+      <a href="#birth-of-venus">The Birth of Venus</a>
+    </nav>
+  </div>
+
+  <section id="painting">
+    <div class="mono">In the Uffizi Gallery</div>
+    <h2>How to read them</h2>
+
+    <article class="entry" id="primavera">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>Sandro Botticelli, Primavera</h3>
+          <p class="meta mono">About 1480 · Tempera on wood, 207 × 319 cm · Uffizi Gallery</p>
+        </div>
+      </div>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>Nine figures, right to left</h4>
+        <p class="note">Start at the right edge and follow the numbers across.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli-primavera.jpg?width=1200" alt="Botticelli's Primavera, the whole panel: nine figures in a grove of orange trees, marked with numbers 1 to 7 from right to left">
+            <span class="m" style="left: 93%; top: 42%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 81%; top: 88%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 68%; top: 88%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 51%; top: 86%;" aria-hidden="true">4</span>
+            <span class="m" style="left: 57%; top: 9%;" aria-hidden="true">5</span>
+            <span class="m" style="left: 33%; top: 88%;" aria-hidden="true">6</span>
+            <span class="m" style="left: 12%; top: 88%;" aria-hidden="true">7</span>
+          </div>
+          <figcaption>Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg">Wikimedia Commons</a></figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>Zephyrus.</b> <span>The west wind of March.</span></div></li>
+          <li><div><b>Chloris.</b> <span>The nymph he seizes.</span></div></li>
+          <li><div><b>Flora.</b> <span>What Chloris becomes: the goddess of spring.</span></div></li>
+          <li><div><b>Venus.</b> <span>Goddess of love, in front of a myrtle bush, her sacred plant.</span></div></li>
+          <li><div><b>Cupid.</b> <span>Her son, blindfolded, aiming left.</span></div></li>
+          <li><div><b>The three Graces.</b> <span>Venus's attendants, dancing in a ring.</span></div></li>
+          <li><div><b>Mercury.</b> <span>Messenger of the gods, with his back to everyone.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>What you're looking at.</strong> Nine figures in an orange grove, with a meadow of flowers under their feet. No text from the time explains the scene, so every reading is a reconstruction. The usual one runs from right to left, and it runs through the spring. A blue-gray wind god, Zephyrus, the wind of March, bursts through the trees and seizes a nymph named Chloris. Flowers spill from her mouth as she turns into the woman beside her: Flora, goddess of spring, scattering roses. In the middle stands Venus, goddess of love, whose garden this is. Above her hovers her son Cupid, blindfolded, with his bow drawn. His arrow points at the three Graces, Venus's attendants, who dance in a ring and stand for what love brings: beauty, joy and charm. The one in the middle, his target, is already looking away to the left. There stands Mercury, messenger of the gods, with his back to everyone. He lifts his staff to push a few gray clouds out of the garden, so that the spring never ends. The story of the wind and the nymph comes from the Roman poet Ovid. The painter, Sandro Botticelli, was a Florentine who worked mostly for the Medici and their circle.</p>
+
+      <p><strong>Why it's artistically significant.</strong> Pagan gods had not been painted this large since the Roman empire. Pictures this big were for altars, and Botticelli gave the space to Venus. He also ignored the new science of perspective. The figures stand in a row like a carved frieze, and the picture behaves like a tapestry: the flowers at the back are as large as the ones at the front. The plants are real, though. The Uffizi counts at least 138 species in it, each drawn accurately.</p>
+
+      <p><strong>Why it matters for the story.</strong> This is what banking money bought once the Medici lived like princes. An inventory of 1499 lists the painting in the town house of Lorenzo di Pierfrancesco de' Medici, hanging above a daybed. He was a young cousin of Lorenzo the Magnificent, the head of the family, who had raised him as his ward. Most scholars tie the picture to his wedding in July 1482, which would make it a marriage painting about love arriving with spring. The family signed it in fruit. The oranges stand for the Medici, since their gold globes echo the balls on the family's coat of arms. It was a private picture for one room, seen by guests of the house. The name came later. Giorgio Vasari saw it at a Medici villa in 1550 and is the first known writer to call it Primavera, "spring".</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The flowers coming out of Chloris's mouth, the moment of the change</li>
+        <li>Cupid's arrow, aimed at the Grace in the middle</li>
+        <li>Venus, the one figure who looks straight at you</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://uffizi.it/en/artworks/botticelli-spring">the Uffizi's page on the painting</a> · <a href="https://finestresullarte.info/en/works-and-artists/the-plant-species-in-sandro-botticelli-s-primavera">the plants, species by species</a> · <a href="https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg">the painting at full size</a></p>
+      <a class="back" href="#birth-of-venus">Next: The Birth of Venus</a>
+    </article>
+
+    <article class="entry" id="birth-of-venus">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>Sandro Botticelli, The Birth of Venus</h3>
+          <p class="meta mono">About 1485 · Tempera on canvas, 172.5 × 278.5 cm · Uffizi Gallery</p>
+        </div>
+      </div>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>Four figures, left to right</h4>
+        <p class="note">Start at the left edge and follow the wind across.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=1200" alt="Botticelli's Birth of Venus, the whole canvas: Venus on a shell at the edge of the sea, two winds at the left and a woman with a cloak at the right, marked with numbers 1 to 4 from left to right">
+            <span class="m" style="left: 19%; top: 11%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 33%; top: 13%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 50%; top: 92%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 80%; top: 90%;" aria-hidden="true">4</span>
+          </div>
+          <figcaption>Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg">Wikimedia Commons</a></figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>Zephyrus.</b> <span>The west wind, the same god as in Primavera.</span></div></li>
+          <li><div><b>Aura.</b> <span>Probably. A gentle breeze, held in his arms.</span></div></li>
+          <li><div><b>Venus.</b> <span>Goddess of love, on the shell.</span></div></li>
+          <li><div><b>The Hour of Spring.</b> <span>A goddess of the seasons, with the cloak.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>What you're looking at.</strong> Venus, goddess of love, coming ashore. In the myth she was born fully grown from the sea, so despite the title this is her arrival, not her birth. The Uffizi places the scene on the island of Cyprus. She stands naked on a giant scallop shell, one hand at her breast and her long hair gathered in the other. At the left, two winged figures fly locked together and blow her toward land. The one with puffed cheeks is Zephyrus, the west wind, the same god who bursts into the grove in Primavera. His companion, who blows more gently, is probably Aura, a light breeze. Roses fall through the air around them. On the shore a young woman in a flowered dress runs forward with a cloak to cover the goddess. She is usually read as one of the Hours, the goddesses of the seasons, and her dress makes her Spring.</p>
+
+      <p><strong>Why it's artistically significant.</strong> A naked woman, life-size, in the middle of a painting, and not Eve. A large standing female nude as the main subject had not been seen in Western painting since ancient times. Botticelli took the pose from an ancient type of statue, in which the goddess covers herself with her hands. Then he broke the rules of the body. Her neck and torso are stretched, and her weight sits too far over one leg for anyone to stand that way. Nobody in the picture casts a shadow. He chose line and grace over anatomy, and he finished the surface with real gold, on her hair, the wings, the shell and the trees.</p>
+
+      <p><strong>Why it matters for the story.</strong> This painting is one step further from the church and the guild than Primavera. It is on canvas, which was cheaper than wood and was coming into use for pictures in country villas, which were furnished more simply than town houses. So it was probably made for a rich family's house outside the walls. Which family is not known. For a long time it was given to the same Medici cousin who owned Primavera, but it is missing from the 1499 list of his family's pictures. The laurel trees on the shore may be a play on the name Lorenzo. What is certain is where it ended up: Giorgio Vasari saw both paintings in the Medici villa at Castello by 1550, and they have been shown together ever since.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The gold, in her hair and on the edges of the shell</li>
+        <li>The roses in the air, each with a gold heart</li>
+        <li>Her stance, and whether you could hold it</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://uffizi.it/en/artworks/birth-of-venus">the Uffizi's page on the painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg">the painting at full size</a></p>
+      <a class="back" href="/florence/#primavera">Back to Florence</a>
+    </article>
+  </section>
+
+  <section id="sources">
+    <div class="mono">Where the facts come from</div>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://uffizi.it/en/artworks/botticelli-spring">Uffizi Galleries: Spring, Sandro Botticelli</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Primavera_(Botticelli)">Wikipedia: Primavera (Botticelli)</a></li>
+      <li><a href="https://uffizi.it/en/artworks/birth-of-venus">Uffizi Galleries: Birth of Venus, Sandro Botticelli</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/The_Birth_of_Venus">Wikipedia: The Birth of Venus</a></li>
+      <li><a href="https://finestresullarte.info/en/works-and-artists/the-plant-species-in-sandro-botticelli-s-primavera">Finestre sull'Arte: The plant species in Sandro Botticelli's Primavera</a></li>
+    </ul>
+  </section>
+
+  <footer class="mono">
+    <a href="/">beforeyougo.art</a>
+    <a href="/florence/">Florence</a>
+  </footer>
+
+</div>
+<script>
+  document.querySelectorAll('.key').forEach(function (k) {
+    var b = k.querySelector('.toggle'), m = k.querySelector('.marked');
+    if (!b || !m) return;
+    b.addEventListener('click', function () {
+      var off = m.classList.toggle('plain');
+      b.textContent = off ? 'Show the numbers' : 'Hide the numbers';
+      b.setAttribute('aria-pressed', off ? 'true' : 'false');
+    });
+  });
+</script>
+</body>
+</html>
