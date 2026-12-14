@@ -140,6 +140,11 @@
     display: block; margin: 0 auto;
     max-width: 100%; max-height: 85vh; width: auto; height: auto;
   }
+  .pair figure { margin-bottom: 1.1rem; }
+  .pair figcaption b { font-weight: 600; color: var(--ink); }
+  @media (min-width: 40rem) {
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start; }
+  }
   figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
   .entry p:last-child { margin-bottom: 0; }
   .closer {
@@ -234,7 +239,7 @@
       <li class="pick">
         <span class="date">About 1480</span><span class="dot">3</span>
         <div class="what">Botticelli paints Primavera for a Medici house
-          <a class="go" href="#primavera">Primavera</a></div>
+          <a class="go" href="#primavera">Two Venuses</a></div>
       </li>
       <li>
         <span class="date">1494</span><span class="dot"></span>
@@ -302,15 +307,21 @@
       <div class="entry-head">
         <span class="num">3</span>
         <div>
-          <h3>Botticelli, Primavera</h3>
-          <p class="meta mono">About 1480 · Uffizi Gallery</p>
+          <h3>Botticelli, Two Venuses</h3>
+          <p class="meta mono">About 1480 and about 1485 · Uffizi Gallery</p>
         </div>
       </div>
-      <figure>
-        <div class="frame"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli-primavera.jpg?width=900" alt="Botticelli's Primavera, the whole panel: nine figures in a grove of orange trees"></div>
-        <figcaption>Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg">Wikimedia Commons</a></figcaption>
-      </figure>
-      <p>A painting on wood more than three meters wide, set in a grove of orange and laurel trees. Read it from right to left. The wind god Zephyrus seizes the nymph Chloris, who turns into Flora, goddess of flowers. In the center stands Venus, with a blindfolded Cupid aiming his arrow above her. Then the three Graces dance in a ring, and Mercury touches a cloud with his staff. At least 42 kinds of plant can be identified in the grass and trees. The picture hung over a daybed in the town house of a cousin of Lorenzo de' Medici. This is Medici money spent in private, on a room full of pagan gods. The Uffizi says its meaning is still unsettled.</p>
+      <div class="pair">
+        <figure>
+          <div class="frame"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli-primavera.jpg?width=900" alt="Botticelli's Primavera, the whole panel: nine figures in a grove of orange trees"></div>
+          <figcaption><b>Primavera</b>, about 1480. Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg">Wikimedia Commons</a></figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=900" alt="Botticelli's Birth of Venus, the whole canvas: Venus standing on a shell at the edge of the sea, with two wind gods at the left and a woman holding out a cloak at the right"></div>
+          <figcaption><b>The Birth of Venus</b>, about 1485. Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg">Wikimedia Commons</a></figcaption>
+        </figure>
+      </div>
+      <p>Two paintings by Sandro Botticelli, each with Venus, goddess of love, at its center. In Primavera she stands clothed in an orange grove while the gods of spring pass her from right to left. In The Birth of Venus she arrives from the sea on a shell, naked, blown ashore by the same wind god who bursts into the grove. Between them lies Botticelli's one long stay away from Florence. In 1481 the pope called him to Rome to paint walls of the Sistine Chapel, and he was home again the next year. Primavera belongs to the years around that trip. The Birth of Venus came a few years after it. Both were made for private rooms in the Medici circle, not for churches: banking money spent on pagan gods.</p>
       <a class="closer" href="primavera/">Look closer at Primavera</a>
       <a class="back" href="#timeline">Back to the timeline</a>
     </article>
@@ -353,6 +364,7 @@
     <h2>Sources</h2>
     <ul class="sources">
       <li><a href="https://uffizi.it/en/artworks/botticelli-spring">Uffizi: Botticelli, Spring</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Sandro_Botticelli">Wikipedia: Sandro Botticelli</a></li>
       <li><a href="https://uffizi.it/en/corridoio-vasariano/history">Uffizi: history of the Vasari Corridor</a></li>
       <li><a href="https://en.wikipedia.org/wiki/David_(sculpture)">Wikipedia: David (Michelangelo)</a></li>
       <li><a href="https://en.wikipedia.org/wiki/Uffizi">Wikipedia: Uffizi</a></li>
