@@ -128,6 +128,22 @@
   .label { margin: 1.6rem 0 0.6rem; }
   .explore { font-size: 0.95rem; color: var(--muted); }
 
+  .jump { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; }
+  .jump a { text-decoration: none; border-bottom: none; padding-bottom: 0; font-size: 1.1rem; line-height: 1.3; color: var(--accent); }
+  .jump a::after { content: " \2193"; }
+  .jump a:hover { text-decoration: underline; color: var(--accent); }
+  .ends { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  @media (min-width: 40rem) { .jump { flex-direction: row; gap: 2rem; } }
+  .key svg .win { fill: var(--bg); stroke: var(--muted); stroke-width: 1; }
+  .key svg .win.on { fill: var(--accent); stroke: none; }
+  .who { list-style: none; margin: 1rem 0 0; padding: 0; }
+  .who li { padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; border-top: 1px solid var(--rule); }
+  .who li:first-child { border-top: none; }
+  .who b { font-weight: 600; }
+  .who span { color: var(--muted); }
+  .who i { font-style: normal; display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 50%; background: var(--accent); margin-right: 0.4rem; }
+  @media (min-width: 40rem) { .who { margin-top: 0; } }
+
   /* Reading key */
   .key { margin: 1.75rem 0; padding: 1.1rem 1rem 1.2rem; background: var(--card); border-radius: 0.5rem; }
   .key h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.4rem; line-height: 1.2; }
@@ -169,12 +185,72 @@
   <div class="hero">
     <div class="mono crumb"><a href="/florence/#dome">Florence</a> · Look closer</div>
     <h1>Brunelleschi's dome</h1>
-    <p class="lede">The wool merchants built the dome and left the inside plain. More than a century later, a duke had it painted.</p>
+    <p class="lede">The wool merchants built the dome, lit it with stained glass and left its walls plain. More than a century later, a duke had them painted.</p>
+    <nav class="jump" aria-label="On this page">
+      <a href="#windows">The windows of the drum</a>
+      <a href="#last-judgment">The Last Judgment</a>
+    </nav>
   </div>
 
   <section id="inside">
     <div class="mono">Inside the dome</div>
     <h2>What to look for</h2>
+
+    <article class="entry" id="windows">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>Donatello, Ghiberti, Uccello and Castagno, The windows of the drum</h3>
+          <p class="meta mono">1434 to about 1445 · Stained glass · The eight-sided wall under the dome</p>
+        </div>
+      </div>
+
+      <p><strong>What you're looking at.</strong> The dome does not sit directly on the church. It sits on a tall eight-sided wall called the drum, and each side of the drum has one large round window. The Florentines called them <em>occhi</em>, eyes. The drum was finished by 1413, before anyone knew how to raise the dome, and its eight openings stood empty for twenty years. Today they are the main source of light under the dome, and each was made to hold a scene from the life of Christ or of his mother Mary, to whom the cathedral is dedicated. The cathedral works office ordered the designs in the 1430s and 40s from four men: Donatello, Lorenzo Ghiberti, Paolo Uccello and Andrea del Castagno. The first two were the leading sculptors in Florence, and the other two were painters. None of them made the glass. They drew the scenes at full size, and specialist glassmakers cut and assembled the pieces. From the floor the windows are a long way up, so most visitors never look at them.</p>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>Eight windows, four artists</h4>
+        <p class="note">The drum from below, turned the same way as the Last Judgment drawing further down. Find Donatello's window first: it is straight ahead, above the altar, as you walk up the nave.</p>
+        <div class="key-grid">
+          <svg viewBox="0 0 460 480" role="img" aria-labelledby="win-title win-desc">
+            <title id="win-title">Plan of the drum and its eight round windows</title>
+            <desc id="win-desc">An octagon with one round window on each of its eight sides. The window on the altar side, at the bottom, is filled in: it is Donatello's Coronation of the Virgin.</desc>
+            <polygon class="edge" points="414.8,163.5 306.5,55.2 153.5,55.2 45.2,163.5 45.2,316.5 153.5,424.8 306.5,424.8 414.8,316.5"/>
+            <circle class="win" cx="380" cy="240" r="24"/>
+            <circle class="win" cx="336" cy="134" r="24"/>
+            <circle class="win" cx="230" cy="90" r="24"/>
+            <circle class="win" cx="124" cy="134" r="24"/>
+            <circle class="win" cx="80" cy="240" r="24"/>
+            <circle class="win" cx="124" cy="346" r="24"/>
+            <circle class="win on" cx="230" cy="390" r="24"/>
+            <circle class="win" cx="336" cy="346" r="24"/>
+            <text class="christ-t" x="230" y="338" text-anchor="middle">Donatello</text>
+            <text x="230" y="246" text-anchor="middle">the dome above</text>
+            <text x="230" y="38" text-anchor="middle">Nave side: you enter here</text>
+            <text x="230" y="456" text-anchor="middle">Altar side (east)</text>
+          </svg>
+          <ul class="who">
+            <li><i></i><b>Donatello.</b> <span>Coronation of the Virgin, 1434 to 1437. The first to be made.</span></li>
+            <li><b>Ghiberti.</b> <span>Presentation in the Temple, Prayer in the Garden, Ascension.</span></li>
+            <li><b>Uccello.</b> <span>Nativity and Resurrection. His third, an Annunciation, is lost.</span></li>
+            <li><b>Castagno.</b> <span>Deposition: Christ taken down from the cross.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <p><strong>Why it's artistically significant.</strong> This is a rare chance to see four major artists handle the same shape, in a medium that belonged to none of them. Each man's training shows. Donatello, the sculptor, filled his circle with two large figures that read clearly from far below. The two painters had never designed for glass before, and one historian of the medium judges them the more successful. Together with the older windows in the nave, the cathedral calls the set the largest program of stained glass in Italy from the 1300s and 1400s.</p>
+
+      <p><strong>Why it matters for the story.</strong> The wool merchants' guild ran this job the way it ran everything, by making artists compete. Ghiberti had won the city's most famous contest in 1401, for the bronze doors of the Baptistery. Here he lost one. He drew the first design for the main window, the Coronation, and the works office turned it down and gave the window to Donatello. Ghiberti still got three of the eight. The windows went in between 1434 and the mid-1440s, in the same years the cathedral was consecrated and Cosimo de' Medici came home from exile. This is the republic's workshop at full strength, a few years before one family began to pay for most of the art.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>Donatello's Coronation, the only one of the eight you can see as you walk in</li>
+        <li>Uccello's Nativity, with a comet-shaped star that restorers later copied for the hand of the cathedral clock</li>
+        <li>Ghiberti's three, to compare one hand across three windows</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://www.duomofirenze.it/en/cupola-vetrate-cori/">the cathedral's page on its stained glass</a> · <a href="https://scholarshare.temple.edu/items/8bf299b3-8e13-4628-b15d-bf2b3e1d74ab">a study of the eight windows as one program</a></p>
+      <a class="back" href="#last-judgment">Next: The Last Judgment</a>
+    </article>
 
     <article class="entry" id="last-judgment">
       <div class="entry-head" style="grid-template-columns: 1fr;">
@@ -249,7 +325,10 @@
       </ul>
 
       <p class="explore">Explore: <a href="https://duomo.firenze.it/it/scopri/cattedrale-di-santa-maria-del-fiore/9152/giorgio-vasari-e-federico-zuccari-giudizio-universale">the cathedral's own page on the painting</a> (in Italian) · <a href="https://commons.wikimedia.org/wiki/File:Dome_of_Cattedrale_di_Santa_Maria_del_Fiore_(Florence).jpg">the photo at full size</a></p>
-      <a class="back" href="/florence/#dome">Back to Florence</a>
+      <div class="ends">
+        <a class="back" href="#windows">Previous: The windows of the drum</a>
+        <a class="back" href="/florence/#dome">Back to Florence</a>
+      </div>
     </article>
   </section>
 
@@ -259,6 +338,10 @@
     <ul class="sources">
       <li><a href="https://duomo.firenze.it/it/scopri/cattedrale-di-santa-maria-del-fiore/9152/giorgio-vasari-e-federico-zuccari-giudizio-universale">Opera di Santa Maria del Fiore: Giorgio Vasari e Federico Zuccari, Giudizio Universale</a></li>
       <li><a href="https://en.wikipedia.org/wiki/The_Last_Judgement_(Vasari_and_Zuccari)">Wikipedia: The Last Judgement (Vasari and Zuccari)</a></li>
+      <li><a href="https://www.duomofirenze.it/en/cupola-vetrate-cori/">Cathedral of Santa Maria del Fiore: Dome, stained glass windows, choir</a></li>
+      <li><a href="https://duomo.firenze.it/en/151/art/scroll">Opera di Santa Maria del Fiore: Art</a></li>
+      <li><a href="https://duomo.firenze.it/en/opera-magazine/post/11558/the-clock-painted-by-paolo-uccello-for-the-cathedral-of-florence">Opera Magazine: The clock painted by Paolo Uccello</a></li>
+      <li><a href="https://home.ubalt.edu/NTYGFIT/ai_03_illuminating_love/ai_03_see/cathedrals/cathedral_glass_6.htm">Stained Glass: The Renaissance City, Florence</a></li>
     </ul>
   </section>
 
