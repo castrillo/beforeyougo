@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Look closer: Brunelleschi's dome · Florence · Before You Go</title>
-<meta name="description" content="A closer look at Brunelleschi's dome in Florence: the Last Judgment painted inside it, the windows of the drum and the marble walls outside.">
+<meta name="description" content="A closer look at Brunelleschi's dome in Florence: the Last Judgment painted inside it, the windows of the drum, the marble walls and the four side doors.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -133,7 +133,7 @@
   .jump a::after { content: " \2193"; }
   .jump a:hover { text-decoration: underline; color: var(--accent); }
   .ends { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
-  @media (min-width: 40rem) { .jump { flex-direction: row; gap: 2rem; } }
+  @media (min-width: 40rem) { .jump { flex-direction: row; gap: 0.6rem 2rem; } }
   .key svg .win { fill: var(--bg); stroke: var(--muted); stroke-width: 1; }
   .key svg .win.on { fill: var(--accent); stroke: none; }
   .key svg .win.lost { stroke-dasharray: 4 4; }
@@ -248,6 +248,20 @@
     .key-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 1.25rem; align-items: center; }
     .rings { margin-top: 0; }
   }
+
+  .pics { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; grid-template-columns: minmax(0, 16rem); justify-content: center; gap: 0.75rem; align-items: start; }
+  .pics.wide { grid-template-columns: 1fr; }
+  .pics.two { grid-template-columns: 1fr 1fr; }
+  .pics a { position: relative; display: block; }
+  .pics img { display: block; width: 100%; height: auto; background: var(--rule); }
+  .pics .m {
+    position: absolute; left: 0.35rem; top: 0.35rem; width: 1.6rem; height: 1.6rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg); border: 1.5px solid var(--bg);
+    display: grid; place-items: center;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.8rem; font-weight: 600;
+  }
+  .pics p { margin: 0.45rem 0 0; font-size: 0.85rem; line-height: 1.35; color: var(--muted); text-align: center; }
+  @media (min-width: 40rem) { .artist .pics { margin-top: 0.3rem; } }
 </style>
 </head>
 <body>
@@ -266,6 +280,7 @@
       <a href="#last-judgment">The Last Judgment</a>
       <a href="#windows">The windows of the drum</a>
       <a href="#marble">The marble walls</a>
+      <a href="#doors">The four side doors</a>
     </nav>
   </div>
 
@@ -524,6 +539,124 @@
       <p class="explore">Explore: the Opera del Duomo Museum, behind the cathedral, has a full-size model of the lost medieval front with its original statues · <a href="https://duomo.firenze.it/en/opera-magazine/post/11202/facade-stories">the cathedral's account of the old front</a> · <a href="https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Lato_Sud_1.jpg">the photo at full size</a></p>
       <div class="ends">
         <a class="back" href="#windows">Previous: The windows of the drum</a>
+        <a class="back" href="#doors">Next: The four side doors</a>
+      </div>
+    </article>
+
+    <article class="entry" id="doors">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>The four side doors</h3>
+          <p class="meta mono">About 1340 to 1422 · Marble, inlaid and carved · Two on the south side, two on the north</p>
+        </div>
+      </div>
+
+      <p><strong>What you're looking at.</strong> The cathedral has four doors along its sides, two on the south and two on the north. All four share one design. A pointed arch sits over the doorway, a steep gable rises above the arch, and small statues stand on top. What changes is the decoration. On the two older doors, nearest the front, the ornament is flat: colored stone set into white, like the walls around it. On the two later doors, nearer the dome, the stone is carved into leaves, vines and figures. The last one, on the north side, is called the Almond Door. It took thirty years and three generations of sculptors.</p>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>Four doors, front to dome</h4>
+        <p class="note">The drawing shows the cathedral from above, with the front at the bottom. It is not to scale. Each photo below carries its door's number.</p>
+        <div class="key-grid">
+          <svg viewBox="0 0 460 480" role="img" aria-labelledby="door-title door-desc">
+            <title id="door-title">Plan of the cathedral with its four side doors</title>
+            <desc id="door-desc">A long nave with the front at the bottom and the eight-sided dome end at the top. The bell tower stands beside the front on the south side. Doors 1 and 2 are on the south side, doors 3 and 4 on the north. Doors 1 and 3 are near the front, doors 2 and 4 near the dome.</desc>
+            <polygon class="edge" points="322.4,188.3 268.3,242.4 191.7,242.4 137.6,188.3 137.6,111.7 191.7,57.6 268.3,57.6 322.4,111.7"/>
+            <polyline class="edge" points="191.7,242.4 170,242.4 170,420 290,420 290,242.4 268.3,242.4"/>
+            <rect class="ring" x="312" y="385" width="32" height="32"/>
+            <text x="230" y="156" text-anchor="middle">Dome</text>
+            <text x="230" y="336" text-anchor="middle">Nave</text>
+            <text x="85" y="324" text-anchor="middle">North side</text>
+            <text x="385" y="324" text-anchor="middle">South side</text>
+            <text x="366" y="442" text-anchor="middle">Bell tower</text>
+            <text x="230" y="456" text-anchor="middle">Front</text>
+            <g class="n" text-anchor="middle">
+              <circle cx="290" cy="358" r="11.5"/><text x="290" y="363">1</text>
+              <circle cx="290" cy="272" r="11.5"/><text x="290" y="277">2</text>
+              <circle cx="170" cy="358" r="11.5"/><text x="170" y="363">3</text>
+              <circle cx="170" cy="272" r="11.5"/><text x="170" y="277">4</text>
+            </g>
+          </svg>
+          <ol class="rings">
+            <li><div><b>The bell tower door.</b> <span>South side, beside the tower. Flat inlay.</span></div></li>
+            <li><div><b>The Canons' door.</b> <span>South side, near the dome. Carved leaves over the doorway.</span></div></li>
+            <li><div><b>The Cornacchini door.</b> <span>North side, near the front. Twisted columns standing on lions.</span></div></li>
+            <li><div><b>The Almond Door.</b> <span>North side, near the dome. The richest of the four.</span></div></li>
+          </ol>
+        </div>
+      </div>
+
+      <p><strong>Why it's artistically significant.</strong> Walk from door to door and you watch Florentine sculpture change. The early doors treat stone as a surface to draw on. The Almond Door treats it as something to model. Vines climb its sides, and small naked figures stand among the leaves. One is Hercules, with his lion skin. Scholars count these among the first figures in Florence carved the ancient Roman way, with real weight and muscle. They date from about 1400, when the sculptor Donatello was still a teenager. Nobody is sure who carved them.</p>
+
+      <div class="artists">
+        <div class="artist">
+          <div>
+            <div class="mono">Door 1</div>
+            <h4>The bell tower door</h4>
+            <p>The plainest of the four. The pattern of the wall simply carries on around the opening and up into the gable, in the same white, green and pink. Almost nothing stands out from the surface.</p>
+          </div>
+          <ol class="pics wide">
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Lato_Sud_Portale.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Firenze_Cattedrale_di_Santa_Maria_del_Fiore_Esterno_Lato_Sud_Portale.jpg?width=900" alt="The bell tower door: a steep gable inlaid in pink, green and white, between two tall narrow windows"><span class="m">1</span></a>
+              <p>The gable, between two windows of the oldest wall</p>
+            </li>
+          </ol>
+        </div>
+        <div class="artist">
+          <div>
+            <div class="mono">Door 2</div>
+            <h4>The Canons' door</h4>
+            <p>Built between the late 1370s and about 1400, and named for the cathedral's priests, who used it. Find the band of curling acanthus leaves across the top of the doorway. Here the ornament starts to stand out from the wall.</p>
+          </div>
+          <ol class="pics">
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Porta_dei_canonici_di_Lorenzo_di_Giovanni_d'Ambrogio_e_Piero_di_Giovanni_Tedesco,_01.JPG"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Porta_dei_canonici_di_Lorenzo_di_Giovanni_d'Ambrogio_e_Piero_di_Giovanni_Tedesco,_01.JPG?width=600" alt="The Canons' door: carved figures in the arch over the doorway and a tall gable above"><span class="m">2</span></a>
+              <p>The whole door</p>
+            </li>
+          </ol>
+        </div>
+        <div class="artist">
+          <div>
+            <div class="mono">Door 3</div>
+            <h4>The Cornacchini door</h4>
+            <p>Built in stages from the 1340s to about 1380. Two twisted columns rest on the backs of lions, and one is a lioness with her cubs. An old Florentine tale says a man dreamed a lion would kill him. To mock the dream he put his hand in the stone lion's mouth, and a scorpion hiding there stung him dead. The Madonna above the door was once painted. Cleaning in 2022 found traces of the color.</p>
+          </div>
+          <ol class="pics two">
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Duomo_di_firenze,_porta_dei_cornacchini_(o_di_balla)_01.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Duomo_di_firenze,_porta_dei_cornacchini_(o_di_balla)_01.jpg?width=600" alt="The Cornacchini door: twisted columns on lions at either side of the doorway"><span class="m">3</span></a>
+              <p>The whole door</p>
+            </li>
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Duomo_di_firenze,_porta_dei_cornacchini_(o_di_balla),_intarsi_marmorei_01.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Duomo_di_firenze,_porta_dei_cornacchini_(o_di_balla),_intarsi_marmorei_01.jpg?width=600" alt="Close view of the Cornacchini door: a strip of green and white inlaid stars and octagons between two twisted columns"><span class="m">3</span></a>
+              <p>Flat inlay between twisted columns</p>
+            </li>
+          </ol>
+        </div>
+        <div class="artist">
+          <div>
+            <div class="mono">Door 4</div>
+            <h4>The Almond Door</h4>
+            <p>Built from 1391 to 1422. Start at the bottom and follow the vines up to find Hercules. At the top of the arch is a small dead Christ by the young Donatello. In the gable, angels lift Mary to heaven inside an almond-shaped frame, which gives the door its name. She hands her belt down to the apostle Thomas, who doubted. Nanni di Banco carved it between 1414 and 1421, and it was probably his last work. The mosaic over the door, the angel's announcement to Mary, was added about 1490 by the Ghirlandaio brothers.</p>
+          </div>
+          <ol class="pics two">
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Porta_della_mandorla_02.JPG"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Porta_della_mandorla_02.JPG?width=600" alt="The Almond Door: a gold mosaic over the doorway and, in the gable, Mary lifted by angels inside an almond-shaped frame"><span class="m">4</span></a>
+              <p>The whole door</p>
+            </li>
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Nanni_di_banco_(attr.),_rilievo_con_ercole,_dalla_porta_della_mandorla,_1404-09,_01.JPG"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nanni_di_banco_(attr.),_rilievo_con_ercole,_dalla_porta_della_mandorla,_1404-09,_01.JPG?width=600" alt="Marble relief from the Almond Door: Hercules standing naked among curling acanthus leaves"><span class="m">4</span></a>
+              <p>Hercules among the leaves. The original, now in the museum</p>
+            </li>
+          </ol>
+        </div>
+        <p class="credit">Tap a photo to see it full size. Photos via Wikimedia Commons: bell tower door by Zairon, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; Canons' door and Hercules by Sailko, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>; Cornacchini door, both, by Sailko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; Almond Door by Sailko, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</p>
+      </div>
+
+      <p><strong>Why it matters for the story.</strong> The cathedral was run by the wool merchants' guild, and these doors are the guild spending in public. Look at what it allowed on the Almond Door: Hercules, a pagan hero, on the door of the city's cathedral. That was around 1400. Botticelli painted his Venus for a Medici house some eighty years later. So the ancient gods came back to Florence first on the republic's own church, where anyone could see them, and only later in a banker's private rooms.</p>
+
+      <p class="explore">Explore: several original carvings from the Almond Door are in the Opera del Duomo Museum, where you can see them at eye level. Copies took their place on the door in the 1800s · <a href="https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/galleria-delle-sculture/9004/">the museum's page on those carvings</a></p>
+      <div class="ends">
+        <a class="back" href="#marble">Previous: The marble walls</a>
         <a class="back" href="/florence/#dome">Back to Florence</a>
       </div>
     </article>
@@ -543,6 +676,9 @@
       <li><a href="https://duomo.firenze.it/en/opera-magazine/post/11202/facade-stories">Opera Magazine: Facade stories</a></li>
       <li><a href="https://it.wikipedia.org/wiki/Cattedrale_di_Santa_Maria_del_Fiore">Wikipedia (Italian): Cattedrale di Santa Maria del Fiore</a></li>
       <li><a href="https://en.wikipedia.org/wiki/Florence_Cathedral">Wikipedia: Florence Cathedral</a></li>
+      <li><a href="https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/galleria-delle-sculture/9004/">Opera di Santa Maria del Fiore: Fragments of the Porta della Mandorla</a></li>
+      <li><a href="https://it.wikipedia.org/wiki/Porta_della_Mandorla">Wikipedia (Italian): Porta della Mandorla</a></li>
+      <li><a href="https://www.finestresullarte.info/en/news/florence-cathedral-extensive-traces-of-paint-discovered-on-14th-century-sculptures-in-the-porta-dei-cornacchini">Finestre sull'Arte: Traces of paint discovered on the Porta dei Cornacchini</a></li>
       <li><a href="https://geologywriter.com/tag/florence/">David B. Williams: The Stones of Florence</a></li>
     </ul>
   </section>
