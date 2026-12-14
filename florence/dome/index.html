@@ -166,6 +166,23 @@
     .glass li.big { grid-column: span 2; grid-row: span 2; }
   }
 
+  .artists { margin: 1.75rem 0; }
+  .artist { padding: 1.4rem 0; border-top: 1px solid var(--rule); }
+  .artist h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.5rem; line-height: 1.2; }
+  .artist p { margin: 0; }
+  .artist .glass { margin-top: 1.1rem; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
+  .artist .glass p { font-size: 0.85rem; }
+  .artist .glass.one p { font-size: 0.95rem; }
+  .artist .glass.one { grid-template-columns: minmax(0, 16rem); justify-content: center; }
+  .artist .glass .m { border-color: var(--bg); }
+  .artists .credit { padding-top: 1rem; border-top: 1px solid var(--rule); }
+  @media (min-width: 40rem) {
+    .artist { display: grid; grid-template-columns: 5fr 6fr; gap: 1.75rem; align-items: start; }
+    .artist .glass { margin-top: 0.3rem; }
+    .artist .glass.three { grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+    .artist .glass.one { grid-template-columns: minmax(0, 13rem); }
+  }
+
   /* Reading key */
   .key { margin: 1.75rem 0; padding: 1.1rem 1rem 1.2rem; background: var(--card); border-radius: 0.5rem; }
   .key h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.4rem; line-height: 1.2; }
@@ -302,12 +319,12 @@
         </div>
       </div>
 
-      <p><strong>What you're looking at.</strong> The dome does not sit directly on the church. It sits on a tall eight-sided wall called the drum, and each side of the drum has one large round window. The Florentines called them <em>occhi</em>, eyes. The drum was finished by 1413, before anyone knew how to raise the dome, and its eight openings stood empty for twenty years. Today they are the main source of light under the dome, and each was made to hold a scene from the life of Christ or of his mother Mary, to whom the cathedral is dedicated. The cathedral works office ordered the designs in the 1430s and 40s from four men: Donatello, Lorenzo Ghiberti, Paolo Uccello and Andrea del Castagno. The first two were the leading sculptors in Florence, and the other two were painters. None of them made the glass. They drew the scenes at full size, and specialist glassmakers cut and assembled the pieces. From the floor the windows are a long way up, so most visitors never look at them.</p>
+      <p><strong>What you're looking at.</strong> The dome does not sit directly on the church. It sits on a tall eight-sided wall called the drum, and each side of the drum has one large round window. The Florentines called them <em>occhi</em>, eyes. The drum was finished by 1413, before anyone knew how to raise the dome, and its eight openings stood empty for twenty years. Today they are the main source of light under the dome, and each was made to hold a scene from the life of Christ or of his mother Mary, to whom the cathedral is dedicated. The cathedral works office ordered the designs in the 1430s and 40s from four men, two sculptors and two painters: Donatello, Lorenzo Ghiberti, Paolo Uccello and Andrea del Castagno. None of them made the glass. They drew the scenes at full size, and specialist glassmakers cut and assembled the pieces. From the floor the windows are a long way up, so most visitors never look at them.</p>
 
       <div class="key">
         <div class="mono">Reading key</div>
         <h4>Eight windows, four artists</h4>
-        <p class="note">The drawing shows the drum as you see it looking up while facing the altar. Find Donatello's window first: it is straight ahead as you walk up the nave. The numbers follow the cathedral's own plan, and each picture below carries its number.</p>
+        <p class="note">The drawing shows the drum as you see it looking up while facing the altar. Find Donatello's window first: it is straight ahead as you walk up the nave. The numbers follow the cathedral's own plan, and each window pictured below carries its number.</p>
         <svg viewBox="0 0 460 480" role="img" aria-labelledby="win-title win-desc">
             <title id="win-title">Plan of the drum and its eight round windows</title>
             <desc id="win-desc">An octagon with one round window on each of its eight sides. The window on the altar side, at the bottom, is filled in: it is Donatello's Coronation of the Virgin.</desc>
@@ -324,53 +341,83 @@
             <text x="230" y="38" text-anchor="middle">Nave side: you enter here</text>
             <text x="230" y="456" text-anchor="middle">Altar side (east)</text>
           </svg>
-        <ol class="glass">
-          <li class="big">
-            <a href="https://commons.wikimedia.org/wiki/File:Donatello,_incoronazione_della_vergine.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Donatello,_incoronazione_della_vergine.jpg?width=900" alt="Donatello's window: Christ crowns Mary, who bows toward him"><span class="m">1</span></a>
-            <p><b>Donatello.</b> Coronation of the Virgin, 1434 to 1437</p>
-          </li>
-          <li>
-            <a href="https://commons.wikimedia.org/wiki/File:Paolo_uccello,_vetrata_della_resurrezione.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_uccello,_vetrata_della_resurrezione.jpg?width=500" alt="Uccello's window: Christ rises above the tomb, with sleeping soldiers below"><span class="m">2</span></a>
-            <p><b>Uccello.</b> Resurrection of Christ</p>
-          </li>
-          <li>
-            <a href="https://commons.wikimedia.org/wiki/File:Andrea_del_castagno,_deposizione.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Andrea_del_castagno,_deposizione.jpg?width=500" alt="Castagno's window: mourners around the body of Christ at the foot of the cross"><span class="m">3</span></a>
-            <p><b>Castagno.</b> Deposition</p>
-          </li>
-          <li>
-            <a href="https://commons.wikimedia.org/wiki/File:Paolo_uccello,_vetrata_della_nativit%C3%A0.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_uccello,_vetrata_della_nativit%C3%A0.jpg?width=500" alt="Uccello's window: Mary and Joseph kneel by the child, with the ox and the ass"><span class="m">4</span></a>
-            <p><b>Uccello.</b> Nativity</p>
-          </li>
-          <li>
-            <div class="gone"><span class="m">5</span><span>Lost</span></div>
-            <p><b>Uccello.</b> Annunciation</p>
-          </li>
-          <li>
-            <a href="https://commons.wikimedia.org/wiki/File:Ghiberti,_presentazione_al_tempio.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ghiberti,_presentazione_al_tempio.jpg?width=500" alt="Ghiberti's window: the child Christ is presented to the priest in the Temple"><span class="m">6</span></a>
-            <p><b>Ghiberti.</b> Presentation in the Temple</p>
-          </li>
-          <li>
-            <a href="https://commons.wikimedia.org/wiki/File:Ghiberti,_orazione_nell'orto.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ghiberti,_orazione_nell'orto.jpg?width=500" alt="Ghiberti's window: Christ kneels in prayer in the garden while the apostles sleep"><span class="m">7</span></a>
-            <p><b>Ghiberti.</b> Prayer in the Garden</p>
-          </li>
-          <li>
-            <a href="https://commons.wikimedia.org/wiki/File:Ghiberti,_ascensione.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ghiberti,_ascensione.jpg?width=500" alt="Ghiberti's window: Christ rises to heaven above the apostles"><span class="m">8</span></a>
-            <p><b>Ghiberti.</b> Ascension</p>
-          </li>
-        </ol>
+      </div>
+
+      <p><strong>Why it's artistically significant.</strong> This is a rare chance to see four major artists handle the same shape, in a medium that belonged to none of them. Each man's training shows, as the windows below make plain. Together with the older windows in the nave, the cathedral calls the set the largest program of stained glass in Italy from the 1300s and 1400s.</p>
+
+      <div class="artists">
+        <div class="artist">
+          <div>
+            <div class="mono">Window 1</div>
+            <h4>Donatello</h4>
+            <p>The leading sculptor in Florence, and it shows. He filled the circle with just two figures, Christ in red and Mary in white, large enough to read from the nave floor. His was the first window made, from 1434, and it is the only one of the eight you can see as you walk in. It hangs above the altar, where a painted altarpiece would normally be.</p>
+          </div>
+          <ol class="glass one">
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Donatello,_incoronazione_della_vergine.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Donatello,_incoronazione_della_vergine.jpg?width=900" alt="Donatello's window: Christ crowns Mary, who bows toward him"><span class="m">1</span></a>
+              <p>Coronation of the Virgin</p>
+            </li>
+          </ol>
+        </div>
+        <div class="artist">
+          <div>
+            <div class="mono">Windows 2, 4 and 5</div>
+            <h4>Paolo Uccello</h4>
+            <p>A painter known for his obsession with perspective. He designed three windows in 1443 and 1444, in the same months he painted the cathedral's clock face. In the Resurrection, a single white figure of Christ rises against deep blue. The Nativity is busier, with the ox as large as the holy family. Restorers later copied a star from it for the hand of that clock. His third window, an Annunciation, is lost.</p>
+          </div>
+          <ol class="glass three">
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Paolo_uccello,_vetrata_della_resurrezione.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_uccello,_vetrata_della_resurrezione.jpg?width=500" alt="Uccello's window: Christ rises above the tomb, with sleeping soldiers below"><span class="m">2</span></a>
+              <p>Resurrection of Christ</p>
+            </li>
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Paolo_uccello,_vetrata_della_nativit%C3%A0.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_uccello,_vetrata_della_nativit%C3%A0.jpg?width=500" alt="Uccello's window: Mary and Joseph kneel by the child, with the ox and the ass"><span class="m">4</span></a>
+              <p>Nativity</p>
+            </li>
+            <li>
+              <div class="gone"><span class="m">5</span><span>Lost</span></div>
+              <p>Annunciation</p>
+            </li>
+          </ol>
+        </div>
+        <div class="artist">
+          <div>
+            <div class="mono">Window 3</div>
+            <h4>Andrea del Castagno</h4>
+            <p>The youngest of the four, a painter in his early twenties with a reputation for hard outlines and strong feeling. He made one window, in 1444: the dead Christ taken down from the cross, with the mourners pressed close around the body. It was his first known work for the cathedral, which later hired him to paint a monument on its wall.</p>
+          </div>
+          <ol class="glass one">
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Andrea_del_castagno,_deposizione.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Andrea_del_castagno,_deposizione.jpg?width=500" alt="Castagno's window: mourners around the body of Christ at the foot of the cross"><span class="m">3</span></a>
+              <p>Deposition</p>
+            </li>
+          </ol>
+        </div>
+        <div class="artist">
+          <div>
+            <div class="mono">Windows 6, 7 and 8</div>
+            <h4>Lorenzo Ghiberti</h4>
+            <p>The goldsmith who made the Baptistery's bronze doors, and the cathedral's most experienced designer of glass. He had been drawing its windows since 1405. His three for the drum, all from 1443, show Christ presented in the Temple, praying in the garden and rising to heaven. They are paler and more crowded than the others, with many small figures and rich borders.</p>
+          </div>
+          <ol class="glass three">
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Ghiberti,_presentazione_al_tempio.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ghiberti,_presentazione_al_tempio.jpg?width=500" alt="Ghiberti's window: the child Christ is presented to the priest in the Temple"><span class="m">6</span></a>
+              <p>Presentation in the Temple</p>
+            </li>
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Ghiberti,_orazione_nell'orto.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ghiberti,_orazione_nell'orto.jpg?width=500" alt="Ghiberti's window: Christ kneels in prayer in the garden while the apostles sleep"><span class="m">7</span></a>
+              <p>Prayer in the Garden</p>
+            </li>
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Ghiberti,_ascensione.jpg"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Ghiberti,_ascensione.jpg?width=500" alt="Ghiberti's window: Christ rises to heaven above the apostles"><span class="m">8</span></a>
+              <p>Ascension</p>
+            </li>
+          </ol>
+        </div>
         <p class="credit">Tap a window to see it full size. All seven photographs are in the public domain, via Wikimedia Commons.</p>
       </div>
 
-      <p><strong>Why it's artistically significant.</strong> This is a rare chance to see four major artists handle the same shape, in a medium that belonged to none of them. Each man's training shows. Donatello, the sculptor, filled his circle with two large figures that read clearly from far below. The two painters had never designed for glass before, and one historian of the medium judges them the more successful. Together with the older windows in the nave, the cathedral calls the set the largest program of stained glass in Italy from the 1300s and 1400s.</p>
-
       <p><strong>Why it matters for the story.</strong> The wool merchants' guild ran this job the way it ran everything, by making artists compete. Ghiberti had won the city's most famous contest in 1401, for the bronze doors of the Baptistery. Here he lost one. He drew the first design for the main window, the Coronation, and the works office turned it down and gave the window to Donatello. Ghiberti still got three of the eight. The windows went in between 1434 and the mid-1440s, in the same years the cathedral was consecrated and Cosimo de' Medici came home from exile. This is the republic's workshop at full strength, a few years before one family began to pay for most of the art.</p>
-
-      <div class="mono label">Focus on</div>
-      <ul class="focus">
-        <li>Donatello's Coronation, the only one of the eight you can see as you walk in</li>
-        <li>Uccello's Nativity, with a comet-shaped star that restorers later copied for the hand of the cathedral clock</li>
-        <li>Ghiberti's three, side by side on your right as you face the altar</li>
-      </ul>
 
       <p class="explore">Explore: <a href="https://www.duomofirenze.it/en/cupola-vetrate-cori/">the cathedral's page on its stained glass</a> · <a href="https://scholarshare.temple.edu/items/8bf299b3-8e13-4628-b15d-bf2b3e1d74ab">a study of the eight windows as one program</a></p>
       <div class="ends">
