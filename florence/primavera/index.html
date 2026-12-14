@@ -147,7 +147,8 @@
   .toggle:hover { color: var(--accent); border-color: var(--accent); }
   @media (min-width: 40rem) {
     .marked .m { width: 1.75rem; height: 1.75rem; font-size: 0.85rem; }
-    .rings.two { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.5rem; }
+    .rings.two { columns: 2; column-gap: 1.5rem; }
+    .rings.two li { break-inside: avoid; }
   }
   .rings { list-style: none; margin: 1rem 0 0; padding: 0; counter-reset: ring; }
   .rings li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; }
