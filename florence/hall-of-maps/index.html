@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Look closer: The Hall of Maps, Palazzo Vecchio · Florence · Before You Go</title>
+<meta name="description" content="A closer look at the Hall of Maps in Palazzo Vecchio, Florence: a duke's storeroom with the known world painted on its cupboard doors, and how to read it.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1d1b18;
+    --muted: #6f685d;
+    --rule: #cfc6b6;
+    --accent: #9c3d22;
+    --card: #ece5d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --ink: #efe9dd;
+      --muted: #9a9284;
+      --rule: #3a362f;
+      --accent: #e08a66;
+      --card: #201d19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .mono {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-color: var(--accent); }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Top bar */
+  .top {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--rule);
+  }
+  .top a { text-decoration: none; }
+  .brand { font-style: italic; font-size: 1.05rem; }
+
+  /* Hero */
+  .hero { padding: clamp(2.5rem, 9vw, 5rem) 0 clamp(2rem, 6vw, 3.5rem); }
+  h1 {
+    font-size: clamp(3.5rem, 17vw, 7.5rem);
+    font-weight: 400; line-height: 0.95; letter-spacing: -0.02em;
+    margin: 0.5rem 0 1.75rem;
+  }
+  .lede {
+    font-size: clamp(1.3rem, 4.6vw, 1.7rem);
+    line-height: 1.35; margin: 0; text-wrap: pretty;
+  }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 2rem; }
+  .jump a { text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem; }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Sections */
+  section { padding: clamp(2rem, 7vw, 3.5rem) 0; border-top: 1px solid var(--rule); }
+  h2 {
+    font-size: clamp(1.7rem, 6vw, 2.3rem);
+    font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
+    margin: 0.35rem 0 1.5rem;
+  }
+  p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .note { color: var(--muted); font-size: 1rem; }
+
+  /* Top 5 entries */
+  .entry { padding: 2.25rem 0; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+  .entry:first-of-type { border-top: none; padding-top: 0; }
+  .entry:last-of-type { padding-bottom: 0; }
+  .entry-head { display: grid; grid-template-columns: auto 1fr; gap: 0.9rem; align-items: start; margin-bottom: 1.1rem; }
+  .num {
+    width: 2.4rem; height: 2.4rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.1rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1rem; font-weight: 600;
+  }
+  h3 { font-size: clamp(1.45rem, 5.4vw, 1.9rem); font-weight: 400; line-height: 1.15; margin: 0 0 0.35rem; }
+  .meta { margin: 0; line-height: 1.5; }
+  figure { margin: 0 0 1.1rem; }
+  .frame { background: var(--card); min-height: 8rem; }
+  figure img {
+    display: block; margin: 0 auto;
+    max-width: 100%; max-height: 85vh; width: auto; height: auto;
+  }
+  figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
+  .entry p:last-child { margin-bottom: 0; }
+  .back { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
+
+  /* Sources and footer */
+  .sources { font-size: 0.95rem; color: var(--muted); padding-left: 1.1rem; margin: 0; }
+  .sources li { margin-bottom: 0.4rem; }
+  footer {
+    border-top: 1px solid var(--rule); padding: 1.25rem 0 2.5rem;
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  footer a { text-decoration: none; }
+
+  /* Look-closer page */
+  h1 { font-size: clamp(2.6rem, 11.5vw, 5rem); line-height: 1; }
+  .crumb a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .crumb a:hover { color: var(--accent); border-color: var(--accent); }
+  .entry p strong { font-weight: 600; }
+  .focus { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  .focus li { padding: 0.45rem 0 0.45rem 1.4rem; border-top: 1px solid var(--rule); position: relative; font-size: 1.05rem; line-height: 1.45; }
+  .focus li:last-child { border-bottom: 1px solid var(--rule); }
+  .focus li::before { content: ""; position: absolute; left: 0.2rem; top: 1rem; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+  .label { margin: 1.6rem 0 0.6rem; }
+  .explore { font-size: 0.95rem; color: var(--muted); }
+
+  /* Reading key */
+  .key { margin: 1.75rem 0; padding: 1.1rem 1rem 1.2rem; background: var(--card); border-radius: 0.5rem; }
+  .key h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.4rem; line-height: 1.2; }
+  .key .note { margin: 0 0 0.9rem; }
+  .jump { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; }
+  .jump a { text-decoration: none; border-bottom: none; padding-bottom: 0; font-size: 1.1rem; line-height: 1.3; color: var(--accent); }
+  .jump a::after { content: " \2193"; }
+  .jump a:hover { text-decoration: underline; color: var(--accent); }
+  .ends { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  @media (min-width: 40rem) { .jump { flex-direction: row; gap: 2rem; } }
+  .marked { position: relative; display: block; background: var(--bg); min-height: 8rem; }
+  .marked img { display: block; width: 100%; height: auto; }
+  .marked .m {
+    position: absolute; transform: translate(-50%, -50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg); border: 1.5px solid var(--bg);
+    display: grid; place-items: center;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .marked.plain .m { display: none; }
+  .key figcaption { margin-top: 0.6rem; }
+  .toggle {
+    font: inherit; font-size: 0.85rem; color: var(--muted); background: none; cursor: pointer;
+    border: 1px solid var(--rule); border-radius: 0.4rem; padding: 0.3rem 0.7rem; margin-top: 0.75rem;
+  }
+  .toggle:hover { color: var(--accent); border-color: var(--accent); }
+  @media (min-width: 40rem) {
+    .marked .m { width: 1.75rem; height: 1.75rem; font-size: 0.85rem; }
+    .rings.two { columns: 2; column-gap: 1.5rem; }
+    .rings.two li { break-inside: avoid; }
+  }
+  .rings { list-style: none; margin: 1rem 0 0; padding: 0; counter-reset: ring; }
+  .rings li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; }
+  .rings li::before {
+    counter-increment: ring; content: counter(ring);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.05rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .rings li.c::before { counter-increment: none; content: ""; border-radius: 0.2rem; opacity: 0.45; }
+  .rings b { font-weight: 600; }
+  .rings span { color: var(--muted); }
+  @media (min-width: 40rem) {
+    .key { padding: 1.25rem 1.4rem 1.4rem; }
+    .key-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 1.25rem; align-items: center; }
+    .rings { margin-top: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="/">Before you go</a>
+    <span class="mono">Look closer</span>
+  </header>
+
+  <div class="hero">
+    <div class="mono crumb"><a href="/florence/#palazzo-vecchio">Florence</a> · Look closer</div>
+    <h1>The Hall of Maps</h1>
+    <p class="lede">A duke's storeroom with the known world painted on its cupboard doors, and a globe in the middle that was meant to come down from the ceiling.</p>
+  </div>
+
+  <section id="room">
+    <div class="mono">In Palazzo Vecchio</div>
+    <h2>How to read it</h2>
+
+    <article class="entry" id="hall-of-maps">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>Giorgio Vasari, Egnazio Danti and Stefano Bonsignori, Sala delle Carte Geografiche</h3>
+          <p class="meta mono">1561 to 1586 · Oil on wood, walnut cabinets · Second floor, Museo di Palazzo Vecchio</p>
+        </div>
+      </div>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>One room, from the center up</h4>
+        <p class="note">Start at the globe, move out to the walls, then look up.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sala_del_mappamondo_01-edit.jpg?width=1200" alt="The Hall of Maps in Palazzo Vecchio: a large dark globe on an iron stand in the middle of a room lined with wooden cabinets, each door painted with a map, under a bare upper wall and a gilded coffered ceiling, marked with numbers 1 to 6">
+            <span class="m" style="left: 53%; top: 43%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 72%; top: 62%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 9%; top: 72%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 30%; top: 42%;" aria-hidden="true">4</span>
+            <span class="m" style="left: 40%; top: 22%;" aria-hidden="true">5</span>
+            <span class="m" style="left: 50%; top: 5%;" aria-hidden="true">6</span>
+          </div>
+          <figcaption>Photo, taken in 2012 before the restoration: <a href="https://commons.wikimedia.org/wiki/File:Sala_del_mappamondo_01-edit.jpg">Sailko, edited by MenkinAlRire</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>The globe.</b> <span>The earth, about 2.2 meters across.</span></div></li>
+          <li><div><b>The iron frame.</b> <span>By the engineer Antonio Lupicini, from the 1560s.</span></div></li>
+          <li><div><b>The cabinets.</b> <span>Walnut, by Dionigi di Matteo Nigetti, 1564 to 1571.</span></div></li>
+          <li><div><b>The maps.</b> <span>53 of them, painted on the cabinet doors.</span></div></li>
+          <li><div><b>The wall above.</b> <span>Meant for busts of rulers and 300 portraits.</span></div></li>
+          <li><div><b>The ceiling.</b> <span>Meant to be painted with the constellations.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>What you're looking at.</strong> A storeroom. This was the Guardaroba, the wardrobe of the Medici court, and the cabinets along the walls held the dukes' belongings: tapestries and hangings first, then objects of gold and silver, later old weapons. The room did not exist when the guilds ruled from this building. Duke Cosimo I had Giorgio Vasari build it from 1561, and he wanted the storeroom to double as a picture of the world. So the cabinet doors carry maps, painted in oil on wood. Two monks did the work. Egnazio Danti, a Dominican friar, painted thirty of them between 1564 and 1575. Stefano Bonsignori, who took over, added twenty-three more by 1586. The plan called for 57, and 53 were made. Together they show Europe, Africa, Asia and the New World as Florence knew them. Twenty-seven go back to the Geography of Ptolemy, a book written in the second century.</p>
+
+      <p><strong>Why it's artistically significant.</strong> These are maps made to be looked at as paintings, and two hands painted them. Danti's panels are close to the pages of an illuminated manuscript, with outlines drawn in ink. Bonsignori's paint is thicker and more opaque. The cabinets are part of the work too: Dionigi di Matteo Nigetti built all thirteen in walnut between 1564 and 1571. A restoration finished in 2024 took off layers of darkened varnish, and the seas are a strong blue again. Danti went on to Rome, where he made the Gallery of Maps in the Vatican.</p>
+
+      <p><strong>Why it matters for the story.</strong> Downstairs, a handful of guild members once governed for two months at a time. Up here, one duke had the whole world painted on his cupboards. The room was meant to go further. The ceiling was to show the constellations. Two great globes were to appear through an opening in it: the heavens hanging in the air, and the earth lowered to the floor. Busts of princes and emperors were to stand above the cabinets, with 300 portraits of famous men above those. More than 200 of the portraits were painted by 1570 and hung here in three rows. In the next decade they moved to the corridor of the Uffizi. Cosimo died in 1574 and the plan was never finished. The globe of the heavens was probably never made. Danti made the globe of the earth in the 1560s. It was taken away in 1775 and came back only in 1958. Even this globe is not quite his. The restorers reported in 2024 that it was rebuilt between 1605 and 1613 by Matteo Neroni, a later cosmographer, and that only the iron frame is certainly original.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The two hands: ink outlines on Danti's maps, thicker paint on Bonsignori's</li>
+        <li>The bare wall above the cabinets, where the portraits hung</li>
+        <li>The iron frame of the globe, the one part Cosimo would recognize</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://mostre2.museogalileo.it/palazzovecchio-guardaroba/index.php/en/">the room in 3D, map by map, from the Museo Galileo</a> · <a href="https://artsandculture.google.com/partner/palazzo-vecchio-museum?hl=en">the museum on Google Arts &amp; Culture</a> · <a href="https://commons.wikimedia.org/wiki/File:Sala_del_mappamondo_01-edit.jpg">the photograph at full size</a></p>
+      <a class="back" href="/florence/#palazzo-vecchio">Back to Florence</a>
+    </article>
+  </section>
+
+  <section id="sources">
+    <div class="mono">Where the facts come from</div>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://cultura.comune.fi.it/system/files/2024-01/PV_ENG.pdf">Musei Civici Fiorentini: Palazzo Vecchio, visitor guide (PDF)</a></li>
+      <li><a href="https://www.finestresullarte.info/en/museums/florence-sala-delle-carte-geografiche-reopens-restored-at-palazzo-vecchio">Finestre sull'Arte: Sala delle Carte Geografiche reopens restored at Palazzo Vecchio</a></li>
+      <li><a href="https://www.medievalists.net/2025/02/renaissance-map-room-in-florence-restored-after-three-year-conservation-effort/">Medievalists.net: Renaissance map room in Florence restored</a></li>
+      <li><a href="https://firenzemadeintuscany.com/en/article/the-first-restoration-in-the-history-of-the-map-room-in-palazzo-vecchio-is">Firenze Made in Tuscany: The Hall of Maps in Palazzo Vecchio</a></li>
+      <li><a href="https://www.museogalileo.it/en/activities/news/the-map-room-website-is-online.html">Museo Galileo: The Map Room website</a></li>
+    </ul>
+  </section>
+
+  <footer class="mono">
+    <a href="/">beforeyougo.art</a>
+    <a href="/florence/">Florence</a>
+  </footer>
+
+</div>
+<script>
+  document.querySelectorAll('.key').forEach(function (k) {
+    var b = k.querySelector('.toggle'), m = k.querySelector('.marked');
+    if (!b || !m) return;
+    b.addEventListener('click', function () {
+      var off = m.classList.toggle('plain');
+      b.textContent = off ? 'Show the numbers' : 'Hide the numbers';
+      b.setAttribute('aria-pressed', off ? 'true' : 'false');
+    });
+  });
+</script>
+</body>
+</html>
