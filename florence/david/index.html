@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Look closer: Michelangelo, David · Florence · Before You Go</title>
+<meta name="description" content="A closer look at Michelangelo's David in the Galleria dell'Accademia, Florence: what he is doing, and how to read the statue from the front and the back.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1d1b18;
+    --muted: #6f685d;
+    --rule: #cfc6b6;
+    --accent: #9c3d22;
+    --card: #ece5d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --ink: #efe9dd;
+      --muted: #9a9284;
+      --rule: #3a362f;
+      --accent: #e08a66;
+      --card: #201d19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .mono {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-color: var(--accent); }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Top bar */
+  .top {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--rule);
+  }
+  .top a { text-decoration: none; }
+  .brand { font-style: italic; font-size: 1.05rem; }
+
+  /* Hero */
+  .hero { padding: clamp(2.5rem, 9vw, 5rem) 0 clamp(2rem, 6vw, 3.5rem); }
+  h1 {
+    font-size: clamp(3.5rem, 17vw, 7.5rem);
+    font-weight: 400; line-height: 0.95; letter-spacing: -0.02em;
+    margin: 0.5rem 0 1.75rem;
+  }
+  .lede {
+    font-size: clamp(1.3rem, 4.6vw, 1.7rem);
+    line-height: 1.35; margin: 0; text-wrap: pretty;
+  }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 2rem; }
+  .jump a { text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem; }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Sections */
+  section { padding: clamp(2rem, 7vw, 3.5rem) 0; border-top: 1px solid var(--rule); }
+  h2 {
+    font-size: clamp(1.7rem, 6vw, 2.3rem);
+    font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
+    margin: 0.35rem 0 1.5rem;
+  }
+  p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .note { color: var(--muted); font-size: 1rem; }
+
+  /* Top 5 entries */
+  .entry { padding: 2.25rem 0; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+  .entry:first-of-type { border-top: none; padding-top: 0; }
+  .entry:last-of-type { padding-bottom: 0; }
+  .entry-head { display: grid; grid-template-columns: auto 1fr; gap: 0.9rem; align-items: start; margin-bottom: 1.1rem; }
+  .num {
+    width: 2.4rem; height: 2.4rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.1rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1rem; font-weight: 600;
+  }
+  h3 { font-size: clamp(1.45rem, 5.4vw, 1.9rem); font-weight: 400; line-height: 1.15; margin: 0 0 0.35rem; }
+  .meta { margin: 0; line-height: 1.5; }
+  figure { margin: 0 0 1.1rem; }
+  .frame { background: var(--card); min-height: 8rem; }
+  figure img {
+    display: block; margin: 0 auto;
+    max-width: 100%; max-height: 85vh; width: auto; height: auto;
+  }
+  figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
+  .entry p:last-child { margin-bottom: 0; }
+  .back { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
+
+  /* Sources and footer */
+  .sources { font-size: 0.95rem; color: var(--muted); padding-left: 1.1rem; margin: 0; }
+  .sources li { margin-bottom: 0.4rem; }
+  footer {
+    border-top: 1px solid var(--rule); padding: 1.25rem 0 2.5rem;
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  footer a { text-decoration: none; }
+
+  /* Look-closer page */
+  h1 { font-size: clamp(2.6rem, 11.5vw, 5rem); line-height: 1; }
+  .crumb a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .crumb a:hover { color: var(--accent); border-color: var(--accent); }
+  .entry p strong { font-weight: 600; }
+  .focus { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  .focus li { padding: 0.45rem 0 0.45rem 1.4rem; border-top: 1px solid var(--rule); position: relative; font-size: 1.05rem; line-height: 1.45; }
+  .focus li:last-child { border-bottom: 1px solid var(--rule); }
+  .focus li::before { content: ""; position: absolute; left: 0.2rem; top: 1rem; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+  .label { margin: 1.6rem 0 0.6rem; }
+  .explore { font-size: 0.95rem; color: var(--muted); }
+
+  /* Reading key */
+  .key { margin: 1.75rem 0; padding: 1.1rem 1rem 1.2rem; background: var(--card); border-radius: 0.5rem; }
+  .key h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.4rem; line-height: 1.2; }
+  .key .note { margin: 0 0 0.9rem; }
+  .jump { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; }
+  .jump a { text-decoration: none; border-bottom: none; padding-bottom: 0; font-size: 1.1rem; line-height: 1.3; color: var(--accent); }
+  .jump a::after { content: " \2193"; }
+  .jump a:hover { text-decoration: underline; color: var(--accent); }
+  .ends { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  @media (min-width: 40rem) { .jump { flex-direction: row; gap: 2rem; } }
+  .marked { position: relative; display: block; background: var(--bg); min-height: 8rem; }
+  .marked img { display: block; width: 100%; height: auto; }
+  .marked .m {
+    position: absolute; transform: translate(-50%, -50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg); border: 1.5px solid var(--bg);
+    display: grid; place-items: center;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .marked.plain .m { display: none; }
+  .key figcaption { margin-top: 0.6rem; }
+  .toggle {
+    font: inherit; font-size: 0.85rem; color: var(--muted); background: none; cursor: pointer;
+    border: 1px solid var(--rule); border-radius: 0.4rem; padding: 0.3rem 0.7rem; margin-top: 0.75rem;
+  }
+  .toggle:hover { color: var(--accent); border-color: var(--accent); }
+  @media (min-width: 40rem) {
+    .marked .m { width: 1.75rem; height: 1.75rem; font-size: 0.85rem; }
+    .rings.two { columns: 2; column-gap: 1.5rem; }
+    .rings.two li { break-inside: avoid; }
+  }
+  .rings { list-style: none; margin: 1rem 0 0; padding: 0; counter-reset: ring; }
+  .rings li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; }
+  .rings li::before {
+    counter-increment: ring; content: counter(ring);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.05rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .rings li.c::before { counter-increment: none; content: ""; border-radius: 0.2rem; opacity: 0.45; }
+  .rings b { font-weight: 600; }
+  .rings span { color: var(--muted); }
+  @media (min-width: 40rem) {
+    .key { padding: 1.25rem 1.4rem 1.4rem; }
+    .key-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 1.25rem; align-items: center; }
+    .rings { margin-top: 0; }
+  }
+
+  /* Front and back, side by side */
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+  .pair .side { margin: 0 0 0.3rem; }
+  @media (max-width: 39.99rem) {
+    .pair .m { width: 1.25rem; height: 1.25rem; font-size: 0.65rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="/">Before you go</a>
+    <span class="mono">Look closer</span>
+  </header>
+
+  <div class="hero">
+    <div class="mono crumb"><a href="/florence/#david">Florence</a> · Look closer</div>
+    <h1>David</h1>
+    <p class="lede">A boy who has not thrown the stone yet, carved for a roof and set at the town hall door.</p>
+  </div>
+
+  <section id="statue">
+    <div class="mono">In the Galleria dell'Accademia</div>
+    <h2>How to read it</h2>
+
+    <article class="entry" id="david">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>Michelangelo, David</h3>
+          <p class="meta mono">1501 to 1504 · Marble, 517 cm tall · Galleria dell'Accademia</p>
+        </div>
+      </div>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>Six things, front and back</h4>
+        <p class="note">Start at his face and work down, then walk around to the back.</p>
+        <figure style="margin: 0;">
+          <div class="pair">
+            <div>
+              <div class="mono side">Front</div>
+              <div class="marked">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%27David%27_by_Michelangelo_Fir_JBU005_denoised.jpg?width=900" alt="Michelangelo's David from the front, the whole statue on its base, marked with numbers 1 to 6">
+                <span class="m" style="left: 31%; top: 10.5%;" aria-hidden="true">1</span>
+                <span class="m" style="left: 64%; top: 24%;" aria-hidden="true">2</span>
+                <span class="m" style="left: 19%; top: 58%;" aria-hidden="true">3</span>
+                <span class="m" style="left: 31%; top: 85%;" aria-hidden="true">4</span>
+                <span class="m" style="left: 65%; top: 71%;" aria-hidden="true">5</span>
+                <span class="m" style="left: 70%; top: 37%;" aria-hidden="true">6</span>
+              </div>
+            </div>
+            <div>
+              <div class="mono side">Back</div>
+              <div class="marked">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Galleria%20dell%27Accademia%20Michelangelo%E2%80%99s%20David%2C%20Florence%202019%20-%2048170171006.jpg?width=900" alt="Michelangelo's David from behind, with the strap of the sling running across his back, marked with the numbers 2, 3 and 4">
+                <span class="m" style="left: 60%; top: 21%;" aria-hidden="true">2</span>
+                <span class="m" style="left: 82%; top: 46%;" aria-hidden="true">3</span>
+                <span class="m" style="left: 62%; top: 77%;" aria-hidden="true">4</span>
+              </div>
+            </div>
+          </div>
+          <figcaption>Front: photo by <a href="https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU005_denoised.jpg">Jörg Bittner Unna</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Back: photo by <a href="https://commons.wikimedia.org/wiki/File:Galleria%20dell%27Accademia%20Michelangelo%E2%80%99s%20David%2C%20Florence%202019%20-%2048170171006.jpg">George M. Groutas</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Both via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>The head.</b> <span>Turned sharply to his left, watching.</span></div></li>
+          <li><div><b>The sling.</b> <span>One end in the left hand at the shoulder. From behind, the strap crosses his back.</span></div></li>
+          <li><div><b>The right hand.</b> <span>Holds the other end of the sling. Too big for the body, with the veins standing out.</span></div></li>
+          <li><div><b>The right leg and the tree stump.</b> <span>They carry the weight.</span></div></li>
+          <li><div><b>The left leg.</b> <span>Loose, set a little forward.</span></div></li>
+          <li><div><b>The left arm.</b> <span>Broken into three pieces in 1527 and mended.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>What you're looking at.</strong> David, the shepherd boy of the Bible, a moment before he fights the giant Goliath. In the story he turns down the king's armor and goes out with a sling and a few stones. So he stands naked, and the sling is the only thing he carries. His left hand holds one end at the shoulder. The strap runs down his back to his right hand, which holds the other end. You have to walk around the statue to follow it. There is no giant here, no sword and no severed head. His weight rests on his right leg, and a carved tree stump behind that leg helps to hold up the marble. The left leg is loose. The body is at rest. The face is not. His head is turned sharply to his left, and he is watching something you cannot see. The statue is just over five meters tall.</p>
+
+      <p><strong>Why it's artistically significant.</strong> Florence already had famous Davids. The bronzes by Donatello and Verrocchio show a boy after the fight, with the giant's head at his feet. Michelangelo left the giant out, which no artist in Florence had done before, and chose the moment before anything happens. The pose comes from ancient statues: the weight on one leg, the other leg free. The size was new. This was the first colossal marble statue made since ancient times. He carved it from a block that another sculptor had started and given up decades earlier. That may be why David is so thin when you see him from the side. The head and the right hand are too big for the body. One explanation is that the statue was meant to be seen from far below.</p>
+
+      <p><strong>Why it matters for the story.</strong> The overseers of the cathedral ordered it as one of a row of prophets high on the roofline. It never went up. In 1504 thirty citizens met to decide where it should stand, Leonardo da Vinci and Botticelli among them. It went to the door of the town hall, where it took the place of a bronze by Donatello. The Medici had been driven out ten years earlier. A boy who beats a giant suited a small republic with powerful enemies, and David came to stand for it. The sling and the tree stump were covered in gold, all of it now gone. Then the statue took the blows. In 1527, during a revolt against the Medici, things thrown from the windows of the town hall broke the left arm into three pieces. It was mended in 1543 on the orders of Duke Cosimo I, a Medici. The statue stood outdoors until 1873, when it was moved here. A copy has stood at the town hall door since 1910.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The veins on the back of the right hand</li>
+        <li>The size of the head and the right hand against the rest of him</li>
+        <li>The strap of the sling, from behind</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://www.vam.ac.uk/articles/the-story-of-michelangelos-david">the story of the statue, from the V&amp;A</a> · <a href="https://www.vam.ac.uk/blog/projects/guest-post-the-restoration-of-michelangelos-david-and-the-interventions-by-clemente-papi">the restoration, by a former director of the Accademia</a> · <a href="https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU005_denoised.jpg">the statue at full size</a></p>
+      <a class="back" href="/florence/#david">Back to Florence</a>
+    </article>
+  </section>
+
+  <section id="sources">
+    <div class="mono">Where the facts come from</div>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://en.wikipedia.org/wiki/David_(Michelangelo)">Wikipedia: David (Michelangelo)</a></li>
+      <li><a href="https://www.vam.ac.uk/blog/projects/guest-post-the-restoration-of-michelangelos-david-and-the-interventions-by-clemente-papi">V&amp;A, Franca Falletti: The restoration of Michelangelo's David</a></li>
+      <li><a href="https://www.vam.ac.uk/articles/the-story-of-michelangelos-david">V&amp;A: The story of Michelangelo's David</a></li>
+      <li><a href="https://www.visittuscany.com/en/ideas/michelangelos-david-some-facts-you-might-not-know/">Visit Tuscany: Michelangelo's David, some facts you might not know</a></li>
+    </ul>
+  </section>
+
+  <footer class="mono">
+    <a href="/">beforeyougo.art</a>
+    <a href="/florence/">Florence</a>
+  </footer>
+
+</div>
+<script>
+  document.querySelectorAll('.key').forEach(function (k) {
+    var b = k.querySelector('.toggle'), ms = k.querySelectorAll('.marked');
+    if (!b || !ms.length) return;
+    b.addEventListener('click', function () {
+      var off = b.getAttribute('aria-pressed') !== 'true';
+      ms.forEach(function (m) { m.classList.toggle('plain', off); });
+      b.textContent = off ? 'Show the numbers' : 'Hide the numbers';
+      b.setAttribute('aria-pressed', off ? 'true' : 'false');
+    });
+  });
+</script>
+</body>
+</html>
