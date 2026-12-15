@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michelangelo · Before You Go</title>
+<meta name="description" content="How Michelangelo's work changed over almost sixty years, and who he made it for, told through five works in Florence and Rome.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1d1b18;
+    --muted: #6f685d;
+    --rule: #cfc6b6;
+    --accent: #9c3d22;
+    --card: #ece5d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --ink: #efe9dd;
+      --muted: #9a9284;
+      --rule: #3a362f;
+      --accent: #e08a66;
+      --card: #201d19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .mono {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-color: var(--accent); }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Top bar */
+  .top {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--rule);
+  }
+  .top a { text-decoration: none; }
+  .brand { font-style: italic; font-size: 1.05rem; }
+
+  /* Hero */
+  .hero { padding: clamp(2.5rem, 9vw, 5rem) 0 clamp(2rem, 6vw, 3.5rem); }
+  h1 {
+    font-size: clamp(3.5rem, 17vw, 7.5rem);
+    font-weight: 400; line-height: 0.95; letter-spacing: -0.02em;
+    margin: 0.5rem 0 1.75rem;
+  }
+  .lede {
+    font-size: clamp(1.3rem, 4.6vw, 1.7rem);
+    line-height: 1.35; margin: 0; text-wrap: pretty;
+  }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 2rem; }
+  .jump a { text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem; }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Sections */
+  section { padding: clamp(2rem, 7vw, 3.5rem) 0; border-top: 1px solid var(--rule); }
+  h2 {
+    font-size: clamp(1.7rem, 6vw, 2.3rem);
+    font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
+    margin: 0.35rem 0 1.5rem;
+  }
+  p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .note { color: var(--muted); font-size: 1rem; }
+
+  /* Top 5 entries */
+  .entry { padding: 2.25rem 0; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+  .entry:first-of-type { border-top: none; padding-top: 0; }
+  .entry:last-of-type { padding-bottom: 0; }
+  .entry-head { display: grid; grid-template-columns: auto 1fr; gap: 0.9rem; align-items: start; margin-bottom: 1.1rem; }
+  .num {
+    width: 2.4rem; height: 2.4rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.1rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1rem; font-weight: 600;
+  }
+  h3 { font-size: clamp(1.45rem, 5.4vw, 1.9rem); font-weight: 400; line-height: 1.15; margin: 0 0 0.35rem; }
+  .meta { margin: 0; line-height: 1.5; }
+  figure { margin: 0 0 1.1rem; }
+  .frame { background: var(--card); min-height: 8rem; }
+  figure img {
+    display: block; margin: 0 auto;
+    max-width: 100%; max-height: 85vh; width: auto; height: auto;
+  }
+  figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
+  .entry p:last-child { margin-bottom: 0; }
+  .back { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
+
+  /* Sources and footer */
+  .sources { font-size: 0.95rem; color: var(--muted); padding-left: 1.1rem; margin: 0; }
+  .sources li { margin-bottom: 0.4rem; }
+  footer {
+    border-top: 1px solid var(--rule); padding: 1.25rem 0 2.5rem;
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  footer a { text-decoration: none; }
+
+  /* Artist page */
+  h1 { font-size: clamp(2.6rem, 11.5vw, 5rem); line-height: 1; }
+  .crumb a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .crumb a:hover { color: var(--accent); border-color: var(--accent); }
+  .entry p strong { font-weight: 600; }
+  .focus { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  .focus li { padding: 0.45rem 0 0.45rem 1.4rem; border-top: 1px solid var(--rule); position: relative; font-size: 1.05rem; line-height: 1.45; }
+  .focus li:last-child { border-bottom: 1px solid var(--rule); }
+  .focus li::before { content: ""; position: absolute; left: 0.2rem; top: 1rem; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+  .label { margin: 1.6rem 0 0.6rem; }
+  .explore { font-size: 0.95rem; color: var(--muted); }
+
+  .jump { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; }
+  .jump a { text-decoration: none; border-bottom: none; padding-bottom: 0; font-size: 1.1rem; line-height: 1.3; color: var(--accent); }
+  .jump a::after { content: " \2193"; }
+  .jump a:hover { text-decoration: underline; color: var(--accent); }
+  .ends { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  @media (min-width: 40rem) { .jump { flex-direction: row; flex-wrap: wrap; gap: 0.6rem 2rem; } }
+  .scene p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+
+  <header class="top">
+    <a class="brand" href="/">Before you go</a>
+    <span class="mono">The artist</span>
+  </header>
+
+  <div class="hero">
+    <div class="mono crumb">Sculptor, painter, architect · Florence and Rome, 1475–1564</div>
+    <h1>Michelangelo</h1>
+    <p class="lede">Five works, almost sixty years, and one man who served both sides of Florence.</p>
+    <nav class="jump" aria-label="On this page">
+      <a href="#pieta">Pietà</a>
+      <a href="#david">David</a>
+      <a href="#sistine">Sistine ceiling</a>
+      <a href="#medici-tombs">Medici tombs</a>
+      <a href="#florence-pieta">Florence Pietà</a>
+    </nav>
+  </div>
+
+  <section id="scene" class="scene">
+    <div class="mono">Setting the scene</div>
+    <h2>A Florentine life</h2>
+    <p>Michelangelo Buonarroti was born in 1475 and grew up in Florence. At 13 he was apprenticed to the painter Ghirlandaio. A year later Lorenzo de' Medici, who ran the city, asked for the workshop's two best pupils, and Michelangelo was one of them. The Medici were his first patrons.</p>
+    <p>Then the sides began to change. The Medici were driven out in 1494 and he left too. He made his name in Rome, came home to carve the David for the republic, and was called back to Rome by a pope. By 1516 he was working for the Medici again, who now held the papacy. In 1520 they set him to build their burial chapel at San Lorenzo.</p>
+    <p>In 1527 Florence threw the Medici out once more, and Michelangelo sided with the city. Two years later the Medici pope, Clement VII, sent an army to take Florence back. Michelangelo was put in charge of the city's fortifications, against the man who was paying him for the tombs. That September he lost his nerve and fled to Venice, and the city declared him an outlaw. He came back and served through a siege of ten months. When Florence fell in 1530 he went into hiding. The story is that he spent about two months in a small room under the Medici chapel itself, and the charcoal drawings on its walls may be his. The pope pardoned him on one condition: that he go back to the tombs. He did.</p>
+    <p>In 1534 he left for Rome and never saw Florence again. He lived thirty more years there, painted the Last Judgment and took charge of building St. Peter's. He died in 1564 at 88, and his body was brought home to the church of Santa Croce. Through all of it he was a sculptor first. These five works show what he did with the human body, from a flawless polish to figures left half in the stone.</p>
+  </section>
+
+  <section id="works">
+    <div class="mono">Five works, in order</div>
+    <h2>How his work changed</h2>
+
+    <article class="entry" id="pieta">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">1</div>
+        <div>
+          <h3>Michelangelo, Pietà</h3>
+          <p class="meta mono">1498–1499 · Marble, 174 × 195 cm · St. Peter's Basilica, Rome</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%27s_Piet%C3%A0_Saint_Peter%27s_Basilica_Vatican_City.jpg?width=800" alt="Michelangelo's Pietà: Mary seated, holding the dead Christ across her lap, her dress spread wide beneath him"></div>
+        <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Michelangelo%27s_Piet%C3%A0_Saint_Peter%27s_Basilica_Vatican_City.jpg">Jebulon</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> Mary holds the dead Christ across her lap. She looks younger than her son. A band across her chest carries the sculptor's name.</p>
+
+      <p><strong>Why it's artistically significant.</strong> A grown man lies across a woman's lap and it looks natural. The group is built as a pyramid, and her wide dress is its base. He finished it at 24, and it is the only work he ever signed.</p>
+
+      <p><strong>Why it matters for the story.</strong> This is the starting point: a young Florentine in Rome, working for a French cardinal, showing that he can finish marble more finely than anyone.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The signature on the band across her chest</li>
+        <li>Mary's face, younger than her son's</li>
+        <li>The folds of her dress, which hide how large she is</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://commons.wikimedia.org/wiki/File:Michelangelo%27s_Piet%C3%A0_Saint_Peter%27s_Basilica_Vatican_City.jpg">the statue at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#david">Next: David</a>
+      </div>
+    </article>
+
+    <article class="entry" id="david">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">2</div>
+        <div>
+          <h3>Michelangelo, David</h3>
+          <p class="meta mono">1501–1504 · Marble, 517 cm tall · Galleria dell'Accademia, Florence</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/%27David%27_by_Michelangelo_Fir_JBU005_denoised.jpg?width=800" alt="Michelangelo's David from the front: a standing nude youth, his head turned to his left, a sling over his left shoulder"></div>
+        <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU005_denoised.jpg">Jörg Bittner Unna</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> The shepherd boy of the Bible a moment before he fights the giant Goliath. He carries only a sling. There is no giant.</p>
+
+      <p><strong>Why it's artistically significant.</strong> It has the finish of the Pietà at five meters tall, the first colossal marble statue since ancient times. The drama is inside the figure: the body is at rest and the face is not.</p>
+
+      <p><strong>Why it matters for the story.</strong> He carved it for the republic, and it stood at the door of the town hall as the city's emblem. A year after it was unveiled, the pope called him to Rome.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The veins on the back of the right hand</li>
+        <li>The head and right hand, too big for the body</li>
+        <li>The strap of the sling, from behind</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="/florence/david/">the full reading key, front and back</a> · <a href="https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU005_denoised.jpg">the statue at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#pieta">Previous: Pietà</a>
+        <a class="back" href="#sistine">Next: Sistine ceiling</a>
+      </div>
+    </article>
+
+    <article class="entry" id="sistine">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">3</div>
+        <div>
+          <h3>Michelangelo, Sistine Chapel ceiling</h3>
+          <p class="meta mono">1508–1512 · Fresco · Sistine Chapel, Vatican City</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sistine_Chapel_ceiling,_Creation_of_Adam.jpg?width=800" alt="Part of the Sistine Chapel ceiling: God reaching toward Adam in the central panel, with seated nude youths at the corners of the scenes around it"></div>
+        <figcaption>Fresco in the public domain. Photograph by Burkhard Mücke, via <a href="https://commons.wikimedia.org/wiki/File:Sistine_Chapel_ceiling,_Creation_of_Adam.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> The ceiling of the pope's chapel, covered with scenes from the Book of Genesis. The best known shows God reaching out to give life to Adam.</p>
+
+      <p><strong>Why it's artistically significant.</strong> He did not think of himself as a painter and did not want the job. The pope asked for twelve apostles, and Michelangelo talked him into a free hand. The figures have the weight and muscle of statues.</p>
+
+      <p><strong>Why it matters for the story.</strong> He was now working for popes. Julius II had brought him to Rome for a tomb with forty statues, and that tomb dragged on for forty years.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The gap between the two fingers</li>
+        <li>The seated nude youths around the scenes</li>
+        <li>How much the painted bodies look carved</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://commons.wikimedia.org/wiki/File:Sistine_Chapel_ceiling,_Creation_of_Adam.jpg">the photograph at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#david">Previous: David</a>
+        <a class="back" href="#medici-tombs">Next: Medici tombs</a>
+      </div>
+    </article>
+
+    <article class="entry" id="medici-tombs">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">4</div>
+        <div>
+          <h3>Michelangelo, The Medici tombs</h3>
+          <p class="meta mono">1520–1534 · Marble · New Sacristy, San Lorenzo, Florence</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo,_tomba_di_Giuliano_de%27_Medici_duca_di_Nemours,_1526-1534,_01.jpg?width=800" alt="The tomb of Giuliano de' Medici: the duke seated in a niche above his coffin, with the figures of Night and Day lying on its lid and an empty niche on each side of him"></div>
+        <figcaption>The tomb of Giuliano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Michelangelo,_tomba_di_Giuliano_de%27_Medici_duca_di_Nemours,_1526-1534,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> Two tombs face each other, made for two Medici dukes, Giuliano and Lorenzo. Each duke sits above his coffin. On the lids lie four figures: Day and Night, Dusk and Dawn.</p>
+
+      <p><strong>Why it's artistically significant.</strong> He designed the room and the sculpture together. A perfect finish is no longer the aim. The face of Day is barely roughed out, and some statues he planned were never made.</p>
+
+      <p><strong>Why it matters for the story.</strong> This is the work he left to defend the republic, and the work he returned to as the price of his pardon. He walked away from it in 1534. Others put the chapel in order after him.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The face of Day, hardly begun</li>
+        <li>The empty niches beside Giuliano</li>
+        <li>The trapdoor to the hidden room, open by reservation</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://commons.wikimedia.org/wiki/File:Michelangelo,_tomba_di_Giuliano_de%27_Medici_duca_di_Nemours,_1526-1534,_01.jpg">the tomb at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#sistine">Previous: Sistine ceiling</a>
+        <a class="back" href="#florence-pieta">Next: Florence Pietà</a>
+      </div>
+    </article>
+
+    <article class="entry" id="florence-pieta">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">5</div>
+        <div>
+          <h3>Michelangelo, The Florence Pietà</h3>
+          <p class="meta mono">About 1547–1555 · Marble, 277 cm tall · Museo dell'Opera del Duomo, Florence</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Pieta_Bandini_Opera_Duomo_Florence_n01.jpg?width=800" alt="Michelangelo's Florence Pietà: the dead Christ sliding down, held by Mary, Mary Magdalene and a hooded old man who stands above them"></div>
+        <figcaption>Photo from 2012, before the statue was cleaned in 2019 to 2021: <a href="https://commons.wikimedia.org/wiki/File:Pieta_Bandini_Opera_Duomo_Florence_n01.jpg">Marie-Lan Nguyen</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons</figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> Four figures. The dead Christ slides down, held by his mother, by Mary Magdalene and by a hooded old man, usually called Nicodemus. The old man's face is thought to be Michelangelo's own.</p>
+
+      <p><strong>Why it's artistically significant.</strong> He began it in his seventies for his own tomb, then gave it up. The old story, told by the writer Vasari, is that he attacked it one night in 1555 and broke off several limbs. The restorers who cleaned it in 2021 doubt this, and found marble full of tiny cracks. A pupil pieced it together, but Christ's left leg is still missing.</p>
+
+      <p><strong>Why it matters for the story.</strong> This is the end of the arc: from a surface without a flaw at 24 to a group he gave up and left unfinished. He never came back to Florence. This statue did.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The face under the hood</li>
+        <li>Where Christ's left leg should be</li>
+        <li>Mary Magdalene, reworked by the pupil</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://www.friendsofflorence.org/media/restoration-of-michelangelos-bandini-pieta-completed-with-support-from-the-friends-of-florence-foundation/">the restoration of 2019 to 2021</a> · <a href="https://commons.wikimedia.org/wiki/File:Pieta_Bandini_Opera_Duomo_Florence_n01.jpg">the statue at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#medici-tombs">Previous: Medici tombs</a>
+        <a class="back" href="#top">Back to the top</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="sources">
+    <div class="mono">Where the facts come from</div>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://en.wikipedia.org/wiki/Michelangelo">Wikipedia: Michelangelo</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Siege_of_Florence_(1529%E2%80%931530)">Wikipedia: Siege of Florence (1529–1530)</a></li>
+      <li><a href="https://artsandculture.google.com/asset/13a-study-of-a-fortification-for-the-porta-al-prato-of-ognissanti-0002/3gFzrElligYYgQ">Casa Buonarroti: Michelangelo's study of a fortification for a city gate</a></li>
+      <li><a href="https://www.thehistoryblog.com/archives/25920">The History Blog: Michelangelo's prisoner graffiti</a></li>
+      <li><a href="https://news.artnet.com/art-world/art-bites-michelangelo-hide-from-pope-2669396">Artnet: Why Michelangelo spent months hiding from the pope</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Piet%C3%A0_(Michelangelo)">Wikipedia: Pietà (Michelangelo)</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/David_(Michelangelo)">Wikipedia: David (Michelangelo)</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling">Wikipedia: Sistine Chapel ceiling</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Sagrestia_Nuova">Wikipedia: Sagrestia Nuova</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/The_Deposition_(Michelangelo)">Wikipedia: The Deposition (Michelangelo)</a></li>
+      <li><a href="https://ansa.it/english/news/lifestyle/arts/2021/09/24/restoration-of-michelangelos-2nd-pieta-completed_ea7298ed-364b-4272-8136-104158c83c44.html">ANSA: Restoration of Michelangelo's second Pietà completed</a></li>
+      <li><a href="https://www.stone-ideas.com/92147/restoration-michelangelo-pieta-bandini/">Stone-Ideas: The restoration of the Pietà Bandini</a></li>
+    </ul>
+  </section>
+
+  <footer class="mono">
+    <a href="/">beforeyougo.art</a>
+    <a href="/florence/">Florence</a>
+  </footer>
+
+</div>
+</body>
+</html>
