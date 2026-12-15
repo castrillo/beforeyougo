@@ -128,6 +128,16 @@
   .label { margin: 1.6rem 0 0.6rem; }
   .explore { font-size: 0.95rem; color: var(--muted); }
 
+  /* Link to the artist page */
+  .artist {
+    display: block; margin: 2rem 0 0.25rem; padding: 1rem 1.1rem 1.1rem;
+    background: var(--accent); color: var(--bg); border-radius: 0.5rem; text-decoration: none;
+  }
+  .artist .mono { color: inherit; opacity: 0.85; }
+  .artist b { display: block; font-weight: 400; font-size: clamp(1.45rem, 5.4vw, 1.9rem); line-height: 1.15; margin: 0.3rem 0 0; }
+  .artist b::after { content: " \2192"; }
+  .artist:hover b { text-decoration: underline; text-underline-offset: 0.15em; }
+
   /* Reading key */
   .key { margin: 1.75rem 0; padding: 1.1rem 1rem 1.2rem; background: var(--card); border-radius: 0.5rem; }
   .key h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.4rem; line-height: 1.2; }
@@ -298,10 +308,13 @@
       </ul>
 
       <p class="explore">Explore: <a href="https://uffizi.it/en/artworks/birth-of-venus">the Uffizi's page on the painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg">the painting at full size</a></p>
+      <a class="artist" href="/botticelli/">
+        <span class="mono">The artist</span>
+        <b>Sandro Botticelli</b>
+      </a>
       <div class="ends">
         <a class="back" href="#primavera">Previous: Primavera</a>
         <a class="back" href="/florence/#primavera">Back to Florence</a>
-        <a class="back" href="/botticelli/">More about Botticelli</a>
       </div>
     </article>
   </section>
