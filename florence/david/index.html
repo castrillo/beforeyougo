@@ -182,9 +182,8 @@
     background: var(--accent); color: var(--bg); border-radius: 0.5rem; text-decoration: none;
   }
   .artist .mono { color: inherit; opacity: 0.85; }
-  .artist b { display: block; font-weight: 400; font-size: clamp(1.45rem, 5.4vw, 1.9rem); line-height: 1.15; margin: 0.3rem 0 0.35rem; }
+  .artist b { display: block; font-weight: 400; font-size: clamp(1.45rem, 5.4vw, 1.9rem); line-height: 1.15; margin: 0.3rem 0 0; }
   .artist b::after { content: " \2192"; }
-  .artist span.sub { display: block; font-size: 1rem; line-height: 1.4; opacity: 0.9; }
   .artist:hover b { text-decoration: underline; text-underline-offset: 0.15em; }
 
   /* Front and back, side by side */
@@ -279,7 +278,6 @@
       <a class="artist" href="/michelangelo/">
         <span class="mono">The artist</span>
         <b>Michelangelo</b>
-        <span class="sub">Five works, almost sixty years, and one man who served both sides of Florence.</span>
       </a>
       <a class="back" href="/florence/#david">Back to Florence</a>
     </article>
