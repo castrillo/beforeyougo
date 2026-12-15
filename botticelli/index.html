@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandro Botticelli · Before You Go</title>
+<meta name="description" content="How Sandro Botticelli's painting changed over thirty years, told through five works in Florence and London.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1d1b18;
+    --muted: #6f685d;
+    --rule: #cfc6b6;
+    --accent: #9c3d22;
+    --card: #ece5d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --ink: #efe9dd;
+      --muted: #9a9284;
+      --rule: #3a362f;
+      --accent: #e08a66;
+      --card: #201d19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .mono {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-color: var(--accent); }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Top bar */
+  .top {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--rule);
+  }
+  .top a { text-decoration: none; }
+  .brand { font-style: italic; font-size: 1.05rem; }
+
+  /* Hero */
+  .hero { padding: clamp(2.5rem, 9vw, 5rem) 0 clamp(2rem, 6vw, 3.5rem); }
+  h1 {
+    font-size: clamp(3.5rem, 17vw, 7.5rem);
+    font-weight: 400; line-height: 0.95; letter-spacing: -0.02em;
+    margin: 0.5rem 0 1.75rem;
+  }
+  .lede {
+    font-size: clamp(1.3rem, 4.6vw, 1.7rem);
+    line-height: 1.35; margin: 0; text-wrap: pretty;
+  }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 2rem; }
+  .jump a { text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem; }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Sections */
+  section { padding: clamp(2rem, 7vw, 3.5rem) 0; border-top: 1px solid var(--rule); }
+  h2 {
+    font-size: clamp(1.7rem, 6vw, 2.3rem);
+    font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
+    margin: 0.35rem 0 1.5rem;
+  }
+  p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .note { color: var(--muted); font-size: 1rem; }
+
+  /* Top 5 entries */
+  .entry { padding: 2.25rem 0; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+  .entry:first-of-type { border-top: none; padding-top: 0; }
+  .entry:last-of-type { padding-bottom: 0; }
+  .entry-head { display: grid; grid-template-columns: auto 1fr; gap: 0.9rem; align-items: start; margin-bottom: 1.1rem; }
+  .num {
+    width: 2.4rem; height: 2.4rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.1rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1rem; font-weight: 600;
+  }
+  h3 { font-size: clamp(1.45rem, 5.4vw, 1.9rem); font-weight: 400; line-height: 1.15; margin: 0 0 0.35rem; }
+  .meta { margin: 0; line-height: 1.5; }
+  figure { margin: 0 0 1.1rem; }
+  .frame { background: var(--card); min-height: 8rem; }
+  figure img {
+    display: block; margin: 0 auto;
+    max-width: 100%; max-height: 85vh; width: auto; height: auto;
+  }
+  figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
+  .entry p:last-child { margin-bottom: 0; }
+  .back { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
+
+  /* Sources and footer */
+  .sources { font-size: 0.95rem; color: var(--muted); padding-left: 1.1rem; margin: 0; }
+  .sources li { margin-bottom: 0.4rem; }
+  footer {
+    border-top: 1px solid var(--rule); padding: 1.25rem 0 2.5rem;
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  footer a { text-decoration: none; }
+
+  /* Artist page */
+  h1 { font-size: clamp(2.6rem, 11.5vw, 5rem); line-height: 1; }
+  .crumb a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .crumb a:hover { color: var(--accent); border-color: var(--accent); }
+  .entry p strong { font-weight: 600; }
+  .focus { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  .focus li { padding: 0.45rem 0 0.45rem 1.4rem; border-top: 1px solid var(--rule); position: relative; font-size: 1.05rem; line-height: 1.45; }
+  .focus li:last-child { border-bottom: 1px solid var(--rule); }
+  .focus li::before { content: ""; position: absolute; left: 0.2rem; top: 1rem; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+  .label { margin: 1.6rem 0 0.6rem; }
+  .explore { font-size: 0.95rem; color: var(--muted); }
+
+  .jump { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; }
+  .jump a { text-decoration: none; border-bottom: none; padding-bottom: 0; font-size: 1.1rem; line-height: 1.3; color: var(--accent); }
+  .jump a::after { content: " \2193"; }
+  .jump a:hover { text-decoration: underline; color: var(--accent); }
+  .ends { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  @media (min-width: 40rem) { .jump { flex-direction: row; flex-wrap: wrap; gap: 0.6rem 2rem; } }
+  .scene p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+
+  <header class="top">
+    <a class="brand" href="/">Before you go</a>
+    <span class="mono">The artist</span>
+  </header>
+
+  <div class="hero">
+    <div class="mono crumb">Painter · Florence, about 1445–1510</div>
+    <h1>Sandro Botticelli</h1>
+    <p class="lede">Five paintings, thirty years, and one line that changed its meaning.</p>
+    <nav class="jump" aria-label="On this page">
+      <a href="#fortitude">Fortitude</a>
+      <a href="#adoration">Adoration of the Magi</a>
+      <a href="#primavera">Primavera</a>
+      <a href="#annunciation">Cestello Annunciation</a>
+      <a href="#mystic-nativity">Mystic Nativity</a>
+    </nav>
+  </div>
+
+  <section id="scene" class="scene">
+    <div class="mono">Setting the scene</div>
+    <h2>A Florentine life</h2>
+    <p>Alessandro Filipepi, known as Botticelli, was born in Florence around 1445 and rarely left it. He probably began in a goldsmith's shop, then trained in the early 1460s under the painter Fra Filippo Lippi. By 1470 he ran his own workshop, and for two decades he was the favored painter of the Medici circle, with one spell in Rome in 1481–82 frescoing the walls of the Sistine Chapel.</p>
+    <p>In 1494 the Medici were expelled and the preacher Savonarola came to dominate the city. Botticelli's art turned severe and inward, fashion moved on to Leonardo and Michelangelo, and he died in 1510 largely forgotten.</p>
+    <p>One thing never changed: he drew with paint. These five pictures show what that line was asked to do, from imitation to elegance to alarm.</p>
+  </section>
+
+  <section id="works">
+    <div class="mono">Five works, in order</div>
+    <h2>How his painting changed</h2>
+
+    <article class="entry" id="fortitude">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">1</div>
+        <div>
+          <h3>Sandro Botticelli, Fortitude</h3>
+          <p class="meta mono">1470 · Tempera on wood, 167 × 87 cm · Uffizi Gallery, Florence</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli_-_Fortitude.jpg?width=800" alt="Botticelli's Fortitude: a young woman in armor seated on a marble throne, holding a mace across her lap and looking to one side"></div>
+        <figcaption>Painting in the public domain. Photograph via <a href="https://commons.wikimedia.org/wiki/File:Botticelli_-_Fortitude.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> A young woman in armor sits on a marble throne with a commander's mace across her lap. She personifies courage, one of seven Virtues ordered for Florence's merchants' court. A rival workshop painted the other six.</p>
+
+      <p><strong>Why it's artistically significant.</strong> It is his earliest dated work, and the sources show. The wistful face comes from Lippi, and the hard, metallic modeling from the sculptor-painters Pollaiuolo and Verrocchio.</p>
+
+      <p><strong>Why it matters for the story.</strong> This is the starting point: a 25-year-old proving he can match the leading shops on their own terms.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The glint on the armor, painted with a goldsmith's eye</li>
+        <li>Her sideways, distracted gaze</li>
+        <li>Hands that fidget instead of gripping</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://uffizi.it/en/artworks/fortitude">the Uffizi's page on the painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Botticelli_-_Fortitude.jpg">the painting at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#adoration">Next: Adoration of the Magi</a>
+      </div>
+    </article>
+
+    <article class="entry" id="adoration">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">2</div>
+        <div>
+          <h3>Sandro Botticelli, Adoration of the Magi</h3>
+          <p class="meta mono">About 1475 · Tempera on wood, 111 × 134 cm · Uffizi Gallery, Florence</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg?width=1200" alt="Botticelli's Adoration of the Magi: a crowd in fifteenth-century dress gathered around the Virgin and Child, who sit raised on a rock under a ruined roof"></div>
+        <figcaption>Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> The three kings kneel before the Virgin and Child, who are raised on a rock under a ruined roof. The crowd is contemporary Florence. By tradition the kings are portraits of the Medici, and the man in the yellow cloak at far right, staring out at you, is Botticelli.</p>
+
+      <p><strong>Why it's artistically significant.</strong> The space is deep and believable, every head is an individual, and the whole crowd funnels your eye to the Child. It is the most naturalistic picture he ever made.</p>
+
+      <p><strong>Why it matters for the story.</strong> It established him with the Medici and helped take him to Rome. It also shows what he could do and later chose not to.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The presumed self-portrait at far right</li>
+        <li>The eldest king touching the Child's foot</li>
+        <li>The peacock on the ruined wall</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://uffizi.it/en/artworks/boticelli-adoration-lami">the Uffizi's page on the painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg">the painting at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#fortitude">Previous: Fortitude</a>
+        <a class="back" href="#primavera">Next: Primavera</a>
+      </div>
+    </article>
+
+    <article class="entry" id="primavera">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">3</div>
+        <div>
+          <h3>Sandro Botticelli, Primavera</h3>
+          <p class="meta mono">About 1480 · Tempera on wood, 207 × 319 cm · Uffizi Gallery, Florence</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli-primavera.jpg?width=1200" alt="Botticelli's Primavera: nine figures from classical myth in a grove of orange trees, with Venus at the center"></div>
+        <figcaption>Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> Nine figures from classical myth stand in an orange grove. Venus is at the center, the three Graces dance, and Mercury stands at the left. At the right the wind Zephyr seizes the nymph Chloris, who becomes Flora, goddess of spring.</p>
+
+      <p><strong>Why it's artistically significant.</strong> Depth has gone. The figures are spread across the surface like a tapestry, tall and almost weightless, and outline does the work that shadow did five years earlier.</p>
+
+      <p><strong>Why it matters for the story.</strong> This is the mature style, and it is a choice: grace and rhythm over the realism his rivals were pursuing.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The Graces' interlaced fingers</li>
+        <li>Feet that barely press the grass</li>
+        <li>Flowers spilling from Chloris's mouth</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="/florence/botticelli/#primavera">the full reading key, figure by figure</a> · <a href="https://uffizi.it/en/artworks/botticelli-spring">the Uffizi's page on the painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg">the painting at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#adoration">Previous: Adoration of the Magi</a>
+        <a class="back" href="#annunciation">Next: Cestello Annunciation</a>
+      </div>
+    </article>
+
+    <article class="entry" id="annunciation">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">4</div>
+        <div>
+          <h3>Sandro Botticelli, Cestello Annunciation</h3>
+          <p class="meta mono">1489–90 · Tempera on wood, 150 × 156 cm · Uffizi Gallery, Florence</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_Annunciazione_di_Cestello.jpg?width=1200" alt="Botticelli's Cestello Annunciation: the angel Gabriel kneeling at the left and the Virgin Mary turning toward him at the right, with a doorway onto a landscape behind them"></div>
+        <figcaption>Painting in the public domain. Photograph via <a href="https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Annunciazione_di_Cestello.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> The angel Gabriel has just landed, with his veil still in the air, and kneels to tell Mary she will bear the son of God. She turns from her lectern, bending toward him and recoiling at once. Behind them a doorway opens onto a river landscape.</p>
+
+      <p><strong>Why it's artistically significant.</strong> The line that was languid in <em>Primavera</em> is now tense. The two bodies form a single diagonal, broken at the gap between their hands.</p>
+
+      <p><strong>Why it matters for the story.</strong> It was painted for a family chapel a few years before the Medici fell. Emotion is beginning to outweigh elegance.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The gap between the two hands</li>
+        <li>Gabriel's still-moving veil</li>
+        <li>Floor tiles pulling you toward the door</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://www.uffizi.it/en/artworks/annunciation-d9604d56-89bb-414c-ba3c-fd71f4d28eec">the Uffizi's page on the painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_Annunciazione_di_Cestello.jpg">the painting at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#primavera">Previous: Primavera</a>
+        <a class="back" href="#mystic-nativity">Next: Mystic Nativity</a>
+      </div>
+    </article>
+
+    <article class="entry" id="mystic-nativity">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">5</div>
+        <div>
+          <h3>Sandro Botticelli, Mystic Nativity</h3>
+          <p class="meta mono">1500 · Oil on canvas, 108.6 × 74.9 cm · National Gallery, London</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Mystic_Nativity_by_Sandro_Botticelli.jpg?width=800" alt="Botticelli's Mystic Nativity: the Virgin kneeling over the Child under a thatched shelter, a ring of angels dancing in a golden sky above and angels embracing men below"></div>
+        <figcaption>Painting in the public domain. Photograph via <a href="https://commons.wikimedia.org/wiki/File:Mystic_Nativity_by_Sandro_Botticelli.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> The Virgin kneels over the Child beneath a thatched shelter. Angels dance in a ring under a golden opening in the sky. Below, angels embrace men while small devils scuttle into cracks in the ground. A Greek inscription across the top places the picture in the troubles of Italy and ties it to the Book of Revelation.</p>
+
+      <p><strong>Why it's artistically significant.</strong> Mary is far larger than anyone else and the space no longer adds up, as in art from two centuries earlier. He knew perspective and set it aside. It is his only signed painting.</p>
+
+      <p><strong>Why it matters for the story.</strong> This is the end of the arc: the painter of Venus, after Savonarola, using line for prophecy instead of pleasure.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The ring of twelve angels</li>
+        <li>Devils at the bottom edge</li>
+        <li>The inscription, his only signature</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://www.nationalgallery.org.uk/paintings/sandro-botticelli-mystic-nativity">the National Gallery's page on the painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Mystic_Nativity_by_Sandro_Botticelli.jpg">the painting at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#annunciation">Previous: Cestello Annunciation</a>
+        <a class="back" href="#top">Back to the top</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="sources">
+    <div class="mono">Where the facts come from</div>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://uffizi.it/en/artworks/fortitude">Uffizi Galleries: Fortitude, Sandro Botticelli</a></li>
+      <li><a href="https://uffizi.it/en/artworks/boticelli-adoration-lami">Uffizi Galleries: Adoration of the Magi, Sandro Botticelli</a></li>
+      <li><a href="https://uffizi.it/en/artworks/botticelli-spring">Uffizi Galleries: Spring, Sandro Botticelli</a></li>
+      <li><a href="https://www.uffizi.it/en/artworks/annunciation-d9604d56-89bb-414c-ba3c-fd71f4d28eec">Uffizi Galleries: Annunciation, Sandro Botticelli</a></li>
+      <li><a href="https://www.nationalgallery.org.uk/paintings/sandro-botticelli-mystic-nativity">National Gallery, London: Mystic Nativity, Sandro Botticelli</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Sandro_Botticelli">Wikipedia: Sandro Botticelli</a></li>
+    </ul>
+  </section>
+
+  <footer class="mono">
+    <a href="/">beforeyougo.art</a>
+    <a href="/florence/">Florence</a>
+  </footer>
+
+</div>
+</body>
+</html>
