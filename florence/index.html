@@ -87,19 +87,25 @@
   .listen audio { display: block; width: 100%; margin-top: 0.6rem; }
 
   /* Timeline */
-  .timeline { list-style: none; margin: 0; padding: 0; position: relative; }
-  .timeline::before {
-    content: ""; position: absolute; top: 0.6rem; bottom: 0.6rem;
-    left: calc(4.6rem + 0.9rem); width: 1px; background: var(--rule);
+  .timeline, .timeline .events { list-style: none; margin: 0; padding: 0; }
+  .timeline .century { padding: 1.25rem 0; border-top: 1px solid var(--rule); }
+  .timeline .century:first-child { border-top: none; padding-top: 0.25rem; }
+  .timeline .century:last-child { padding-bottom: 0; }
+  .timeline .c-name { font-size: 1.6rem; font-weight: 400; line-height: 1.1; margin: 0 0 0.3rem; }
+  .timeline .c-theme { font-size: 1rem; line-height: 1.4; color: var(--muted); margin: 0 0 0.6rem; }
+  .timeline .events { position: relative; }
+  .timeline .events::before {
+    content: ""; position: absolute; top: 0.9rem; bottom: 0.9rem;
+    left: 0.9rem; width: 1px; background: var(--rule);
   }
-  .timeline li {
-    display: grid; grid-template-columns: 4.6rem 1.8rem 1fr; align-items: start;
-    padding: 0.55rem 0; position: relative;
+  .timeline .events li {
+    display: grid; grid-template-columns: 1.8rem 1fr auto; column-gap: 0.6rem; align-items: start;
+    padding: 0.45rem 0; position: relative;
   }
   .timeline .date {
     font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-    font-size: 0.85rem; color: var(--muted); text-align: right; padding: 0.2rem 0.35rem 0 0;
-    font-variant-numeric: tabular-nums; line-height: 1.3;
+    font-size: 0.75rem; color: var(--muted); text-align: right; padding-top: 0.3rem;
+    font-variant-numeric: tabular-nums; line-height: 1.3; white-space: nowrap;
   }
   .timeline .dot {
     justify-self: center; margin-top: 0.5rem;
@@ -107,7 +113,6 @@
     background: var(--bg); border: 1px solid var(--muted); position: relative; z-index: 1;
   }
   .timeline .what { font-size: 1rem; line-height: 1.45; color: var(--muted); padding-top: 0.05rem; }
-  .timeline li.pick .date { color: var(--ink); }
   .timeline li.pick .what { color: var(--ink); }
   .timeline li.pick .dot {
     width: 1.6rem; height: 1.6rem; margin-top: 0; border: none;
@@ -122,6 +127,7 @@
   }
   .timeline li.pick a.go::after { content: " \2193"; }
   .timeline li.pick a.go:hover { text-decoration: underline; }
+  .timeline li.quiet .dot { visibility: hidden; }
 
   /* Top 5 entries */
   .entry { padding: 2.25rem 0; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
@@ -172,8 +178,8 @@
   footer a { text-decoration: none; }
 
   @media (min-width: 40rem) {
-    .timeline::before { left: calc(6rem + 1rem); }
-    .timeline li { grid-template-columns: 6rem 2rem 1fr; }
+    .timeline .century { display: grid; grid-template-columns: 9.5rem 1fr; column-gap: 1.5rem; align-items: start; }
+    .timeline .c-theme { margin-bottom: 0; font-size: 0.95rem; }
     .timeline .what { font-size: 1.05rem; }
   }
 </style>
@@ -218,56 +224,125 @@
   <section id="timeline">
     <div class="mono">1293 to 1737</div>
     <h2>Timeline</h2>
-    <p class="note">Eleven moments carry the story. The five numbered ones are things you can stand in front of.</p>
+    <p class="note">Six centuries, eleven moments. The five numbered ones are things you can stand in front of.</p>
     <ol class="timeline">
-      <li>
-        <span class="date">1293</span><span class="dot"></span>
-        <div class="what">The guilds pass a law that shuts the noble families out of government</div>
-      </li>
-      <li class="pick">
-        <span class="date">1299</span><span class="dot">1</span>
-        <div class="what">The guilds begin their town hall, the Palazzo Vecchio
+      <li class="century">
+        <div class="cent">
+          <h3 class="c-name">1200s</h3>
+          <p class="c-theme">The guilds take the city from the nobles.</p>
+        </div>
+        <ol class="events">
+          <li>
+            <span class="dot"></span>
+            <div class="what">The guilds pass a law that shuts the noble families out of government</div>
+            <span class="date">1293</span>
+          </li>
+          <li class="pick">
+            <span class="dot">1</span>
+            <div class="what">The guilds begin their town hall, the Palazzo Vecchio
           <a class="go" href="#palazzo-vecchio">Palazzo Vecchio</a></div>
+            <span class="date">1299</span>
+          </li>
+        </ol>
       </li>
-      <li>
-        <span class="date">1434</span><span class="dot"></span>
-        <div class="what">Cosimo de' Medici, the banker, returns from exile and runs the city without a title</div>
+      <li class="century">
+        <div class="cent">
+          <h3 class="c-name">1300s</h3>
+          <p class="c-theme">The guilds hold on, through plague and revolt.</p>
+        </div>
+        <ol class="events">
+          <li class="quiet">
+            <span class="dot"></span>
+            <div class="what">Wool makes the city rich. The Black Death strikes in 1348, and in 1378 the wool workers rise up and briefly share the government.</div>
+            <span class="date"></span>
+          </li>
+        </ol>
       </li>
-      <li class="pick">
-        <span class="date">1436</span><span class="dot">2</span>
-        <div class="what">Brunelleschi's dome is finished and the cathedral is consecrated
+      <li class="century">
+        <div class="cent">
+          <h3 class="c-name">1400s</h3>
+          <p class="c-theme">A banking family runs a republic without holding a title.</p>
+        </div>
+        <ol class="events">
+          <li>
+            <span class="dot"></span>
+            <div class="what">Cosimo de' Medici, the banker, returns from exile and runs the city without a title</div>
+            <span class="date">1434</span>
+          </li>
+          <li class="pick">
+            <span class="dot">2</span>
+            <div class="what">Brunelleschi's dome is finished and the cathedral is consecrated
           <a class="go" href="#dome">Brunelleschi's dome</a></div>
-      </li>
-      <li>
-        <span class="date">1478</span><span class="dot"></span>
-        <div class="what">The Pazzi conspiracy: Lorenzo de' Medici survives an attack at Mass in the cathedral, and his brother is killed</div>
-      </li>
-      <li class="pick">
-        <span class="date">About 1480</span><span class="dot">3</span>
-        <div class="what">Botticelli paints Primavera for a Medici house
+            <span class="date">1436</span>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <div class="what">The Pazzi conspiracy: Lorenzo de' Medici survives an attack at Mass in the cathedral, and his brother is killed</div>
+            <span class="date">1478</span>
+          </li>
+          <li class="pick">
+            <span class="dot">3</span>
+            <div class="what">Botticelli paints Primavera for a Medici house
           <a class="go" href="#primavera">Two Venuses</a></div>
+            <span class="date">About 1480</span>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <div class="what">A French army invades Italy, the Medici flee and the republic governs itself again</div>
+            <span class="date">1494</span>
+          </li>
+        </ol>
       </li>
-      <li>
-        <span class="date">1494</span><span class="dot"></span>
-        <div class="what">A French army invades Italy, the Medici flee and the republic governs itself again</div>
-      </li>
-      <li class="pick">
-        <span class="date">1504</span><span class="dot">4</span>
-        <div class="what">Michelangelo's David is unveiled at the door of the town hall
+      <li class="century">
+        <div class="cent">
+          <h3 class="c-name">1500s</h3>
+          <p class="c-theme">The republic's last years, then the Medici come back as dukes.</p>
+        </div>
+        <ol class="events">
+          <li class="pick">
+            <span class="dot">4</span>
+            <div class="what">Michelangelo's David is unveiled at the door of the town hall
           <a class="go" href="#david">David</a></div>
-      </li>
-      <li>
-        <span class="date">1530</span><span class="dot"></span>
-        <div class="what">The republic surrenders after a siege, and the Medici return as dukes</div>
-      </li>
-      <li class="pick">
-        <span class="date">1560</span><span class="dot">5</span>
-        <div class="what">Duke Cosimo I has Vasari begin the Uffizi; the corridor follows in 1565
+            <span class="date">1504</span>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <div class="what">The republic surrenders after a siege, and the Medici return as dukes</div>
+            <span class="date">1530</span>
+          </li>
+          <li class="pick">
+            <span class="dot">5</span>
+            <div class="what">Duke Cosimo I has Vasari begin the Uffizi; the corridor follows in 1565
           <a class="go" href="#uffizi">The Uffizi and the Vasari Corridor</a></div>
+            <span class="date">1560</span>
+          </li>
+        </ol>
       </li>
-      <li>
-        <span class="date">1737</span><span class="dot"></span>
-        <div class="what">Anna Maria Luisa, the last Medici, leaves the family collections to the state on condition they stay in Florence</div>
+      <li class="century">
+        <div class="cent">
+          <h3 class="c-name">1600s</h3>
+          <p class="c-theme">The Medici rule on as grand dukes, and the economy slides.</p>
+        </div>
+        <ol class="events">
+          <li class="quiet">
+            <span class="dot"></span>
+            <div class="what">Galileo is the court's mathematician from 1610. Plague returns in the 1630s, and a long economic decline sets in.</div>
+            <span class="date"></span>
+          </li>
+        </ol>
+      </li>
+      <li class="century">
+        <div class="cent">
+          <h3 class="c-name">1700s</h3>
+          <p class="c-theme">The family ends and the art stays.</p>
+        </div>
+        <ol class="events">
+          <li>
+            <span class="dot"></span>
+            <div class="what">Anna Maria Luisa, the last Medici, leaves the family collections to the state on condition they stay in Florence</div>
+            <span class="date">1737</span>
+          </li>
+        </ol>
       </li>
     </ol>
   </section>
@@ -377,6 +452,9 @@
       <li><a href="https://en.wikipedia.org/wiki/Uffizi">Wikipedia: Uffizi</a></li>
       <li><a href="https://en.wikipedia.org/wiki/Palazzo_Vecchio">Wikipedia: Palazzo Vecchio</a></li>
       <li><a href="https://en.wikipedia.org/wiki/Florence_Cathedral">Wikipedia: Florence Cathedral</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/History_of_Florence">Wikipedia: History of Florence</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Grand_Duchy_of_Tuscany">Wikipedia: Grand Duchy of Tuscany</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Cosimo_II_de%27_Medici">Wikipedia: Cosimo II de' Medici</a></li>
     </ul>
   </section>
 
