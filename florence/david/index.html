@@ -176,6 +176,17 @@
     .rings { margin-top: 0; }
   }
 
+  /* Link to the artist page */
+  .artist {
+    display: block; margin: 2rem 0 0.25rem; padding: 1rem 1.1rem 1.1rem;
+    background: var(--accent); color: var(--bg); border-radius: 0.5rem; text-decoration: none;
+  }
+  .artist .mono { color: inherit; opacity: 0.85; }
+  .artist b { display: block; font-weight: 400; font-size: clamp(1.45rem, 5.4vw, 1.9rem); line-height: 1.15; margin: 0.3rem 0 0.35rem; }
+  .artist b::after { content: " \2192"; }
+  .artist span.sub { display: block; font-size: 1rem; line-height: 1.4; opacity: 0.9; }
+  .artist:hover b { text-decoration: underline; text-underline-offset: 0.15em; }
+
   /* Front and back, side by side */
   .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
   .pair .side { margin: 0 0 0.3rem; }
@@ -265,6 +276,11 @@
       </ul>
 
       <p class="explore">Explore: <a href="https://www.vam.ac.uk/articles/the-story-of-michelangelos-david">the story of the statue, from the V&amp;A</a> · <a href="https://www.vam.ac.uk/blog/projects/guest-post-the-restoration-of-michelangelos-david-and-the-interventions-by-clemente-papi">the restoration, by a former director of the Accademia</a> · <a href="https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU005_denoised.jpg">the statue at full size</a></p>
+      <a class="artist" href="/michelangelo/">
+        <span class="mono">The artist</span>
+        <b>Michelangelo</b>
+        <span class="sub">Five works, almost sixty years, and one man who served both sides of Florence.</span>
+      </a>
       <a class="back" href="/florence/#david">Back to Florence</a>
     </article>
   </section>
