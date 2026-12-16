@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Medici: how a family of bankers kept a city for three hundred years · Florence · Before You Go</title>
+<meta name="description" content="A short history of the Medici of Florence, from traders to bankers, popes and grand dukes, and how they ruled a republic without a title.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1d1b18;
+    --muted: #6f685d;
+    --rule: #cfc6b6;
+    --accent: #9c3d22;
+    --card: #ece5d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --ink: #efe9dd;
+      --muted: #9a9284;
+      --rule: #3a362f;
+      --accent: #e08a66;
+      --card: #201d19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .mono {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-color: var(--accent); }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Top bar */
+  .top {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--rule);
+  }
+  .top a { text-decoration: none; }
+  .brand { font-style: italic; font-size: 1.05rem; }
+
+  /* Hero */
+  .hero { padding: clamp(2.5rem, 9vw, 5rem) 0 clamp(2rem, 6vw, 3.5rem); }
+  h1 {
+    font-size: clamp(3.5rem, 17vw, 7.5rem);
+    font-weight: 400; line-height: 0.95; letter-spacing: -0.02em;
+    margin: 0.5rem 0 1.75rem;
+  }
+  .lede {
+    font-size: clamp(1.3rem, 4.6vw, 1.7rem);
+    line-height: 1.35; margin: 0; text-wrap: pretty;
+  }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 2rem; }
+  .jump a { text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem; }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Sections */
+  section { padding: clamp(2rem, 7vw, 3.5rem) 0; border-top: 1px solid var(--rule); }
+  h2 {
+    font-size: clamp(1.7rem, 6vw, 2.3rem);
+    font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
+    margin: 0.35rem 0 1.5rem;
+  }
+  p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .note { color: var(--muted); font-size: 1rem; }
+
+  /* Top 5 entries */
+  .entry { padding: 2.25rem 0; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+  .entry:first-of-type { border-top: none; padding-top: 0; }
+  .entry:last-of-type { padding-bottom: 0; }
+  .entry-head { display: grid; grid-template-columns: auto 1fr; gap: 0.9rem; align-items: start; margin-bottom: 1.1rem; }
+  .num {
+    width: 2.4rem; height: 2.4rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.1rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1rem; font-weight: 600;
+  }
+  h3 { font-size: clamp(1.45rem, 5.4vw, 1.9rem); font-weight: 400; line-height: 1.15; margin: 0 0 0.35rem; }
+  .meta { margin: 0; line-height: 1.5; }
+  figure { margin: 0 0 1.1rem; }
+  .frame { background: var(--card); min-height: 8rem; }
+  figure img {
+    display: block; margin: 0 auto;
+    max-width: 100%; max-height: 85vh; width: auto; height: auto;
+  }
+  figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
+  .entry p:last-child { margin-bottom: 0; }
+  .back { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
+
+  /* Sources and footer */
+  .sources { font-size: 0.95rem; color: var(--muted); padding-left: 1.1rem; margin: 0; }
+  .sources li { margin-bottom: 0.4rem; }
+  footer {
+    border-top: 1px solid var(--rule); padding: 1.25rem 0 2.5rem;
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  footer a { text-decoration: none; }
+
+  /* Look-closer page */
+  h1 { font-size: clamp(2.6rem, 11.5vw, 5rem); line-height: 1; }
+  .crumb a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .crumb a:hover { color: var(--accent); border-color: var(--accent); }
+  .entry p strong { font-weight: 600; }
+  .focus { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  .focus li { padding: 0.45rem 0 0.45rem 1.4rem; border-top: 1px solid var(--rule); position: relative; font-size: 1.05rem; line-height: 1.45; }
+  .focus li:last-child { border-bottom: 1px solid var(--rule); }
+  .focus li::before { content: ""; position: absolute; left: 0.2rem; top: 1rem; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+  .label { margin: 1.6rem 0 0.6rem; }
+  .explore { font-size: 0.95rem; color: var(--muted); }
+
+  /* Reading key */
+  .key { margin: 1.75rem 0; padding: 1.1rem 1rem 1.2rem; background: var(--card); border-radius: 0.5rem; }
+  .key h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.4rem; line-height: 1.2; }
+  .key .note { margin: 0 0 0.9rem; }
+  .jump { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; }
+  .jump a { text-decoration: none; border-bottom: none; padding-bottom: 0; font-size: 1.1rem; line-height: 1.3; color: var(--accent); }
+  .jump a::after { content: " \2193"; }
+  .jump a:hover { text-decoration: underline; color: var(--accent); }
+  .ends { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  @media (min-width: 40rem) { .jump { flex-direction: row; gap: 2rem; } }
+  .marked { position: relative; display: block; background: var(--bg); min-height: 8rem; }
+  .marked img { display: block; width: 100%; height: auto; }
+  .marked .m {
+    position: absolute; transform: translate(-50%, -50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg); border: 1.5px solid var(--bg);
+    display: grid; place-items: center;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .marked.plain .m { display: none; }
+  .key figcaption { margin-top: 0.6rem; }
+  .toggle {
+    font: inherit; font-size: 0.85rem; color: var(--muted); background: none; cursor: pointer;
+    border: 1px solid var(--rule); border-radius: 0.4rem; padding: 0.3rem 0.7rem; margin-top: 0.75rem;
+  }
+  .toggle:hover { color: var(--accent); border-color: var(--accent); }
+  @media (min-width: 40rem) {
+    .marked .m { width: 1.75rem; height: 1.75rem; font-size: 0.85rem; }
+    .rings.two { columns: 2; column-gap: 1.5rem; }
+    .rings.two li { break-inside: avoid; }
+  }
+  .rings { list-style: none; margin: 1rem 0 0; padding: 0; counter-reset: ring; }
+  .rings li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; }
+  .rings li::before {
+    counter-increment: ring; content: counter(ring);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.05rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .rings li.c::before { counter-increment: none; content: ""; border-radius: 0.2rem; opacity: 0.45; }
+  .rings b { font-weight: 600; }
+  .rings span { color: var(--muted); }
+  @media (min-width: 40rem) {
+    .key { padding: 1.25rem 1.4rem 1.4rem; }
+    .key-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 1.25rem; align-items: center; }
+    .rings { margin-top: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="/">Before you go</a>
+    <span class="mono">Background</span>
+  </header>
+
+  <div class="hero">
+    <div class="mono crumb"><a href="/florence/">Florence</a> · Background</div>
+    <h1>The Medici</h1>
+    <p class="lede">How a family of bankers lost the bank and kept the city, for three hundred years.</p>
+  </div>
+
+  <section id="story">
+    <div class="mono">1300 to 1737</div>
+    <h2>The story</h2>
+
+    <article class="entry" id="medici">
+      <p>Look up at almost any old building in Florence and you will find the same shield: gold, with five red balls and a blue one at the top. It belongs to the Medici. For their first hundred years in charge of the city, they held no title at all.</p>
+
+      <p>In 1300 the name meant little. The Medici had come down to Florence from the Mugello, the hill country to the north, and were making their way in trade. The great banks of the day belonged to other families.</p>
+
+      <p>The fortune was the work of one man who started with almost none. Giovanni di Bicci de' Medici was born around 1360. His father's estate was split among five sons and left him very little. An older relative ran one of the city's better banks and took him on. By 1385 Giovanni was running its branch in Rome. In 1397 he set up on his own and moved the business to Florence.</p>
+
+      <p>Rome was where the money was. The Church collected income from all over Europe, and Giovanni became the pope's chief banker. The pope's court kept its money with the Rome branch. That one branch earned more than half the bank's profit.</p>
+
+      <p>At home he was careful. Florence distrusted any family that grew too large, and he knew it. He took office only when pressed. He backed a new tax on property that moved the burden off the poor. And he told his sons not to draw public attention to themselves. When he died in 1429 he was the second richest man in Florence.</p>
+
+      <p>His son Cosimo was less able to stay out of sight. Florence chose its governors by lot, nine men at a time, for two months each. In September 1433 the families who then ran the city had Cosimo locked in the tower of the town hall, and sent him into exile. A year later the draw produced a government friendly to him, and in October 1434 he rode back in.</p>
+
+      <p>For the next thirty years Cosimo ran Florence and almost never held office.</p>
+
+      <div class="key">
+        <div class="mono">How it worked</div>
+        <h4>Ruling without a title</h4>
+        <p class="note">Four steps. The republic's rules stay in place.</p>
+        <ol class="rings">
+          <li><div><b>A review</b> <span>decides which citizens are fit for office.</span></div></li>
+          <li><div><b>Leather bags</b> <span>hold their names.</span></div></li>
+          <li><div><b>Every two months,</b> <span>nine governors are drawn from the bags.</span></div></li>
+          <li><div><b>Whoever controls the review</b> <span>controls the bags.</span></div></li>
+        </ol>
+        <p class="note" style="margin: 0.9rem 0 0;">After 1434 the review is in the hands of Cosimo's party.</p>
+      </div>
+
+      <p>A visiting bishop wrote that political questions were settled in Cosimo's house, and that he was king in all but name.</p>
+
+      <p>He spent where it would be seen. He built a palace, and he paid for the first public library in the city. Meanwhile the bank spread across Europe and got less of his attention each year. Its slow decline starts here.</p>
+
+      <p>Cosimo died in 1464. His son Piero, crippled by gout, held things together for five years. In 1469 Piero's son took his father's place. He was 20, and his name was Lorenzo.</p>
+
+      <p>Lorenzo, called the Magnificent, ruled as his grandfather had. In 1478 a rival family, the Pazzi, tried to end it. They attacked Lorenzo and his brother at Mass in the cathedral. His brother was killed. Lorenzo was wounded and got away. He was a better politician than banker, and the business he neglected slid toward ruin. One move of his mattered more than the rest. He had his second son, Giovanni, made a cardinal at 13.</p>
+
+      <p>Lorenzo died in 1492, and his eldest son, another Piero, took over at 20. Two years later the king of France marched into Italy to claim Naples, far to the south. He wanted only to pass through. Piero refused, then panicked and handed over the republic's border fortresses and ports without asking the government. Florence was furious. The family fled, and the bank closed the same year.</p>
+
+      <p>A friar filled the gap. Girolamo Savonarola preached against luxury, against the excesses of the city's art and manners, and against a corrupt Church. For four years he steered the new republic without holding any office. In 1497 his followers piled mirrors, fine clothes, books and paintings in the main square and burned them: the bonfire of the vanities. Then the pope excommunicated him and the city turned. In 1498 he was hanged and burned in the same square.</p>
+
+      <p>The Medici came back through the Church. Their exile lasted until 1512. The next year the boy cardinal, now 37, was elected Pope Leo X. In Rome he had Raphael painting the Vatican's rooms and pressed on with the new St. Peter's. Money was raised for that church by selling pardons for sins, and that set off Martin Luther's protest. Leo's cousin followed as Pope Clement VII. The family was never bigger than in these years, or more exposed. In 1527 the emperor's army sacked Rome, and Florence threw the Medici out again.</p>
+
+      <p>They returned in 1530, after a siege of ten months. The same emperor's army, now on the pope's side, put them back. This time the family took a title. In 1532 its head became Duke of Florence. A cousin murdered him five years later. His successor, Cosimo I, came from a junior branch of the family. He conquered Siena, the old rival, and became Grand Duke of Tuscany. The bankers' descendants now married into royal houses, and two Medici women became queens of France: Catherine in 1547 and Marie in 1600.</p>
+
+      <p>By then the name was larger than the power. In 1610 Galileo, a Tuscan, found four moons circling Jupiter and named them the Medicean stars, after the young grand duke and his brothers. He became the grand duke's chief mathematician. In 1633 the Church in Rome tried him for teaching that the Earth moves, and sentenced him to house arrest. When he died, the grand duke wanted to give him a marble tomb in the church of Santa Croce. The pope objected, and the plan was dropped.</p>
+
+      <p>The last Medici grand duke died in 1737 with no heir. His sister, Anna Maria Luisa, signed the family's property over to the state, on condition that nothing be removed from Florence. In the same year Galileo was finally given his monument in Santa Croce. The bank had lasted a century and the dynasty three. What the family bought is still in the city.</p>
+
+      <a class="back" href="/florence/">Back to Florence</a>
+    </article>
+  </section>
+
+  <section id="sources">
+    <div class="mono">Where the facts come from</div>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://en.wikipedia.org/wiki/House_of_Medici">Wikipedia: House of Medici</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Giovanni_di_Bicci_de%27_Medici">Wikipedia: Giovanni di Bicci de' Medici</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Medici_Bank">Wikipedia: Medici Bank</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Cosimo_de%27_Medici">Wikipedia: Cosimo de' Medici</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Signoria_of_Florence">Wikipedia: Signoria of Florence</a></li>
+      <li><a href="https://en.wikisource.org/wiki/Page:The_history_of_medieval_Europe.djvu/639">Lynn Thorndike, The History of Medieval Europe: elections by lot in Florence</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Piero_di_Cosimo_de%27_Medici">Wikipedia: Piero di Cosimo de' Medici</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Piero_the_Unfortunate">Wikipedia: Piero the Unfortunate</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Girolamo_Savonarola">Wikipedia: Girolamo Savonarola</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Bonfire_of_the_vanities">Wikipedia: Bonfire of the vanities</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Pope_Leo_X">Wikipedia: Pope Leo X</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Sack_of_Rome_(1527)">Wikipedia: Sack of Rome (1527)</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Siege_of_Florence_(1529%E2%80%931530)">Wikipedia: Siege of Florence (1529–1530)</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Galileo_Galilei">Wikipedia: Galileo Galilei</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Anna_Maria_Luisa_de%27_Medici">Wikipedia: Anna Maria Luisa de' Medici</a></li>
+    </ul>
+  </section>
+
+  <footer class="mono">
+    <a href="/">beforeyougo.art</a>
+    <a href="/florence/">Florence</a>
+  </footer>
+
+</div>
+</body>
+</html>
