@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The marble: where Florence's striped stone comes from · Florence · Before You Go</title>
+<meta name="description" content="A short history of the colored stone on Florence cathedral and its bell tower: Roman cut stone, the Baptistery's white and green, the Cosmati of Rome, Arnolfo and Giotto.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1d1b18;
+    --muted: #6f685d;
+    --rule: #cfc6b6;
+    --accent: #9c3d22;
+    --card: #ece5d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --ink: #efe9dd;
+      --muted: #9a9284;
+      --rule: #3a362f;
+      --accent: #e08a66;
+      --card: #201d19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .mono {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-color: var(--accent); }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Top bar */
+  .top {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--rule);
+  }
+  .top a { text-decoration: none; }
+  .brand { font-style: italic; font-size: 1.05rem; }
+
+  /* Hero */
+  .hero { padding: clamp(2.5rem, 9vw, 5rem) 0 clamp(2rem, 6vw, 3.5rem); }
+  h1 {
+    font-size: clamp(3.5rem, 17vw, 7.5rem);
+    font-weight: 400; line-height: 0.95; letter-spacing: -0.02em;
+    margin: 0.5rem 0 1.75rem;
+  }
+  .lede {
+    font-size: clamp(1.3rem, 4.6vw, 1.7rem);
+    line-height: 1.35; margin: 0; text-wrap: pretty;
+  }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 2rem; }
+  .jump a { text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem; }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Sections */
+  section { padding: clamp(2rem, 7vw, 3.5rem) 0; border-top: 1px solid var(--rule); }
+  h2 {
+    font-size: clamp(1.7rem, 6vw, 2.3rem);
+    font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
+    margin: 0.35rem 0 1.5rem;
+  }
+  p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .note { color: var(--muted); font-size: 1rem; }
+
+  /* Top 5 entries */
+  .entry { padding: 2.25rem 0; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+  .entry:first-of-type { border-top: none; padding-top: 0; }
+  .entry:last-of-type { padding-bottom: 0; }
+  .entry-head { display: grid; grid-template-columns: auto 1fr; gap: 0.9rem; align-items: start; margin-bottom: 1.1rem; }
+  .num {
+    width: 2.4rem; height: 2.4rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.1rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1rem; font-weight: 600;
+  }
+  h3 { font-size: clamp(1.45rem, 5.4vw, 1.9rem); font-weight: 400; line-height: 1.15; margin: 0 0 0.35rem; }
+  .meta { margin: 0; line-height: 1.5; }
+  figure { margin: 0 0 1.1rem; }
+  .frame { background: var(--card); min-height: 8rem; }
+  figure img {
+    display: block; margin: 0 auto;
+    max-width: 100%; max-height: 85vh; width: auto; height: auto;
+  }
+  figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
+  .entry p:last-child { margin-bottom: 0; }
+  .back { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
+
+  /* Sources and footer */
+  .sources { font-size: 0.95rem; color: var(--muted); padding-left: 1.1rem; margin: 0; }
+  .sources li { margin-bottom: 0.4rem; }
+  footer {
+    border-top: 1px solid var(--rule); padding: 1.25rem 0 2.5rem;
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  footer a { text-decoration: none; }
+
+  /* Look-closer page */
+  h1 { font-size: clamp(2.6rem, 11.5vw, 5rem); line-height: 1; }
+  .crumb a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .crumb a:hover { color: var(--accent); border-color: var(--accent); }
+  .entry p strong { font-weight: 600; }
+  .focus { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  .focus li { padding: 0.45rem 0 0.45rem 1.4rem; border-top: 1px solid var(--rule); position: relative; font-size: 1.05rem; line-height: 1.45; }
+  .focus li:last-child { border-bottom: 1px solid var(--rule); }
+  .focus li::before { content: ""; position: absolute; left: 0.2rem; top: 1rem; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+  .label { margin: 1.6rem 0 0.6rem; }
+  .explore { font-size: 0.95rem; color: var(--muted); }
+
+  .jump { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; }
+  .jump a { text-decoration: none; border-bottom: none; padding-bottom: 0; font-size: 1.1rem; line-height: 1.3; color: var(--accent); }
+  .jump a::after { content: " \2193"; }
+  .jump a:hover { text-decoration: underline; color: var(--accent); }
+  .ends { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  @media (min-width: 40rem) { .jump { flex-direction: row; gap: 0.6rem 2rem; } }
+  .key svg .win { fill: var(--bg); stroke: var(--muted); stroke-width: 1; }
+  .key svg .win.on { fill: var(--accent); stroke: none; }
+  .key svg .win.lost { stroke-dasharray: 4 4; }
+  .key svg .wn { fill: var(--ink); font-size: 17px; font-weight: 600; }
+  .key svg .wn.on { fill: var(--bg); }
+  .who { list-style: none; margin: 1rem 0 0; padding: 0; }
+  .who li { padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; border-top: 1px solid var(--rule); }
+  .who li:first-child { border-top: none; }
+  .who b { font-weight: 600; }
+  .who span { color: var(--muted); }
+  .who i { font-style: normal; display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 50%; background: var(--accent); margin-right: 0.4rem; }
+  @media (min-width: 40rem) { .who { margin-top: 0; } }
+
+  .glass { list-style: none; margin: 1.25rem 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem 0.75rem; }
+  .glass li.big { grid-column: 1 / -1; }
+  .glass a, .glass .gone { position: relative; display: block; aspect-ratio: 1; border-radius: 50%; overflow: visible; }
+  .glass img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: var(--rule); }
+  .glass .gone { border: 1.5px dashed var(--muted); display: grid; place-items: center; color: var(--muted); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; }
+  .glass .m {
+    position: absolute; left: 0; top: 0; width: 1.6rem; height: 1.6rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg); border: 1.5px solid var(--card);
+    display: grid; place-items: center;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.8rem; font-weight: 600; letter-spacing: 0;
+  }
+  .glass p { margin: 0.45rem 0 0; font-size: 0.95rem; line-height: 1.35; color: var(--muted); text-align: center; }
+  .glass p b { font-weight: 600; color: var(--ink); }
+  .credit { margin: 1rem 0 0; font-size: 0.8rem; line-height: 1.5; color: var(--muted); }
+  @media (min-width: 40rem) {
+    .glass { grid-template-columns: repeat(4, 1fr); gap: 1.1rem 1rem; }
+    .glass li.big { grid-column: span 2; grid-row: span 2; }
+  }
+
+  .artists { margin: 1.75rem 0; }
+  .artist { padding: 1.4rem 0; border-top: 1px solid var(--rule); }
+  .artist h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.5rem; line-height: 1.2; }
+  .artist p { margin: 0; }
+  .artist .glass { margin-top: 1.1rem; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
+  .artist .glass p { font-size: 0.85rem; }
+  .artist .glass.one p { font-size: 0.95rem; }
+  .artist .glass.one { grid-template-columns: minmax(0, 16rem); justify-content: center; }
+  .artist .glass .m { border-color: var(--bg); }
+  .artists .credit { padding-top: 1rem; border-top: 1px solid var(--rule); }
+  @media (min-width: 40rem) {
+    .artist { display: grid; grid-template-columns: 5fr 6fr; gap: 1.75rem; align-items: start; }
+    .artist .glass { margin-top: 0.3rem; }
+    .artist .glass.three { grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+    .artist .glass.one { grid-template-columns: minmax(0, 13rem); }
+  }
+
+  /* Reading key */
+  .key { margin: 1.75rem 0; padding: 1.1rem 1rem 1.2rem; background: var(--card); border-radius: 0.5rem; }
+  .key h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.4rem; line-height: 1.2; }
+  .key .note { margin: 0 0 0.9rem; }
+  .key svg { display: block; width: 100%; max-width: 24rem; height: auto; margin: 0 auto; }
+  .key svg text { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 17px; fill: var(--muted); }
+  .key svg .ring { fill: none; stroke: var(--muted); stroke-width: 1; }
+  .key svg .edge { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+  .key svg .christ { fill: var(--accent); opacity: 0.28; }
+  .key svg .christ-t { fill: var(--ink); font-size: 18px; }
+  .key svg .n circle { fill: var(--accent); }
+  .key svg .n text { fill: var(--bg); font-size: 14px; font-weight: 600; }
+  .rings { list-style: none; margin: 1rem 0 0; padding: 0; counter-reset: ring; }
+  .rings li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; }
+  .rings li::before {
+    counter-increment: ring; content: counter(ring);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.05rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .rings li.c::before { counter-increment: none; content: ""; border-radius: 0.2rem; opacity: 0.45; }
+  .rings b { font-weight: 600; }
+  .rings span { color: var(--muted); }
+  @media (min-width: 40rem) {
+    .key { padding: 1.25rem 1.4rem 1.4rem; }
+    .key-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 1.25rem; align-items: center; }
+    .rings { margin-top: 0; }
+  }
+  .marked { position: relative; display: block; background: var(--bg); min-height: 8rem; }
+  .marked img { display: block; width: 100%; height: auto; }
+  .marked .m {
+    position: absolute; transform: translate(-50%, -50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg); border: 1.5px solid var(--bg);
+    display: grid; place-items: center;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .marked.plain .m { display: none; }
+  .key figcaption { margin-top: 0.6rem; }
+  .toggle {
+    font: inherit; font-size: 0.85rem; color: var(--muted); background: none; cursor: pointer;
+    border: 1px solid var(--rule); border-radius: 0.4rem; padding: 0.3rem 0.7rem; margin-top: 0.75rem;
+  }
+  .toggle:hover { color: var(--accent); border-color: var(--accent); }
+  @media (min-width: 40rem) {
+    .marked .m { width: 1.75rem; height: 1.75rem; font-size: 0.85rem; }
+    .rings.two { columns: 2; column-gap: 1.5rem; }
+    .rings.two li { break-inside: avoid; }
+  }
+  .rings { list-style: none; margin: 1rem 0 0; padding: 0; counter-reset: ring; }
+  .rings li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; }
+  .rings li::before {
+    counter-increment: ring; content: counter(ring);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.05rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .rings li.c::before { counter-increment: none; content: ""; border-radius: 0.2rem; opacity: 0.45; }
+  .rings b { font-weight: 600; }
+  .rings span { color: var(--muted); }
+  @media (min-width: 40rem) {
+    .key { padding: 1.25rem 1.4rem 1.4rem; }
+    .key-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 1.25rem; align-items: center; }
+    .rings { margin-top: 0; }
+  }
+
+  .pics { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; grid-template-columns: minmax(0, 16rem); justify-content: center; gap: 0.75rem; align-items: start; }
+  .pics.wide { grid-template-columns: 1fr; }
+  .pics.two { grid-template-columns: 1fr 1fr; }
+  .pics a { position: relative; display: block; }
+  .pics img { display: block; width: 100%; height: auto; background: var(--rule); }
+  .pics .m {
+    position: absolute; left: 0.35rem; top: 0.35rem; width: 1.6rem; height: 1.6rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg); border: 1.5px solid var(--bg);
+    display: grid; place-items: center;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.8rem; font-weight: 600;
+  }
+  .pics p { margin: 0.45rem 0 0; font-size: 0.85rem; line-height: 1.35; color: var(--muted); text-align: center; }
+  @media (min-width: 40rem) { .artist .pics { margin-top: 0.3rem; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="/">Before you go</a>
+    <span class="mono">Background</span>
+  </header>
+
+  <div class="hero">
+    <div class="mono crumb"><a href="/florence/">Florence</a> · Background</div>
+    <h1>The marble</h1>
+    <p class="lede">Look closely at the cathedral's striped walls and you find two older traditions folded into them. One stands across the square. The other was made in Rome, from the ruins of the empire.</p>
+    <nav class="jump" aria-label="On this page">
+      <a href="#craft">The ancient craft</a>
+      <a href="#baptistery">White and green</a>
+      <a href="#cosmati">The Cosmati</a>
+      <a href="#north">Arnolfo and Giotto</a>
+      <a href="#tower">The bell tower</a>
+    </nav>
+  </div>
+
+  <section id="story">
+    <div class="mono">About 1060 to 1380</div>
+    <h2>Where the pattern comes from</h2>
+
+    <article class="entry" id="craft">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>The ancient craft</h3>
+          <p class="meta mono">From about 100 BC · Colored stone, cut to shape · Rome, then Constantinople</p>
+        </div>
+      </div>
+
+      <p><strong>What you're looking at.</strong> The Romans called it <em>opus sectile</em>, cut work. A mosaic builds its picture from small, uniform cubes. Cut work saws each piece of stone to the shape the pattern needs and fits the pieces edge to edge. It was costly, because the stones came from all over the empire, and at first it was mostly for emperors. When Rome declined, the craft died out in the West. The churches of Constantinople kept it going, mainly in their floors.</p>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>The floor of the Pantheon, Rome</h4>
+        <p class="note">Laid about AD 120 and still in place, with later repairs.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pantheon,_Rome,_floor,_2013-03-07.jpg?width=1280" alt="The marble floor of the Pantheon seen at a low angle: white squares framed by dark red bands, and gray disks set in yellow squares, marked with numbers 1 to 3">
+            <span class="m" style="left: 55%; top: 22%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 68%; top: 47%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 36%; top: 29%;" aria-hidden="true">3</span>
+          </div>
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Pantheon,_Rome,_floor,_2013-03-07.jpg">Szilas</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings">
+          <li><div><b>Squares and circles.</b> <span>Large slabs cut to shape, not small cubes.</span></div></li>
+          <li><div><b>Purple-red porphyry.</b> <span>From a single quarry in Egypt that belonged to the emperor.</span></div></li>
+          <li><div><b>Yellow marble.</b> <span>Shipped across the sea from what is now Tunisia.</span></div></li>
+        </ol>
+      </div>
+
+      <div class="ends">
+        <a class="back" href="#baptistery">Next: White and green</a>
+      </div>
+    </article>
+
+    <article class="entry" id="baptistery">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>Florence's root: white and green</h3>
+          <p class="meta mono">1000s and 1100s · White marble and green serpentine · The Baptistery, facing the cathedral</p>
+        </div>
+      </div>
+
+      <p><strong>What you're looking at.</strong> The Baptistery, built in the 11th and 12th centuries, wears a skin of white Carrara marble and dark green stone from Prato. The pattern is big and flat: rectangles, arches and stripes in two colors, with no small pieces at all. San Miniato, on the hill across the river, is dressed the same way.</p>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>The Baptistery, with the bell tower at the right</h4>
+        <p class="note">A corner of the bell tower stands in the foreground. Compare its narrow, busy bands with the Baptistery's broad shapes.</p>
+        <figure style="margin: 0;">
+          <div class="marked" style="max-width: 26rem; margin: 0 auto;">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Firenze_Battistero_di_San_Giovanni_Esterno_01.jpg?width=960" alt="The eight-sided Baptistery of Florence in white marble ruled with dark green lines, with a corner of the bell tower at the right edge, marked with numbers 1 to 4">
+            <span class="m" style="left: 35%; top: 49%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 49%; top: 61%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 72%; top: 76%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 87%; top: 40%;" aria-hidden="true">4</span>
+          </div>
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Firenze_Battistero_di_San_Giovanni_Esterno_01.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings">
+          <li><div><b>White ground.</b> <span>Carrara marble covers the whole surface.</span></div></li>
+          <li><div><b>Green lines.</b> <span>Thin bands of Prato stone draw rectangles and arches.</span></div></li>
+          <li><div><b>Striped corners.</b> <span>Added in 1293, as work on the new cathedral began.</span></div></li>
+          <li><div><b>The bell tower.</b> <span>Finer bands in three colors. Begun 41 years later.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>Why it matters for the story.</strong> Florentines believed the Baptistery was a Roman temple of Mars, later turned into a church. They were wrong. Excavations found a Roman house underneath. But the building looked the part. Its domed interior takes after the Pantheon, its walls are faced in cut marble, and the great columns inside were probably salvaged from Roman buildings. Its white and green became Roman by association, and the city claimed Roman ancestry, so the new cathedral next door had to match.</p>
+
+      <div class="ends">
+        <a class="back" href="#craft">Previous: The ancient craft</a>
+        <a class="back" href="#cosmati">Next: The Cosmati</a>
+      </div>
+    </article>
+
+    <article class="entry" id="cosmati">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>Rome's root: the Cosmati</h3>
+          <p class="meta mono">About 1100 to 1300 · Reused ancient stone, glass and gold · Churches in and around Rome</p>
+        </div>
+      </div>
+
+      <p><strong>What you're looking at.</strong> Between 1066 and 1071 the abbey of Montecassino, south of Rome, had a new floor laid by craftsmen from Constantinople. Italian marble workers soon learned the trick. In Rome, through the 12th and 13th centuries, family workshops handed it from father to son. One family, the Cosmati, later gave the whole style its name. Their quarry was ancient Rome itself. They sawed old columns into disks, cut channels in white marble, and filled them with tiny colored pieces. On pulpits and cloisters they added glass and gold.</p>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>The cloister of St. John Lateran, Rome</h4>
+        <p class="note">Built in the 1200s, beside the pope's own cathedral.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/05_Lateran_Cloister.jpg?width=1280" alt="A cloister seen through a row of small arches on paired marble columns, one of them twisted like a rope, with a garden beyond, marked with numbers 1 to 3">
+            <span class="m" style="left: 61%; top: 54%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 27%; top: 58%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 31%; top: 28%;" aria-hidden="true">3</span>
+          </div>
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:05_Lateran_Cloister.jpg">NateBergin</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings">
+          <li><div><b>Twisted shaft.</b> <span>Marble wound like a rope.</span></div></li>
+          <li><div><b>Inlaid columns.</b> <span>Spiral channels filled with glass and gold.</span></div></li>
+          <li><div><b>The band above.</b> <span>A strip of mosaic runs over the arches.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>Why it matters for the story.</strong> This was the look of papal Rome. Stone from the emperors' buildings, recut for churches, tied the Church to the old empire. In 1309 the popes moved to Avignon. The commissions dried up and the workshops faded. In Norman Sicily the same craft was practiced side by side with Islamic art, and the two blended. That shared family of patterns is one reason Florentine inlay can recall the tilework of the Alhambra.</p>
+
+      <div class="ends">
+        <a class="back" href="#baptistery">Previous: White and green</a>
+        <a class="back" href="#north">Next: Arnolfo and Giotto</a>
+      </div>
+    </article>
+
+    <article class="entry" id="north">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>The road north: Arnolfo and Giotto</h3>
+          <p class="meta mono">1296 to 1337 · Mosaic in glass and gold, and paint · The lost front of the cathedral and the Uffizi</p>
+        </div>
+      </div>
+
+      <p><strong>What you're looking at.</strong> Two men carried the Roman style to Florence, and both had worked for the popes. Arnolfo di Cambio was a sculptor and architect who spent more than twenty years in Rome and Orvieto, making tombs and altar canopies. Roman inlay and colored glass show in that work. In 1296 he began Florence's new cathedral, starting with the front, and banded it with mosaic in glass and gold. He probably brought Roman craftsmen to do it. That front was pulled down in 1587. Its fragments, and a full-size model of the whole thing, are in the Opera del Duomo Museum.</p>
+
+      <p>Giotto was a painter, and he worked in Rome too, for the pope's Jubilee of 1300 and later for St. Peter's. For thirty years he painted stone before he built in it. In the chapel he frescoed in Padua, finished in 1305, every scene sits inside a painted stone frame. In the great Madonna he painted for the church of Ognissanti, the throne is inlaid marble in the Roman manner.</p>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>Giotto's Ognissanti Madonna</h4>
+        <p class="note">Painted about 1310 for the church of Ognissanti in Florence. Now in the Uffizi.</p>
+        <figure style="margin: 0;">
+          <div class="marked" style="max-width: 26rem; margin: 0 auto;">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Madonna_di_Ognissanti_by_Giotto.jpg?width=960" alt="Giotto's Ognissanti Madonna: Mary and the child on a white marble throne with a pointed canopy, saints and angels on either side, on a gold ground, marked with numbers 1 to 4">
+            <span class="m" style="left: 26%; top: 55%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 50%; top: 82%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 49%; top: 9%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 77%; top: 38%;" aria-hidden="true">4</span>
+          </div>
+          <figcaption>Giotto, Ognissanti Madonna, about 1310. Uffizi, Florence. <a href="https://commons.wikimedia.org/wiki/File:Madonna_di_Ognissanti_by_Giotto.jpg">Photo</a>: public domain, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings">
+          <li><div><b>The throne.</b> <span>Painted as white marble, not a wooden chair.</span></div></li>
+          <li><div><b>Inlaid bands.</b> <span>Strips of small colored shapes run across the step and the base.</span></div></li>
+          <li><div><b>Pointed canopy.</b> <span>A Gothic outline around a Roman surface.</span></div></li>
+          <li><div><b>Open sides.</b> <span>Saints look in through the arches, so the throne reads as solid and deep.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>Why it's artistically significant.</strong> Giotto's painted stone does real work. A frame that looks like carved marble turns a flat wall into a piece of architecture, and furniture that looks solid makes the space around it convincing. That sense of real depth is what changed painting. Arnolfo made a matching move in actual stone. Roman inlay had been made for floors and church furniture, seen close up and indoors. He put it on the outside of a building, at the scale of a city square.</p>
+
+      <p><strong>Why it matters for the story.</strong> The cathedral was a civic project, paid for and run by the merchant republic. Dressing it in the popes' style borrowed the authority of Rome for a city of bankers and cloth traders, many of whom <a href="/florence/banking/">handled the pope's money</a>. The Medici dukes saw it differently. In 1587 the grand duke had Arnolfo's front torn down. It was still unfinished after nearly 300 years, and Gothic in a city that had since invented the Renaissance. The modern front planned to replace it was never built, and the masonry stayed bare until the 1800s.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The marble throne in the Ognissanti Madonna, and how solid it looks</li>
+        <li>The bands of inlay on the throne's step. Then find the real ones on the bell tower</li>
+        <li>The glass and gold still glinting in the fragments of the old front, in the Opera del Duomo Museum</li>
+        <li>The door beam from that front: 4 meters long, set with mosaic stars and flowers</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-dei-frammenti/9264/frammenti-dalla-facciata-medievale-della-cattedrale">the museum's page on the fragments</a> · <a href="https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-dei-frammenti/9006/maestranze-di-arnolfo-di-cambio-architrave-della-porta-centrale-della-cattedrale">the door beam</a> · <a href="https://commons.wikimedia.org/wiki/File:Madonna_di_Ognissanti_by_Giotto.jpg">the painting at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#cosmati">Previous: The Cosmati</a>
+        <a class="back" href="#tower">Next: The bell tower</a>
+      </div>
+    </article>
+
+    <article class="entry" id="tower">
+      <div class="entry-head" style="grid-template-columns: 1fr;">
+        <div>
+          <h3>The fusion: tower, cathedral, doors</h3>
+          <p class="meta mono">1334 to about 1380 · White marble, green serpentine, red limestone · The bell tower and the cathedral's north side</p>
+        </div>
+      </div>
+
+      <p><strong>What you're looking at.</strong> In 1334 the city put Giotto in charge of the cathedral works. He was 67. The first stone of the bell tower went in on July 19 that year. He designed it as a flat surface of colored stone, not a Gothic cage of ribs and tracery. The big panels follow the Baptistery. Between them run thin bands of small stars and crosses. They are much finer than anything on the Baptistery, and closer in spirit to the mosaic strips on Arnolfo's front, which then stood a few steps away. Here they are cut from Tuscan stone, not glass and gold. A third color, pink, joins the white and green.</p>
+
+      <p>Giotto died in 1337 with only the lowest level built. Andrea Pisano and then Francesco Talenti kept his scheme, and Talenti finished the tower in 1359 at 84.7 meters, without the spire Giotto had planned. The same skin spread along the cathedral's sides. On the north side it reaches the Cornacchini door, framed between 1342 and 1348 and enriched under Talenti. Its lions and twisted columns arrived about 1380.</p>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>The base of the bell tower</h4>
+        <p class="note">Giotto's level, the only part built in his lifetime. The reliefs on the tower are copies. The originals are in the museum.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Firenze_-_Florence_-_Piazza_del_Duomo_-_View_East_on_Il_campanile_di_Giotto_-_Bas-reliefs_(copies)_1341_by_Andrea_Pisano.jpg?width=1280" alt="The lowest level of the bell tower: a row of six-sided carved reliefs in pink panels on a dark green ground, between narrow bands of fine geometric inlay, marked with numbers 1 to 4">
+            <span class="m" style="left: 26%; top: 81%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 50%; top: 36%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 70%; top: 70%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 62%; top: 47%;" aria-hidden="true">4</span>
+          </div>
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Piazza_del_Duomo_-_View_East_on_Il_campanile_di_Giotto_-_Bas-reliefs_(copies)_1341_by_Andrea_Pisano.jpg">Txllxt TxllxT</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>White.</b> <span>Carrara marble, as on the Baptistery.</span></div></li>
+          <li><div><b>Green and pink.</b> <span>Serpentine from Prato and red limestone frame every panel.</span></div></li>
+          <li><div><b>Inlay bands.</b> <span>Thin strips of small stars and crosses.</span></div></li>
+          <li><div><b>Six-sided reliefs.</b> <span>Carved scenes set inside the colored grid.</span></div></li>
+        </ol>
+      </div>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>The Cornacchini door</h4>
+        <p class="note">On the north side of the cathedral, near the front.</p>
+        <figure style="margin: 0;">
+          <div class="marked" style="max-width: 26rem; margin: 0 auto;">
+            <img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Duomo_di_firenze,_porta_dei_cornacchini_(o_di_balla)_01.jpg?width=960" alt="The Cornacchini door: a wooden door under a pointed arch and steep gable, with twisted columns standing on stone lions at either side, marked with numbers 1 to 3">
+            <span class="m" style="left: 27%; top: 62%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 49%; top: 53%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 74%; top: 77%;" aria-hidden="true">3</span>
+          </div>
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_di_firenze,_porta_dei_cornacchini_(o_di_balla)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings">
+          <li><div><b>Twisted columns.</b> <span>Spiral shafts, like those in the cloisters of Rome.</span></div></li>
+          <li><div><b>Inlay.</b> <span>Flat bands of small stars, over the doorway and between the columns.</span></div></li>
+          <li><div><b>Lions.</b> <span>They carry the columns and came last, about 1380.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>Why it's artistically significant.</strong> Two things are new. The first is scale. Fine inlay belonged on floors and pulpits, and here it wraps a tower nearly 85 meters tall. The second is the idea. This is a painter's building, where color and surface matter more than structure. It set the look for everything built on the square afterward, down to the cathedral's present front of 1887.</p>
+
+      <p><strong>Why it matters for the story.</strong> The cathedral works were run by the wool merchants' guild, the men behind the city's <a href="/florence/cloth/">cloth trade</a>. Hiring the most famous painter alive to build a bell tower was a statement about what the republic could afford. The dates say something too. By 1380, when the lions went in under the Cornacchini door, the workshops of Rome had been idle for two generations. Florence kept the look after Rome had lost it. Then it moved on. The later doors trade flat inlay for carved leaves and figures.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The base of the bell tower, where the inlay bands are closest to eye level</li>
+        <li>The three colors, and which one the Baptistery lacks</li>
+        <li>The twisted columns and lions of the Cornacchini door, on the north side</li>
+        <li>The change from inlay to carving as you walk on toward the Almond Door</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="/florence/dome/#marble">the marble walls</a> · <a href="/florence/dome/#doors">the four side doors</a></p>
+
+      <p><strong>What came after.</strong> The richest late show of inlay in Florence is Orcagna's tabernacle in the church of Orsanmichele, built from 1352 to 1359: white marble set with colored and gilded glass. In 1588 Grand Duke Ferdinando I, one of <a href="/florence/medici/">the Medici</a>, founded a workshop that revived cut stone as a way of making pictures. You can see its work in the Chapel of the Princes at San Lorenzo.</p>
+
+      <div class="ends">
+        <a class="back" href="#north">Previous: Arnolfo and Giotto</a>
+        <a class="back" href="/florence/">Back to Florence</a>
+      </div>
+    </article>
+
+  </section>
+
+  <section id="sources">
+    <div class="mono">Where the facts come from</div>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://en.wikipedia.org/wiki/Opus_sectile">Wikipedia: Opus sectile</a></li>
+      <li><a href="https://www.livius.org/pictures/italy/rome/rome-pantheon/pantheon-13-pavement">Livius: Rome, Pantheon, Pavement</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Porphyry_(geology)">Wikipedia: Porphyry (geology)</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Florence_Baptistery">Wikipedia: Florence Baptistery</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Cosmatesque">Wikipedia: Cosmatesque</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Cosmati">Wikipedia: Cosmati</a></li>
+      <li><a href="https://www.universitadeimarmorari.it/storia?lang=en">Università dei Marmorari: The history of Rome's marble workers</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Avignon_Papacy">Wikipedia: Avignon Papacy</a></li>
+      <li><a href="https://smarthistory.org/cappella-palatina">Smarthistory: The Cappella Palatina</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Arnolfo_di_Cambio">Wikipedia: Arnolfo di Cambio</a></li>
+      <li><a href="https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-dei-frammenti/9264/frammenti-dalla-facciata-medievale-della-cattedrale">Opera di Santa Maria del Fiore: Fragments from the medieval facade of the Cathedral</a></li>
+      <li><a href="https://duomo.firenze.it/en/discover/opera-duomo-museum/the-halls/sala-dei-frammenti/9006/maestranze-di-arnolfo-di-cambio-architrave-della-porta-centrale-della-cattedrale">Opera di Santa Maria del Fiore: Architrave from the central door of the medieval facade</a></li>
+      <li><a href="https://duomo.firenze.it/en/opera-magazine/post/11202/facade-stories">Opera Magazine: Facade stories</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Giotto">Wikipedia: Giotto</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Scrovegni_Chapel">Wikipedia: Scrovegni Chapel</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Ognissanti_Madonna">Wikipedia: Ognissanti Madonna</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Giotto%27s_Campanile">Wikipedia: Giotto's Campanile</a></li>
+      <li><a href="https://finestresullarte.info/en/news/florence-restoration-of-the-cornacchini-gate-to-which-an-ancient-legend-is-linked-kicks-off">Finestre sull'Arte: Restoration of the Cornacchini gate</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Orsanmichele">Wikipedia: Orsanmichele</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Opificio_delle_pietre_dure">Wikipedia: Opificio delle pietre dure</a></li>
+    </ul>
+  </section>
+
+  <footer class="mono">
+    <a href="/">beforeyougo.art</a>
+    <a href="/florence/">Florence</a>
+  </footer>
+
+</div>
+<script>
+  document.querySelectorAll('.key').forEach(function (k) {
+    var b = k.querySelector('.toggle'), m = k.querySelector('.marked');
+    if (!b || !m) return;
+    b.addEventListener('click', function () {
+      var off = m.classList.toggle('plain');
+      b.textContent = off ? 'Show the numbers' : 'Hide the numbers';
+      b.setAttribute('aria-pressed', off ? 'true' : 'false');
+    });
+  });
+</script>
+</body>
+</html>
