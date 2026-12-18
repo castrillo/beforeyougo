@@ -73,6 +73,11 @@
     flex-wrap: wrap;
   }
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Before You Go">
+<script src="/offline.js" defer></script>
 </head>
 <body>
   <main>
@@ -82,7 +87,7 @@
   </main>
   <footer>
     <span>beforeyougo.art</span>
-    <span>An experiment</span>
+    <span>An experiment<span id="offline-status" aria-live="polite"></span></span>
   </footer>
 </body>
 </html>

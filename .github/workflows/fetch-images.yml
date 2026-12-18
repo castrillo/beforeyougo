@@ -2,14 +2,9 @@ name: Fetch images
 
 # Copies the images listed in img/sources.tsv from Wikimedia Commons into img/
 # so the site does not depend on Wikimedia at view time and works offline.
+# Run by hand from the Actions tab (it does not run on push).
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - img/sources.tsv
-      - scripts/fetch-images.sh
-      - .github/workflows/fetch-images.yml
 
 permissions:
   contents: write
