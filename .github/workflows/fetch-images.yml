@@ -1,0 +1,42 @@
+name: Fetch images
+
+# Copies the images listed in img/sources.tsv from Wikimedia Commons into img/
+# so the site does not depend on Wikimedia at view time and works offline.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - img/sources.tsv
+      - scripts/fetch-images.sh
+      - .github/workflows/fetch-images.yml
+
+permissions:
+  contents: write
+
+concurrency: fetch-images
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download missing images
+        id: fetch
+        continue-on-error: true
+        run: scripts/fetch-images.sh
+      - name: Commit new images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit."
+          else
+            git commit -m "Add local copies of images"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Report failures
+        if: steps.fetch.outcome == 'failure'
+        run: exit 1
