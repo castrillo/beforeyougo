@@ -3,7 +3,7 @@
 // opens with no connection. Nothing here needs editing when pages are added:
 // the list of what to save is found by following the site's own links.
 
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'beforeyougo-' + VERSION;
 const SEEDS = ['/', '/florence/', '/botticelli/', '/michelangelo/'];
 const IMAGE_HOSTS = ['commons.wikimedia.org', 'upload.wikimedia.org'];
@@ -15,9 +15,7 @@ self.addEventListener('install', () => self.skipWaiting());
 
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
-    for (const name of await caches.keys()) {
-      if (name.startsWith('beforeyougo-') && name !== CACHE) await caches.delete(name);
-    }
+    // Copies saved by an earlier version stay in use until this one is complete.
     await self.clients.claim();
     await crawl(true);
   })());
@@ -111,7 +109,7 @@ async function doCrawl(force) {
       html = await copy.clone().text();
       await cache.put(href, copy);
     } catch (e) {
-      const hit = await cache.match(href, MATCH);
+      const hit = await lookup(cache, href);
       if (hit) html = await hit.text();
     }
     if (html == null) { failed.push(href); continue; }
@@ -131,6 +129,8 @@ async function doCrawl(force) {
       const href = assets[next++];
       try {
         if (!(await cache.match(href, MATCH))) {
+          const older = await caches.match(href, MATCH);
+          if (older) { await cache.put(href, older); saved++; continue; }
           const sameOrigin = href.startsWith(origin + '/');
           const res = sameOrigin ? await fetch(href) : await fetchImage(href);
           if (!res.ok && res.type !== 'opaque') throw new Error('status ' + res.status);
@@ -157,9 +157,19 @@ async function doCrawl(force) {
   if (status.complete || !previous || !previous.complete || saved >= previous.saved) {
     await cache.put(STATUS_KEY, new Response(JSON.stringify(status), { headers: { 'Content-Type': 'application/json' } }));
     await broadcast(status);
+    if (status.complete) {
+      for (const name of await caches.keys()) {
+        if (name.startsWith('beforeyougo-') && name !== CACHE) await caches.delete(name);
+      }
+    }
   } else {
     await broadcast(previous);
   }
+}
+
+// Look in the current saved copy first, then in one left by an earlier version.
+async function lookup(cache, key) {
+  return (await cache.match(key, MATCH)) || (await caches.match(key, MATCH));
 }
 
 async function readStatus() {
@@ -202,7 +212,7 @@ self.addEventListener('fetch', (event) => {
 // connection is too slow to answer within a few seconds).
 async function pageFirstFromNetwork(req, key) {
   const cache = await caches.open(CACHE);
-  const hit = await cache.match(key, MATCH);
+  const hit = await lookup(cache, key);
   const live = fetch(req).then((res) => {
     if (res.ok) cache.put(key, clean(res.clone())).catch(() => {});
     return res;
@@ -222,7 +232,7 @@ async function pageFirstFromNetwork(req, key) {
 
 async function cacheFirst(req, key) {
   const cache = await caches.open(CACHE);
-  const hit = await cache.match(key, MATCH);
+  const hit = await lookup(cache, key);
   if (hit) return hit;
   const res = await fetch(req);
   if (res.ok || res.type === 'opaque') cache.put(key, clean(res.clone())).catch(() => {});
@@ -232,7 +242,7 @@ async function cacheFirst(req, key) {
 // Audio players ask for a file in byte ranges; answer those from the saved copy.
 async function ranged(req, key) {
   const cache = await caches.open(CACHE);
-  let full = await cache.match(key, MATCH);
+  let full = await lookup(cache, key);
   if (!full) {
     try {
       const res = await fetch(key);
