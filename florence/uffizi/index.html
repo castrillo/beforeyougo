@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Uffizi: ten works to find · Florence · Before You Go</title>
+<meta name="description" content="Ten works to find in the Uffizi, from Giotto to Artemisia Gentileschi, in the order they were made, and how each one reached the Medici collection.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1d1b18;
+    --muted: #6f685d;
+    --rule: #cfc6b6;
+    --accent: #9c3d22;
+    --card: #ece5d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --ink: #efe9dd;
+      --muted: #9a9284;
+      --rule: #3a362f;
+      --accent: #e08a66;
+      --card: #201d19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .mono {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-color: var(--accent); }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Top bar */
+  .top {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--rule);
+  }
+  .top a { text-decoration: none; }
+  .brand { font-style: italic; font-size: 1.05rem; }
+
+  /* Hero */
+  .hero { padding: clamp(2.5rem, 9vw, 5rem) 0 clamp(2rem, 6vw, 3.5rem); }
+  h1 {
+    font-size: clamp(3.5rem, 17vw, 7.5rem);
+    font-weight: 400; line-height: 0.95; letter-spacing: -0.02em;
+    margin: 0.5rem 0 1.75rem;
+  }
+  .lede {
+    font-size: clamp(1.3rem, 4.6vw, 1.7rem);
+    line-height: 1.35; margin: 0; text-wrap: pretty;
+  }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 2rem; }
+  .jump a { text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem; }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Sections */
+  section { padding: clamp(2rem, 7vw, 3.5rem) 0; border-top: 1px solid var(--rule); }
+  h2 {
+    font-size: clamp(1.7rem, 6vw, 2.3rem);
+    font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
+    margin: 0.35rem 0 1.5rem;
+  }
+  p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .note { color: var(--muted); font-size: 1rem; }
+
+  /* Top 5 entries */
+  .entry { padding: 2.25rem 0; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+  .entry:first-of-type { border-top: none; padding-top: 0; }
+  .entry:last-of-type { padding-bottom: 0; }
+  .entry-head { display: grid; grid-template-columns: auto 1fr; gap: 0.9rem; align-items: start; margin-bottom: 1.1rem; }
+  .num {
+    width: 2.4rem; height: 2.4rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.1rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1rem; font-weight: 600;
+  }
+  h3 { font-size: clamp(1.45rem, 5.4vw, 1.9rem); font-weight: 400; line-height: 1.15; margin: 0 0 0.35rem; }
+  .meta { margin: 0; line-height: 1.5; }
+  figure { margin: 0 0 1.1rem; }
+  .frame { background: var(--card); min-height: 8rem; }
+  figure img {
+    display: block; margin: 0 auto;
+    max-width: 100%; max-height: 85vh; width: auto; height: auto;
+  }
+  figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
+  .entry p:last-child { margin-bottom: 0; }
+  .back { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
+
+  /* Sources and footer */
+  .sources { font-size: 0.95rem; color: var(--muted); padding-left: 1.1rem; margin: 0; }
+  .sources li { margin-bottom: 0.4rem; }
+  footer {
+    border-top: 1px solid var(--rule); padding: 1.25rem 0 2.5rem;
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  footer a { text-decoration: none; }
+
+  /* Artist page */
+  h1 { font-size: clamp(2.6rem, 11.5vw, 5rem); line-height: 1; }
+  .crumb a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .crumb a:hover { color: var(--accent); border-color: var(--accent); }
+  .entry p strong { font-weight: 600; }
+  .focus { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  .focus li { padding: 0.45rem 0 0.45rem 1.4rem; border-top: 1px solid var(--rule); position: relative; font-size: 1.05rem; line-height: 1.45; }
+  .focus li:last-child { border-bottom: 1px solid var(--rule); }
+  .focus li::before { content: ""; position: absolute; left: 0.2rem; top: 1rem; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+  .label { margin: 1.6rem 0 0.6rem; }
+  .explore { font-size: 0.95rem; color: var(--muted); }
+
+  .jump { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; }
+  .jump a { text-decoration: none; border-bottom: none; padding-bottom: 0; font-size: 1.1rem; line-height: 1.3; color: var(--accent); }
+  .jump a::after { content: " \2193"; }
+  .jump a:hover { text-decoration: underline; color: var(--accent); }
+  .ends { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  @media (min-width: 40rem) { .jump { flex-direction: row; flex-wrap: wrap; gap: 0.6rem 2rem; } }
+  .scene p:last-child { margin-bottom: 0; }
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Before You Go">
+<script src="/offline.js" defer></script>
+</head>
+<body>
+<div class="wrap" id="top">
+
+  <header class="top">
+    <a class="brand" href="/">Before you go</a>
+    <span class="mono">The museum</span>
+  </header>
+
+  <div class="hero">
+    <div class="mono crumb"><a href="/florence/#uffizi">Florence</a> · Ten works, about 1300 to 1620</div>
+    <h1>The Uffizi</h1>
+    <p class="lede">Ten works to find, in the order they were made, and how each one ended up in a duke's office block.</p>
+    <nav class="jump" aria-label="On this page">
+      <a href="#giotto">Giotto</a>
+      <a href="#martini">Simone Martini</a>
+      <a href="#leonardo">Leonardo</a>
+      <a href="#piero">Piero della Francesca</a>
+      <a href="#botticelli">Botticelli</a>
+      <a href="#michelangelo">Michelangelo</a>
+      <a href="#raphael">Raphael</a>
+      <a href="#titian">Titian</a>
+      <a href="#caravaggio">Caravaggio</a>
+      <a href="#artemisia">Artemisia Gentileschi</a>
+    </nav>
+  </div>
+
+  <section id="scene" class="scene">
+    <div class="mono">Setting the scene</div>
+    <h2>A family's collection</h2>
+    <p>The Uffizi was built as offices for Duke Cosimo I, and the top floor became the gallery for what his family owned. <a href="/florence/corridor/">The page on the Vasari Corridor</a> tells that story. Almost everything here was bought, commissioned, inherited or taken by the Medici, and in 1737 the last of them left it all to the state on condition that nothing leave Florence.</p>
+    <p>The gallery holds thousands of works. These ten are in date order, which is close to the order of the rooms. The visit starts on the top floor with the gold-ground altarpieces and runs forward in time. Titian, Caravaggio and Artemisia Gentileschi are one floor down, on the way out.</p>
+    <p class="note">Room numbers are the ones the Uffizi listed in December 2026. Rooms are rearranged from time to time, so check the map on the day.</p>
+  </section>
+
+  <section id="works">
+    <div class="mono">Ten works, in order</div>
+    <h2>What to find</h2>
+
+    <article class="entry" id="giotto">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">1</div>
+        <div>
+          <h3>Giotto, Ognissanti Madonna</h3>
+          <p class="meta mono">About 1300–1310 · Tempera and gold on wood, 325 × 204 cm · Room A4</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img src="/img/madonna-di-ognissanti-by-giotto-800.jpg" alt="Giotto's Ognissanti Madonna: Mary and the Child on a marble throne with a pointed canopy, saints and angels on either side, on a gold ground"></div>
+        <figcaption>Painting in the public domain. Photograph via <a href="https://commons.wikimedia.org/wiki/File:Madonna_di_Ognissanti_by_Giotto.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> Mary sits as a queen on a marble throne with the Child on her knee. He blesses with one hand and holds a rolled scroll in the other. Saints crowd in behind, some half hidden by the throne. Two angels kneel in front with vases of roses and lilies.</p>
+
+      <p><strong>Why it matters.</strong> The panel is more than three meters tall, and the figures on it have weight. Giotto leaves the robes almost plain and models the bodies with light and shade, so that Mary's knees and shoulders push out toward you. The same room holds the big Madonnas of Cimabue and Duccio from the 1280s, where folds are drawn in gold lines. Turn from those to this one and you see the change. Florentine painters copied it for more than a century.</p>
+
+      <p><strong>How it got here.</strong> Giotto painted it for the church of Ognissanti in Florence, run by an order of friars. When the French closed the convents in 1810 it went to the Accademia. It has been in the Uffizi since 1919.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>Faces cut off by the sides of the throne</li>
+        <li>Mary's body under the plain dark robe</li>
+        <li>The colored marble inlay of the throne</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="/florence/marble/#north">a reading key to the throne, on the marble page</a> · <a href="https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded-by-angels-and-saints-ognissanti-maesta">the Uffizi's page on the painting</a></p>
+      <div class="ends">
+        <a class="back" href="#martini">Next: Simone Martini</a>
+      </div>
+    </article>
+
+    <article class="entry" id="martini">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">2</div>
+        <div>
+          <h3>Simone Martini and Lippo Memmi, Annunciation</h3>
+          <p class="meta mono">1333 · Tempera and gold on wood · Room A5</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="/img/simone-martini-and-lippo-memmi-the-annunciation-and-two-saints-wga15010-1000.jpg" alt="Simone Martini and Lippo Memmi's Annunciation: the angel Gabriel kneeling before the Virgin Mary on a gold ground, with a saint on each side under pointed arches"></div>
+        <figcaption>Painting in the public domain. Photograph from the Web Gallery of Art, via <a href="https://commons.wikimedia.org/wiki/File:Simone_Martini_and_Lippo_Memmi_-_The_Annunciation_and_Two_Saints_-_WGA15010.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> The angel Gabriel has just landed. His cloak is still flying and he holds an olive branch. His greeting to Mary runs across the gold in raised letters, from his mouth toward her ear. She pulls back and draws her cloak across herself, a finger still keeping her place in her book. A vase of lilies stands between them. A saint stands on each side: Ansanus, a patron of Siena, and a woman martyr whose name is disputed.</p>
+
+      <p><strong>Why it matters.</strong> This is the other road painting took in the 1300s. Giotto in Florence went for weight. Simone, in Siena, went for line, pattern and gold, and nobody did it better. The Uffizi calls it one of the great paintings of its century in Europe. The inscription names both painters, who were brothers-in-law and shared a workshop. Most scholars give the design and most of the painting to Simone.</p>
+
+      <p><strong>How it got here.</strong> It was made for an altar in Siena's cathedral. In 1799 the grand duke had it brought to Florence and sent Siena two later canvases in exchange. The frame is from the 1800s.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The words in relief on the gold</li>
+        <li>Mary's shoulder turning away</li>
+        <li>An olive branch where you expect a lily</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://uffizi.it/en/artworks/annunciation-with-st-margaret-and-st-ansanus">the Uffizi's page on the painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Simone_Martini_and_Lippo_Memmi_-_The_Annunciation_and_Two_Saints_-_WGA15010.jpg">the painting at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#giotto">Previous: Giotto</a>
+        <a class="back" href="#leonardo">Next: Leonardo</a>
+      </div>
+    </article>
+
+    <article class="entry" id="leonardo">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">3</div>
+        <div>
+          <h3>Leonardo da Vinci, Annunciation</h3>
+          <p class="meta mono">About 1472–1475 · Oil on wood, about 98 × 217 cm · Room A35</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="/img/leonardo-da-vinci-annunciazione-google-art-project-1400.jpg" alt="Leonardo's Annunciation: the angel Gabriel kneeling on a lawn at the left, the Virgin Mary seated at a carved lectern outside a house at the right, with trees and misty mountains behind"></div>
+        <figcaption>Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> The same subject as Simone Martini's, 140 years later. The gold is gone. Gabriel kneels on the grass of a walled garden and holds out a lily. Mary sits outside a house at a carved stone lectern, one hand on her book. Behind them dark trees stand against a pale distance.</p>
+
+      <p><strong>Why it matters.</strong> Leonardo was in his early twenties and still working in Verrocchio's shop. The interests of his whole life are already here. The angel casts a shadow on the lawn. His wings are taken from a bird of prey. The far landscape fades into haze the way real distance does. One thing looks wrong: Mary's right arm is too long. The usual explanation is that the panel hung above a side altar and was meant to be seen from below and from the right.</p>
+
+      <p><strong>How it got here.</strong> Nobody knows who ordered it. It came to the Uffizi in 1867 from a monastery church just outside Florence, labeled as a work by Ghirlandaio. It was recognized as Leonardo's two years later. The lectern has a Medici link: its design follows the tomb Verrocchio made for Piero de' Medici in San Lorenzo.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>Mary's arm, then again from the right</li>
+        <li>The angel's shadow on the grass</li>
+        <li>The haze over the far mountains</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="/florence/medici/">who the Medici were</a> · <a href="https://www.uffizi.it/en/artworks/annunciation">the Uffizi's page on the painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg">the painting at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#martini">Previous: Simone Martini</a>
+        <a class="back" href="#piero">Next: Piero della Francesca</a>
+      </div>
+    </article>
+
+    <article class="entry" id="piero">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">4</div>
+        <div>
+          <h3>Piero della Francesca, The Duke and Duchess of Urbino</h3>
+          <p class="meta mono">About 1473–1475 · Oil on wood, two panels of 47 × 33 cm</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="/img/piero-della-francesca-044-600.jpg" alt="Piero della Francesca's double portrait: Battista Sforza, pale and in profile facing right, and Federico da Montefeltro, in a red cap and coat and in profile facing left, with one wide landscape behind them both"></div>
+        <figcaption>Paintings in the public domain. Photograph from the Yorck Project, via <a href="https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_044.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> Two small panels that face each other. On the left is Battista Sforza, on the right her husband Federico da Montefeltro, a soldier for hire who ruled the hill town of Urbino. Both are in strict profile, like heads on coins. One landscape of hills and water runs behind both.</p>
+
+      <p><strong>Why it matters.</strong> It is among the best-known portraits of the 1400s, and it flatters no one. Piero paints Federico's warts, his wrinkles and the notch in his nose. The profile is also tactful, because it hides the damaged side of his face. Battista is as pale as wax. She died in 1472, and her portrait was most likely painted after her death. Federico became duke in 1474. She was never a duchess, whatever the title says. Piero joined the perspective he had learned in Florence to the fine detail of Flemish oil painting.</p>
+
+      <p><strong>How it got here.</strong> The last heiress of Urbino, Vittoria della Rovere, married Grand Duke Ferdinando II de' Medici, and her family's pictures came to Florence with her in the 1630s. <a href="#titian">Titian's Venus</a> came the same way.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>Her pale skin against his bronze</li>
+        <li>The landscape that joins the two panels</li>
+        <li>The backs: each rides a triumphal cart</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://uffizi.it/en/artworks/the-duke-and-duchess-of-urbino-federico-da-montefeltro-and-battista-sforza">the Uffizi's page on the portraits</a></p>
+      <div class="ends">
+        <a class="back" href="#leonardo">Previous: Leonardo</a>
+        <a class="back" href="#botticelli">Next: Botticelli</a>
+      </div>
+    </article>
+
+    <article class="entry" id="botticelli">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">5</div>
+        <div>
+          <h3>Sandro Botticelli, Primavera and The Birth of Venus</h3>
+          <p class="meta mono">About 1480 and about 1485 · Tempera on wood and on canvas</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="/img/sandro-botticelli-la-nascita-di-venere-google-art-project-edited-1200.jpg" alt="Botticelli's Birth of Venus: Venus standing on a shell at the edge of the sea, blown ashore by two winds, with a woman on the shore holding out a cloak"></div>
+        <figcaption>Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p>The two most famous pictures in the building hang together, and the crowd will show you where. Both put Venus, the goddess of love, at the center, and both were in a Medici villa by 1550. This site already reads them figure by figure, so they share one entry here.</p>
+
+      <a class="closer" href="/florence/botticelli/">Look closer at the Two Venuses</a>
+
+      <p class="explore" style="margin-top: 1.1rem;">Explore: <a href="/botticelli/">Botticelli's life in five works</a>, three of which hang in the same rooms: Fortitude, the Adoration of the Magi and the Cestello Annunciation</p>
+      <div class="ends">
+        <a class="back" href="#piero">Previous: Piero della Francesca</a>
+        <a class="back" href="#michelangelo">Next: Michelangelo</a>
+      </div>
+    </article>
+
+    <article class="entry" id="michelangelo">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">6</div>
+        <div>
+          <h3>Michelangelo, Doni Tondo</h3>
+          <p class="meta mono">About 1505–1507 · Tempera and oil on wood, 120 cm across · Room A38</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="/img/tondo-doni-por-miguel-angel-1000.jpg" alt="Michelangelo's Doni Tondo: a round painting of Mary seated on the ground, twisting to reach the Child held by Joseph behind her, with nude young men along a wall in the background"></div>
+        <figcaption>Painting in the public domain. Photograph via <a href="https://commons.wikimedia.org/wiki/File:Tondo_Doni,_por_Miguel_%C3%81ngel.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> A round picture of the Holy Family. Mary sits on the ground and twists back over her shoulder as the Child passes between her and Joseph. Behind a low wall the boy John the Baptist looks up at them. Further back, five nude young men lounge along a ledge. Nobody is sure what they mean. One reading is that they stand for the world before Christ.</p>
+
+      <p><strong>Why it matters.</strong> It is the only finished panel painting by Michelangelo that survives. He had unveiled <a href="/florence/david/">David</a> a year or two before, and he paints like a sculptor: hard edges, bare muscular arms, three bodies locked into one block. The poses borrow from ancient statues, among them the Laocoön, dug up in Rome in January 1506. The sharp, shifting colors return a few years later on the Sistine ceiling.</p>
+
+      <p><strong>How it got here.</strong> The merchant Agnolo Doni ordered it after his marriage to Maddalena Strozzi in 1504, perhaps for the birth of their daughter in 1507. Vasari tells that Doni tried to pay 40 ducats instead of the 70 asked, and that Michelangelo made him pay double. The Medici owned it by 1594 and it was in the Uffizi by 1635. The frame is the original.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>Mary's bare arm and turning shoulders</li>
+        <li>The Strozzi half moons carved in the frame</li>
+        <li>Raphael's portraits of the Doni, hung alongside</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="/florence/david/">look closer at David</a> · <a href="/michelangelo/">Michelangelo's life in five works</a> · <a href="https://uffizi.it/en/artworks/holy-family-known-as-the-doni-tondo">the Uffizi's page on the painting</a></p>
+      <div class="ends">
+        <a class="back" href="#botticelli">Previous: Botticelli</a>
+        <a class="back" href="#raphael">Next: Raphael</a>
+      </div>
+    </article>
+
+    <article class="entry" id="raphael">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">7</div>
+        <div>
+          <h3>Raphael, Madonna of the Goldfinch</h3>
+          <p class="meta mono">About 1505–1506 · Oil on wood, 107 × 77 cm · Room A38</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="/img/raffaello-sanzio-madonna-del-cardellino-google-art-project-800.jpg" alt="Raphael's Madonna of the Goldfinch: Mary seated in a landscape with a book, the child Jesus and the young John the Baptist at her knees, John holding out a small bird"></div>
+        <figcaption>Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio_-_Madonna_del_Cardellino_-_Google_Art_Project.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> Mary sits in a meadow with a book. At her knees the boy John the Baptist holds out a goldfinch, and the child Jesus reaches to stroke it. The bird stood for the death that was coming to him: in legend it got its red face from a drop of his blood.</p>
+
+      <p><strong>Why it matters.</strong> Raphael came to Florence in 1504, aged about 21, to learn from the two older men working there. This picture shows what he took. The three figures form a pyramid, an idea from Leonardo. So is the soft haze that melts the hills into the sky. The solid, sculptural children owe something to Michelangelo. What Raphael adds is calm. It hangs in the same room as the Doni Tondo, painted in the same city in the same years, and the two could hardly be less alike.</p>
+
+      <p><strong>How it got here.</strong> He painted it for the wedding of his friend Lorenzo Nasi in February 1506. In the 1540s a landslide brought the Nasi house down and the panel broke into seventeen pieces. They were pieced back together and painted over. It was in a Medici cardinal's collection by 1647. A restoration finished in 2008 took off centuries of overpaint.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The goldfinch between the two boys' hands</li>
+        <li>The triangle the three figures make</li>
+        <li>Hills fading to blue behind Mary</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://www.uffizi.it/en/artworks/mary-christ-and-the-young-john-the-baptist-known-as-the-madonna-of-the-goldfinch">the Uffizi's page on the painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio_-_Madonna_del_Cardellino_-_Google_Art_Project.jpg">the painting at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#michelangelo">Previous: Michelangelo</a>
+        <a class="back" href="#titian">Next: Titian</a>
+      </div>
+    </article>
+
+    <article class="entry" id="titian">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">8</div>
+        <div>
+          <h3>Titian, Venus of Urbino</h3>
+          <p class="meta mono">1538 · Oil on canvas, 119 × 165 cm · Room D22</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="/img/tiziano-venere-di-urbino-google-art-project-1200.jpg" alt="Titian's Venus of Urbino: a nude woman reclining on a bed and looking at the viewer, a small dog asleep at her feet, two maids at a chest in the room behind"></div>
+        <figcaption>Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> A young woman lies naked on a bed in a rich Venetian house and looks straight at you. She holds a bunch of roses. A small dog sleeps at her feet. Behind her two maids are busy at a painted chest, one with a gold and blue dress over her shoulder. A pot of myrtle stands on the windowsill.</p>
+
+      <p><strong>Why it matters.</strong> The pose comes from a sleeping Venus that Titian had helped finish in Venice almost thirty years earlier. Here he wakes her up and brings her indoors. Her gaze is the difference, and it set the pattern for the reclining nude for centuries. Manet's <em>Olympia</em> of 1863 answers it directly. The details point to marriage: roses and myrtle belong to Venus, the dog stands for fidelity, and the maids are getting out a wedding dress. The man who bought it called it simply "the nude woman".</p>
+
+      <p><strong>How it got here.</strong> Guidobaldo della Rovere of Urbino bought it from Titian in 1538. It came to Florence a century later with the same dowry as <a href="#piero">Piero's two portraits</a>. For many years it hung in the Uffizi's showpiece room, the Tribuna, near an ancient marble Venus.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>Her eyes, which meet yours</li>
+        <li>The sleeping dog</li>
+        <li>The maid kneeling at the chest</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://www.uffizi.it/en/artworks/venus-urbino-titian">the Uffizi's page on the painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg">the painting at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#raphael">Previous: Raphael</a>
+        <a class="back" href="#caravaggio">Next: Caravaggio</a>
+      </div>
+    </article>
+
+    <article class="entry" id="caravaggio">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">9</div>
+        <div>
+          <h3>Caravaggio, Medusa</h3>
+          <p class="meta mono">About 1597–1598 · Oil on canvas over a wooden shield, 60 × 55 cm</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="/img/caravaggio-medusa-google-art-project-800.jpg" alt="Caravaggio's Medusa: a severed head with snakes for hair, mouth open in a scream and blood streaming from the neck, painted on a round shield with a green ground"></div>
+        <figcaption>Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Caravaggio_-_Medusa_-_Google_Art_Project.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> A real parade shield, round and bulging, with a head painted on it. This is Medusa, the monster of Greek myth whose look turned people to stone. The hero Perseus cut off her head, using a polished shield as a mirror so that he never met her eyes. Caravaggio paints the second after the blow. The eyes are wide, the mouth is open, the snakes are still moving and blood pours from the neck.</p>
+
+      <p><strong>Why it matters.</strong> Sixty years separate this from Titian, and the mood of painting has changed: hard light, a dark ground, and a moment of violence caught as it happens. The shield bulges toward you, yet he paints the head and its cast shadow so well that the curve seems to disappear. The face is commonly said to be his own, studied in a mirror. The subject also took on Leonardo, who was said to have painted a monster on a shield as a young man.</p>
+
+      <p><strong>How it got here.</strong> Cardinal del Monte, Caravaggio's patron and the Medici's man in Rome, gave it to Grand Duke Ferdinando I in 1598. It went to the armory. For years it was shown with a suit of Persian armor, on a dummy seated on a wooden horse.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The shadow that flattens the curve</li>
+        <li>Eyes looking down and away from you</li>
+        <li>His gentler Bacchus, in the rooms nearby</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://artsandculture.google.com/asset/medusa/FAFPqU12CekL8Q">the Uffizi's entry on Google Arts and Culture</a> · <a href="https://commons.wikimedia.org/wiki/File:Caravaggio_-_Medusa_-_Google_Art_Project.jpg">the painting at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#titian">Previous: Titian</a>
+        <a class="back" href="#artemisia">Next: Artemisia Gentileschi</a>
+      </div>
+    </article>
+
+    <article class="entry" id="artemisia">
+      <div class="entry-head">
+        <div class="num" aria-hidden="true">10</div>
+        <div>
+          <h3>Artemisia Gentileschi, Judith Beheading Holofernes</h3>
+          <p class="meta mono">About 1620 · Oil on canvas, 146.5 × 108 cm · Room D29</p>
+        </div>
+      </div>
+
+      <figure>
+        <div class="frame"><img loading="lazy" src="/img/artemisia-gentileschi-giuditta-decapita-oloferne-google-art-project-adjust-800.jpg" alt="Artemisia Gentileschi's Judith Beheading Holofernes: two women holding a man down on a bed, one of them cutting through his neck with a sword"></div>
+        <figcaption>Painting in the public domain. Photograph from Google Art Project, via <a href="https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_-_Giuditta_decapita_Oloferne_-_Google_Art_Project-Adjust.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> A story from the Bible. An enemy general, Holofernes, is besieging a Jewish town. Judith, a widow of the town, goes to his tent, waits until he is drunk and cuts off his head with his own sword. Artemisia shows the act half done. Judith saws, her maid pins him down, and blood runs down the white sheets and spits onto Judith's dress.</p>
+
+      <p><strong>Why it matters.</strong> The darkness and the violence come from Caravaggio, who had painted the same scene twenty years before. Artemisia makes it harder to look at. Her Judith is a strong woman doing heavy work with her sleeves pushed up, and the maid is a full partner. Artemisia spent seven years in Florence and was the first woman admitted to its academy of art. The picture is often read through her own life: as a teenager in Rome she was raped by a painter, who was tried and convicted in 1612. Some historians warn against seeing only that.</p>
+
+      <p><strong>How it got here.</strong> Grand Duke Cosimo II agreed to buy it and died in 1621, soon after it was finished. She was paid late, and only with help from her friend Galileo. The court found it too brutal to hang in the gallery. It was at the Pitti Palace by 1638 and came to the Uffizi in 1774.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>Three pairs of arms meeting at the center</li>
+        <li>The maid's weight on his chest</li>
+        <li>Blood on Judith's gold dress</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://uffizi.it/en/artworks/judith-beheading-holofernes">the Uffizi's page on the painting</a> · <a href="https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_-_Giuditta_decapita_Oloferne_-_Google_Art_Project-Adjust.jpg">the painting at full size</a></p>
+      <div class="ends">
+        <a class="back" href="#caravaggio">Previous: Caravaggio</a>
+        <a class="back" href="#top">Back to the top</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="sources">
+    <div class="mono">Where the facts come from</div>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://www.uffizi.it/en/artworks/virgin-and-child-enthroned-surrounded-by-angels-and-saints-ognissanti-maesta">Uffizi Galleries: Ognissanti Maestà, Giotto</a></li>
+      <li><a href="https://artsandculture.google.com/asset/the-ognissanti-madonna/OgE-RDjvff-y6g">Uffizi on Google Arts and Culture: The Ognissanti Madonna</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Ognissanti_Madonna">Wikipedia: Ognissanti Madonna</a></li>
+      <li><a href="https://uffizi.it/en/artworks/annunciation-with-st-margaret-and-st-ansanus">Uffizi Galleries: Annunciation, Simone Martini and Lippo Memmi</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Annunciation_with_St._Margaret_and_St._Ansanus">Wikipedia: Annunciation with St. Margaret and St. Ansanus</a></li>
+      <li><a href="https://www.uffizi.it/en/artworks/annunciation">Uffizi Galleries: Annunciation, Leonardo da Vinci</a></li>
+      <li><a href="https://artsandculture.google.com/asset/annunciation/sAErNLFH1KFYmw">Uffizi on Google Arts and Culture: Annunciation, Leonardo da Vinci</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Annunciation_(Leonardo)">Wikipedia: Annunciation (Leonardo)</a></li>
+      <li><a href="https://uffizi.it/en/artworks/the-duke-and-duchess-of-urbino-federico-da-montefeltro-and-battista-sforza">Uffizi Galleries: The Duke and Duchess of Urbino, Piero della Francesca</a></li>
+      <li><a href="https://artsandculture.google.com/asset/7wFMxQJ2RPz78Q">Uffizi on Google Arts and Culture: Portraits of the Duke and Duchess of Urbino</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Diptych_of_Federico_da_Montefeltro_and_Battista_Sforza">Wikipedia: Diptych of Federico da Montefeltro and Battista Sforza</a></li>
+      <li><a href="https://uffizi.it/en/artworks/holy-family-known-as-the-doni-tondo">Uffizi Galleries: Doni Tondo, Michelangelo</a></li>
+      <li><a href="https://artsandculture.google.com/asset/doni-tondo/mwEx1TY1xbJCwg">Uffizi on Google Arts and Culture: Doni Tondo</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Doni_Tondo">Wikipedia: Doni Tondo</a></li>
+      <li><a href="https://www.finestresullarte.info/en/works-and-artists/michelangelo-s-tondo-doni-origins-and-significance-of-one-of-the-greatest-masterpieces-in-art-history">Finestre sull'Arte: Michelangelo's Tondo Doni</a></li>
+      <li><a href="https://www.uffizi.it/en/artworks/mary-christ-and-the-young-john-the-baptist-known-as-the-madonna-of-the-goldfinch">Uffizi Galleries: Madonna of the Goldfinch, Raphael</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Madonna_del_Cardellino">Wikipedia: Madonna del Cardellino</a></li>
+      <li><a href="https://www.uffizi.it/en/artworks/venus-urbino-titian">Uffizi Galleries: Venus of Urbino, Titian</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Venus_of_Urbino">Wikipedia: Venus of Urbino</a></li>
+      <li><a href="https://artsandculture.google.com/asset/medusa/FAFPqU12CekL8Q">Uffizi on Google Arts and Culture: Medusa, Caravaggio</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Medusa_(Caravaggio)">Wikipedia: Medusa (Caravaggio)</a></li>
+      <li><a href="https://uffizi.it/en/artworks/judith-beheading-holofernes">Uffizi Galleries: Judith Beheading Holofernes, Artemisia Gentileschi</a></li>
+      <li><a href="https://artsandculture.google.com/asset/judith-and-holofernes/oQF3gDEYNkutBA">Uffizi on Google Arts and Culture: Judith and Holofernes</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Judith_Slaying_Holofernes_(Artemisia_Gentileschi,_Florence)">Wikipedia: Judith Slaying Holofernes (Artemisia Gentileschi, Florence)</a></li>
+    </ul>
+  </section>
+
+  <footer class="mono">
+    <a href="/">beforeyougo.art</a>
+    <a href="/florence/">Florence</a>
+  </footer>
+
+</div>
+</body>
+</html>
