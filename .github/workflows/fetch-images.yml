@@ -29,8 +29,8 @@ jobs:
             echo "Nothing new to commit."
           else
             git commit -m "Add local copies of images"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
           fi
       - name: Report failures
         if: steps.fetch.outcome == 'failure'
