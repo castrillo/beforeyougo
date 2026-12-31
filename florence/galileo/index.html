@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Look closer: Galileo and the sea, Museo Galileo · Florence · Before You Go</title>
+<meta name="description" content="Seven instruments in the Museo Galileo, Florence, explained: an astrolabe, globes, a world map, an admiral's sea atlas, and Galileo's attempt to find longitude from the moons of Jupiter.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1d1b18;
+    --muted: #6f685d;
+    --rule: #cfc6b6;
+    --accent: #9c3d22;
+    --card: #ece5d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --ink: #efe9dd;
+      --muted: #9a9284;
+      --rule: #3a362f;
+      --accent: #e08a66;
+      --card: #201d19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .mono {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-color: var(--accent); }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Top bar */
+  .top {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--rule);
+  }
+  .top a { text-decoration: none; }
+  .brand { font-style: italic; font-size: 1.05rem; }
+
+  /* Hero */
+  .hero { padding: clamp(2.5rem, 9vw, 5rem) 0 clamp(2rem, 6vw, 3.5rem); }
+  h1 {
+    font-size: clamp(3.5rem, 17vw, 7.5rem);
+    font-weight: 400; line-height: 0.95; letter-spacing: -0.02em;
+    margin: 0.5rem 0 1.75rem;
+  }
+  .lede {
+    font-size: clamp(1.3rem, 4.6vw, 1.7rem);
+    line-height: 1.35; margin: 0; text-wrap: pretty;
+  }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 2rem; }
+  .jump a { text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem; }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Sections */
+  section { padding: clamp(2rem, 7vw, 3.5rem) 0; border-top: 1px solid var(--rule); }
+  h2 {
+    font-size: clamp(1.7rem, 6vw, 2.3rem);
+    font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
+    margin: 0.35rem 0 1.5rem;
+  }
+  p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .note { color: var(--muted); font-size: 1rem; }
+
+  /* Top 5 entries */
+  .entry { padding: 2.25rem 0; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+  .entry:first-of-type { border-top: none; padding-top: 0; }
+  .entry:last-of-type { padding-bottom: 0; }
+  .entry-head { display: grid; grid-template-columns: auto 1fr; gap: 0.9rem; align-items: start; margin-bottom: 1.1rem; }
+  .num {
+    width: 2.4rem; height: 2.4rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.1rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1rem; font-weight: 600;
+  }
+  h3 { font-size: clamp(1.45rem, 5.4vw, 1.9rem); font-weight: 400; line-height: 1.15; margin: 0 0 0.35rem; }
+  .meta { margin: 0; line-height: 1.5; }
+  figure { margin: 0 0 1.1rem; }
+  .frame { background: var(--card); min-height: 8rem; }
+  figure img {
+    display: block; margin: 0 auto;
+    max-width: 100%; max-height: 85vh; width: auto; height: auto;
+  }
+  figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
+  .entry p:last-child { margin-bottom: 0; }
+  .back { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
+
+  /* Sources and footer */
+  .sources { font-size: 0.95rem; color: var(--muted); padding-left: 1.1rem; margin: 0; }
+  .sources li { margin-bottom: 0.4rem; }
+  footer {
+    border-top: 1px solid var(--rule); padding: 1.25rem 0 2.5rem;
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  footer a { text-decoration: none; }
+
+  /* Look-closer page */
+  h1 { font-size: clamp(2.6rem, 11.5vw, 5rem); line-height: 1; }
+  .crumb a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .crumb a:hover { color: var(--accent); border-color: var(--accent); }
+  .entry p strong { font-weight: 600; }
+  .focus { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  .focus li { padding: 0.45rem 0 0.45rem 1.4rem; border-top: 1px solid var(--rule); position: relative; font-size: 1.05rem; line-height: 1.45; }
+  .focus li:last-child { border-bottom: 1px solid var(--rule); }
+  .focus li::before { content: ""; position: absolute; left: 0.2rem; top: 1rem; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+  .label { margin: 1.6rem 0 0.6rem; }
+  .explore { font-size: 0.95rem; color: var(--muted); }
+
+  /* Reading key */
+  .key { margin: 1.75rem 0; padding: 1.1rem 1rem 1.2rem; background: var(--card); border-radius: 0.5rem; }
+  .key h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.4rem; line-height: 1.2; }
+  .key .note { margin: 0 0 0.9rem; }
+  .jump { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; }
+  .jump a { text-decoration: none; border-bottom: none; padding-bottom: 0; font-size: 1.1rem; line-height: 1.3; color: var(--accent); }
+  .jump a::after { content: " \2193"; }
+  .jump a:hover { text-decoration: underline; color: var(--accent); }
+  .ends { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  @media (min-width: 40rem) { .jump { flex-direction: row; gap: 2rem; } }
+  .marked { position: relative; display: block; background: var(--bg); min-height: 8rem; }
+  .marked img { display: block; width: 100%; height: auto; }
+  .marked .m {
+    position: absolute; transform: translate(-50%, -50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg); border: 1.5px solid var(--bg);
+    display: grid; place-items: center;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .marked.plain .m { display: none; }
+  .key figcaption { margin-top: 0.6rem; }
+  .toggle {
+    font: inherit; font-size: 0.85rem; color: var(--muted); background: none; cursor: pointer;
+    border: 1px solid var(--rule); border-radius: 0.4rem; padding: 0.3rem 0.7rem; margin-top: 0.75rem;
+  }
+  .toggle:hover { color: var(--accent); border-color: var(--accent); }
+  @media (min-width: 40rem) {
+    .marked .m { width: 1.75rem; height: 1.75rem; font-size: 0.85rem; }
+    .rings.two { columns: 2; column-gap: 1.5rem; }
+    .rings.two li { break-inside: avoid; }
+  }
+  .rings { list-style: none; margin: 1rem 0 0; padding: 0; counter-reset: ring; }
+  .rings li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; }
+  .rings li::before {
+    counter-increment: ring; content: counter(ring);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.05rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .rings li.c::before { counter-increment: none; content: ""; border-radius: 0.2rem; opacity: 0.45; }
+  .rings b { font-weight: 600; }
+  .rings span { color: var(--muted); }
+  @media (min-width: 40rem) {
+    .key { padding: 1.25rem 1.4rem 1.4rem; }
+    .key-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 1.25rem; align-items: center; }
+    .rings { margin-top: 0; }
+  }
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Before You Go">
+<script src="/offline.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="/">Before you go</a>
+    <span class="mono">Look closer</span>
+  </header>
+
+  <div class="hero">
+    <div class="mono crumb"><a href="/florence/">Florence</a> · Look closer</div>
+    <h1>Galileo and the sea</h1>
+    <p class="lede">Seven instruments from a city with no coast that wanted the oceans, and the place Galileo took among them.</p>
+    <nav class="jump" style="flex-direction: column; gap: 0.6rem;" aria-label="On this page">
+      <a href="#astrolabe">1. "Galileo's astrolabe"</a>
+      <a href="#arabic-globe">2. The Arabic celestial globe</a>
+      <a href="#santucci">3. Santucci's armillary sphere</a>
+      <a href="#coronelli">4. Coronelli's globes</a>
+      <a href="#homem">5. Lopo Homem's world map</a>
+      <a href="#dudley">6. Robert Dudley's instruments and sea atlas</a>
+      <a href="#jovilabe">7. The Jovilabe</a>
+    </nav>
+  </div>
+
+  <section id="instruments">
+    <div class="mono">In the Museo Galileo, beside the Uffizi</div>
+    <h2>Two numbers</h2>
+    <p>A sailor out of sight of land needs two numbers. Latitude says how far north or south the ship is, and it can be read from the Sun or the stars. Longitude says how far east or west, and for centuries nobody could measure it at sea.</p>
+    <p>The first six objects here model the sky, draw the Earth and measure latitude. The last one is Galileo's attempt at longitude. They follow the museum's room order, so the page works as a route.</p>
+    <p class="note">Background: <a href="/florence/sea/">how an inland city reached for the oceans</a>.</p>
+
+    <!-- 1 -->
+    <article class="entry" id="astrolabe">
+      <div class="entry-head">
+        <div class="num">1</div>
+        <div>
+          <h3>"Galileo's astrolabe"</h3>
+          <p class="meta mono">Florence, 1500s · Brass on a wooden table, 84 cm across · Room I</p>
+        </div>
+      </div>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>A flat model of the sky</h4>
+        <p class="note">Start with the plate underneath, then the cut-out disc that turns over it.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img src="/img/egnazio-danti-o-giovan-battista-giusti-astrolabio-960.jpg" alt="A large brass astrolabe lying on an eight-sided wooden table: an engraved brass plate, a cut-out disc of curling pointers over it, and a long brass bar across the middle, marked with numbers 1 to 7">
+            <span class="m" style="left: 72%; top: 48%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 29%; top: 48%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 44%; top: 63%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 57%; top: 18%;" aria-hidden="true">4</span>
+            <span class="m" style="left: 78%; top: 74%;" aria-hidden="true">5</span>
+            <span class="m" style="left: 44%; top: 86%;" aria-hidden="true">6</span>
+            <span class="m" style="left: 7%; top: 56%;" aria-hidden="true">7</span>
+          </div>
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Egnazio_danti_o_giovan_battista_giusti_(attr.),_astrolabio,_firenze,_XVI_sec.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>The plate.</b> <span>The sky as seen from one latitude: 43°40', Florence.</span></div></li>
+          <li><div><b>The star map.</b> <span>A cut-out disc that turns. Each curling tip marks a bright star.</span></div></li>
+          <li><div><b>The sighting rule.</b> <span>A bar you aim at a star or the Sun.</span></div></li>
+          <li><div><b>The sights.</b> <span>Two small plates on the bar to look through.</span></div></li>
+          <li><div><b>The calendar and zodiac.</b> <span>Rings that give the Sun's place on any date.</span></div></li>
+          <li><div><b>The wind names.</b> <span>Directions around the rim, like a compass face.</span></div></li>
+          <li><div><b>The table.</b> <span>Eight-sided wood, and it tilts.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>What you're looking at.</strong> An astrolabe is a flat, turning model of the sky. Most are hand-sized. This one is as wide as a small table, which made its scales finer to read. The museum once credited it to Egnazio Danti, the friar who painted the <a href="/florence/hall-of-maps/">Hall of Maps</a>. It now assigns it to the Florentine workshop behind the instruments signed by Giovanni Battista Giusti. It was kept in the Uffizi, and Galileo used it for his astronomical calculations, which gave it its nickname.</p>
+
+      <p><strong>How it works.</strong> An astrolabe turns one measurement into many answers.</p>
+
+      <div class="key">
+        <div class="mono">How it is used</div>
+        <h4>Telling the time from a star</h4>
+        <p class="note">One sighting, then the instrument does the rest.</p>
+        <ol class="rings">
+          <li><div><b>Sight.</b> <span>Aim the rule at a bright star and read how high it stands above the horizon, in degrees.</span></div></li>
+          <li><div><b>Turn.</b> <span>Rotate the star map until that star's pointer sits on the plate's line for that height.</span></div></li>
+          <li><div><b>Look.</b> <span>The instrument now copies the real sky at that moment.</span></div></li>
+          <li><div><b>Read.</b> <span>Find today's date on the calendar ring to get the Sun's place, then read the hour on the outer scale.</span></div></li>
+          <li><div><b>Predict.</b> <span>Run it backwards: set a date and hour, and see when any star rises, peaks or sets.</span></div></li>
+        </ol>
+        <p class="note" style="margin: 0.9rem 0 0;">The catch is the plate. It is right for one latitude only, so this astrolabe works in Florence and nowhere else. A ship changes latitude every day.</p>
+      </div>
+
+      <p><strong>The version that went to sea.</strong> In Room V there is a mariner's astrolabe, made by Francisco de Goes in Portugal in 1608. It is a heavy bronze ring, 19.7 cm across, with a degree scale and a sighting bar, and nothing else. It does one job: measuring how high the Sun stands. The sailor let a ray of sunlight pass through the hole in the front sight and land on the back one, then read the angle. The Sun's height at noon, checked against a table for the date, gives the ship's latitude.</p>
+
+      <p><strong>Why it matters for the story.</strong> Danti was cosmographer to Cosimo I, and in 1569 he published the first complete description of the astrolabe printed in Italy, dedicated to the future Ferdinando I. The Medici were collecting the mathematics of the sky a generation before Galileo arrived at court in 1610.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The cut-out star map: each small hook or flame tip is one named star</li>
+        <li>The size. Compare it with the hand-held astrolabes in the cases nearby</li>
+        <li>In Room V, the mariner's astrolabe: only half of its degree scale was ever engraved</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://catalogue.museogalileo.it/object/Astrolabe_n14.html">the museum's catalogue entry</a> · <a href="https://catalogue.museogalileo.it/multimedia/AstronomicalUsePlaneAstrolabeBis.html">the museum's video on using an astrolabe</a> · <a href="https://catalogue.museogalileo.it/object/MarinersAstrolabe.html">the mariner's astrolabe</a></p>
+      <div class="ends"><a class="back" href="#arabic-globe">Next: the Arabic celestial globe</a></div>
+    </article>
+
+    <!-- 2 -->
+    <article class="entry" id="arabic-globe">
+      <div class="entry-head">
+        <div class="num">2</div>
+        <div>
+          <h3>The Arabic celestial globe</h3>
+          <p class="meta mono">Valencia, 1085 · Brass globe, 22 cm across, on a later stand · Room II</p>
+        </div>
+      </div>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>The stars on a ball</h4>
+        <p class="note">Only the brass ball is from 1085. The rings and the stand came later.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img src="/img/globo-celeste-arabo-inv-2712-746.jpg" alt="A small brass globe engraved with human and animal figures, held in two brass rings on a turned wooden stand, marked with numbers 1 to 6">
+            <span class="m" style="left: 32%; top: 44%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 53%; top: 20%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 38%; top: 26%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 87%; top: 29%;" aria-hidden="true">4</span>
+            <span class="m" style="left: 28%; top: 11%;" aria-hidden="true">5</span>
+            <span class="m" style="left: 49%; top: 71%;" aria-hidden="true">6</span>
+          </div>
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Globo_celeste_arabo_inv.2712_IF_79685.jpg">Museo Galileo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>The brass ball.</b> <span>The only original part.</span></div></li>
+          <li><div><b>The figures.</b> <span>Constellations, with the stars set inside them.</span></div></li>
+          <li><div><b>The ticked bands.</b> <span>Great circles of the sky, divided into degrees.</span></div></li>
+          <li><div><b>The horizon ring.</b> <span>The flat ring. What is above it is in your sky.</span></div></li>
+          <li><div><b>The meridian ring.</b> <span>The upright ring the globe turns in.</span></div></li>
+          <li><div><b>The stand.</b> <span>Wood, and much younger than the globe.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>What you're looking at.</strong> The museum believes this is the oldest Arabic celestial globe in the world. Its inscription, in Arabic, says Ibrahim ibn Said al-Sahli made it in Valencia with his son Muhammad in year 478 of the Islamic calendar, which is 1085. Valencia was then a Muslim city in Spain. The maker also built astrolabes and worked in Toledo.</p>
+
+      <p><strong>How it works.</strong> A celestial globe is a map of the stars wrapped around a ball. The stars look as if they sit on a dome over our heads, so the globe shows that dome from the outside. This means every constellation is mirrored compared with the real sky.</p>
+
+      <p>To use one, tilt the globe so the pole sits as high above the horizon ring as your latitude. Then turn it. Whatever is above the ring is in your sky, and a star touching the ring is rising or setting. With the Sun's place for the date marked, you can read the hour at which any star will rise.</p>
+
+      <p><strong>Why it matters for the story.</strong> Greek star knowledge reached Europe largely through Arabic scholars, and this globe is that route in solid form. Navigators later steered by the same stars. It is not a Medici object. Ferdinando Meucci, director of Florence's natural history museum, bought and studied it in the second half of the 1800s.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The size. It is smaller than a football, and it is more than 900 years old</li>
+        <li>Figures that face the "wrong" way, because you are outside the sky looking in</li>
+        <li>The contrast between the old brass ball and the newer rings and stand</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://catalogue.museogalileo.it/object/CelestialGlobe_n14.html">the museum's catalogue entry</a> · <a href="https://artsandculture.google.com/asset/celestial-globe/PQGP3k5DKJK4tw">the globe on Google Arts &amp; Culture</a> · <a href="https://catalogue.museogalileo.it/multimedia/CelestialGlobeBis.html">the museum's video on reading a celestial globe</a></p>
+      <div class="ends"><a class="back" href="#astrolabe">Previous: the astrolabe</a><a class="back" href="#santucci">Next: Santucci's sphere</a></div>
+    </article>
+
+    <!-- 3 -->
+    <article class="entry" id="santucci">
+      <div class="entry-head">
+        <div class="num">3</div>
+        <div>
+          <h3>Santucci's armillary sphere</h3>
+          <p class="meta mono">Florence, 1588 to 1593 · Painted and gilded wood, with iron, 3.7 m tall · Room III</p>
+        </div>
+      </div>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>The universe, with the Earth in the middle</h4>
+        <p class="note">Start at the centre and work outwards.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img src="/img/antonio-santucci-sfera-armillare-01-960.jpg" alt="A gilded wooden sphere taller than a person, made of many nested rings inside a cage of hoops, standing on a carved gilded base, marked with numbers 1 to 6">
+            <span class="m" style="left: 48%; top: 44%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 59%; top: 29%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 34%; top: 22%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 83%; top: 41%;" aria-hidden="true">4</span>
+            <span class="m" style="left: 49%; top: 9%;" aria-hidden="true">5</span>
+            <span class="m" style="left: 35%; top: 83%;" aria-hidden="true">6</span>
+          </div>
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Antonio_santucci,_sfera_armillare,_firenze_1588-93,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>The Earth.</b> <span>A globe fixed at the very centre, deep inside.</span></div></li>
+          <li><div><b>The moving rings.</b> <span>Beechwood hoops that carry the planets and stars around it.</span></div></li>
+          <li><div><b>The cage.</b> <span>The outer hoops that hold everything.</span></div></li>
+          <li><div><b>The horizon band.</b> <span>The wide flat ring around the middle.</span></div></li>
+          <li><div><b>The ball and cross.</b> <span>The top of the machine.</span></div></li>
+          <li><div><b>The stand.</b> <span>Four sirens, heavily restored in the 1800s.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>What you're looking at.</strong> An armillary sphere is a skeleton model of the universe. The word comes from the Latin for bracelet, and each ring stands for one circle in the sky. Grand Duke Ferdinando I ordered this one from his cosmographer Antonio Santucci in 1588. It took five years and was set up in the mathematics room of the Uffizi. Santucci had made a smaller one for Philip II of Spain in 1582, now in the Escorial.</p>
+
+      <p><strong>How it works.</strong> The planet rings were first set by hand. Then someone turned an iron crank, and the whole sky revolved around the still Earth. This is the universe of Aristotle and Ptolemy, the ancient authorities: Earth in the middle, everything else circling it. Some rings carry Roman numerals for the "houses of the planets", used in astrology. The machine is now incomplete and some parts are mismatched.</p>
+
+      <p><strong>Why it matters for the story.</strong> This was the official picture of the universe at the Medici court, finished only 17 years before Galileo turned a telescope on Jupiter. Navigators worked from the same Earth-centred picture, and for finding your way it works: the sky does appear to turn around you. The small globe at the centre also shows lands that were still little known when it was painted.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The Earth globe. Walk around until you can see its painted coasts through the rings</li>
+        <li>The carved coats of arms, Medici and Lorraine together, for Ferdinando's marriage to Christine of Lorraine</li>
+        <li>The painted figure of God at the top, watching over the machine</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://catalogue.museogalileo.it/object/ArmillarySphere_n04.html">the museum's catalogue entry</a> · <a href="https://catalogue.museogalileo.it/multimedia/SantuccisSphereBis.html">the museum's video of the sphere in motion</a> · <a href="https://artsandculture.google.com/asset/armillary-sphere-antonio-santucci/ygGJaFnD9xaDrg?hl=en">the sphere on Google Arts &amp; Culture</a></p>
+      <div class="ends"><a class="back" href="#arabic-globe">Previous: the Arabic globe</a><a class="back" href="#coronelli">Next: Coronelli's globes</a></div>
+    </article>
+
+    <!-- 4 -->
+    <article class="entry" id="coronelli">
+      <div class="entry-head">
+        <div class="num">4</div>
+        <div>
+          <h3>Coronelli's globes</h3>
+          <p class="meta mono">Venice and Paris, 1688 to 1696 · Printed paper on wood and plaster, about 1.1 m and 47 cm across · Room IV</p>
+        </div>
+      </div>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>A printed sky</h4>
+        <p class="note">This is the large sky globe of 1692. Its partner, the Earth, is below.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img src="/img/vincenzo-coronelli-globo-celeste-1692-01-960.jpg" alt="A globe about a metre across covered in coloured constellation figures, sitting in a wide flat wooden ring on four turned legs, with a brass arc over the top and framed prints on the wall behind, marked with numbers 1 to 6">
+            <span class="m" style="left: 60%; top: 28%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 47%; top: 20%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 85%; top: 17%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 29%; top: 42%;" aria-hidden="true">4</span>
+            <span class="m" style="left: 79%; top: 67%;" aria-hidden="true">5</span>
+            <span class="m" style="left: 9%; top: 9%;" aria-hidden="true">6</span>
+          </div>
+          <figcaption>Celestial globe, Venice, 1692. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vincenzo_coronelli,_globo_celeste,_venezia_1692,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>The figures.</b> <span>Constellations, drawn as people and animals.</span></div></li>
+          <li><div><b>The seams.</b> <span>Faint lines where the paper strips meet.</span></div></li>
+          <li><div><b>The meridian ring.</b> <span>The brass arc the globe turns in.</span></div></li>
+          <li><div><b>The horizon ring.</b> <span>The wide flat ring, as on the 1085 globe.</span></div></li>
+          <li><div><b>The stand.</b> <span>Four turned legs.</span></div></li>
+          <li><div><b>On the wall.</b> <span>Printed strips for a globe, before gluing.</span></div></li>
+        </ol>
+      </div>
+
+      <figure>
+        <div class="frame"><img src="/img/vincenzo-coronelli-globo-terrestre-1688-01-960.jpg" alt="A large globe of the Earth in a flat ring, on a base of gilded lions" loading="lazy"></div>
+        <figcaption>Terrestrial globe, Venice, 1688. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vincenzo_coronelli,_globo_terrestre,_venezia_1688,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons</figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> Six globes by Vincenzo Coronelli (1650 to 1718), a Franciscan friar who was official cosmographer to the Republic of Venice. Globes were sold in pairs, one of the Earth and one of the sky. The large Venice pair is dedicated to the Republic and to Doge Francesco Morosini. The small pair, from 1696, is dedicated to King William III of England, and Coronelli thought the small Earth globe his best work.</p>
+
+      <p><strong>How it works.</strong> Coronelli did not paint each globe. He had the map engraved as long pointed strips called gores, printed them on paper, and glued them onto a wooden ball coated with papier-mâché and plaster. Printing meant the same globe could be made again and again. He explained the method in a book in 1693.</p>
+
+      <p>Nobody steered a ship with a globe this size. Globes were for planning, teaching and showing what you knew.</p>
+
+      <p><strong>Why it matters for the story.</strong> Set these beside the 1085 globe. In 600 years the sky globe went from a single brass ball for one patron to a printed product sold across Europe. The content grew too. Coronelli's sky carries 1,902 stars with names in Italian, Greek and Arabic, and he drew the star positions for the year 1700, a few years ahead. His Earth includes recent voyages such as Jacob Le Maire's. Coronelli also built two globes nearly four metres across for Louis XIV of France.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>A seam. Follow one gore from the equator to the pole</li>
+        <li>The southern sky, full of constellations the ancient Greeks never saw</li>
+        <li>The small 1696 pair, on stands with six twisted legs</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://catalogue.museogalileo.it/section/VincenzoCoronellisGlobes.html">the museum's page on Coronelli's globes</a> · <a href="https://catalogue.museogalileo.it/object/CelestialGlobe_n08.html">the 1692 celestial globe in the catalogue</a> · <a href="https://artsandculture.google.com/story/the-medici-collections-museo-galileo/FgVxwhsvcRUA8A?hl=en-GB">the Medici collections on Google Arts &amp; Culture</a></p>
+      <div class="ends"><a class="back" href="#santucci">Previous: Santucci's sphere</a><a class="back" href="#homem">Next: Lopo Homem's map</a></div>
+    </article>
+
+    <!-- 5 -->
+    <article class="entry" id="homem">
+      <div class="entry-head">
+        <div class="num">5</div>
+        <div>
+          <h3>Lopo Homem's world map</h3>
+          <p class="meta mono">Lisbon, 1554 · Ink and color on parchment, 2.24 m by 1.43 m · Room V, shown in facsimile</p>
+        </div>
+      </div>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>The world as Portugal's pilots knew it</h4>
+        <p class="note">Coasts first. The land behind them is mostly empty.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img src="/img/lopo-homem-world-map-1554-1500.jpg" alt="A hand-drawn world map on parchment with green coastlines, red and black Latin labels, small flags and shields, and several compass roses with lines radiating from them, marked with numbers 1 to 6">
+            <span class="m" style="left: 84%; top: 84%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 16%; top: 72%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 41%; top: 42%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 69%; top: 81%;" aria-hidden="true">4</span>
+            <span class="m" style="left: 81%; top: 62%;" aria-hidden="true">5</span>
+            <span class="m" style="left: 54%; top: 15%;" aria-hidden="true">6</span>
+          </div>
+          <figcaption>Lopo Homem, world map, 1554. Public domain, via <a href="https://commons.wikimedia.org/wiki/File:Lopo_Homem_world_map_1554.jpg">Wikimedia Commons</a></figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>The signature.</b> <span>Name and date, lower right.</span></div></li>
+          <li><div><b>"Terra Argentea".</b> <span>The Land of Silver: Argentina.</span></div></li>
+          <li><div><b>The coasts.</b> <span>Drawn in detail and crowded with names.</span></div></li>
+          <li><div><b>The compass roses.</b> <span>Lines fan out from each one in the compass directions.</span></div></li>
+          <li><div><b>The zones.</b> <span>Latin labels for the hot, mild and frozen belts of the Earth.</span></div></li>
+          <li><div><b>Flags and shields.</b> <span>Small markers for who ruled where.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>What you're looking at.</strong> One of the oldest Portuguese world maps to survive. Lopo Homem was cosmographer to the Portuguese crown, and this sheet shows the edge of the known world in the mid-1500s as his country's pilots had traced it. The museum says it is the first map to show Argentina, under the name "Terra Argentea". The museum's catalogue lists the map on display in Room V as a facsimile.</p>
+
+      <p><strong>How it works.</strong> This is a sea chart, built from the reports of ships. A pilot recorded the direction he sailed, the distance he ran and the latitude he measured with an instrument like the mariner's astrolabe in this room. Mapmakers at home stitched those records into coastlines. This is why the coasts are sharp and the land behind them is empty. Latitude could be measured, so north-south positions were reliable. Longitude could not, so east-west distances on charts like this were estimates.</p>
+
+      <p><strong>Why it matters for the story.</strong> In 1554 Portugal held the best knowledge of the oceans. Cosimo I de' Medici collected Portuguese charts like this one to support his ambitions overseas. His son Ferdinando I went further and in 1592 founded a chart-making workshop in Livorno for his fleet, the Knights of St Stephen. Atlases from that workshop, signed by Giovanni Oliva, are shown nearby in facsimile.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The lower right corner, for the signature and date</li>
+        <li>South America: find "Terra Argentea"</li>
+        <li>How detailed the coasts are, and how empty the land behind them is</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://catalogue.museogalileo.it/object/Planisphere.html">the museum's catalogue entry</a> · <a href="https://catalogue.museogalileo.it/section/NauticalAtlases.html">the museum's nautical atlases</a> · <a href="https://commons.wikimedia.org/wiki/File:Lopo_Homem_world_map_1554_facsimile.jpg">the map at very large size</a></p>
+      <div class="ends"><a class="back" href="#coronelli">Previous: Coronelli's globes</a><a class="back" href="#dudley">Next: Robert Dudley</a></div>
+    </article>
+
+    <!-- 6 -->
+    <article class="entry" id="dudley">
+      <div class="entry-head">
+        <div class="num">6</div>
+        <div>
+          <h3>Robert Dudley's instruments and sea atlas</h3>
+          <p class="meta mono">Instruments: England, about 1575 to 1597, brass · Book: Florence, 1646 to 1647, shown in facsimile · Room V</p>
+        </div>
+      </div>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>One of Dudley's instruments</h4>
+        <p class="note">A brass disc for measuring angles at sea, made in London in 1597.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img src="/img/james-kynvyn-strumento-nautico-1597-960.jpg" alt="A round brass plate engraved with grids and a degree scale around its edge, with a brass rule pivoting at the centre and a hanging loop at the top, marked with numbers 1 to 5">
+            <span class="m" style="left: 50%; top: 7%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 10%; top: 33%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 26%; top: 64%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 70%; top: 69%;" aria-hidden="true">4</span>
+            <span class="m" style="left: 86%; top: 44%;" aria-hidden="true">5</span>
+          </div>
+          <figcaption>James Kynvyn, nautical instrument, London, 1597. Photo: <a href="https://commons.wikimedia.org/wiki/File:James_kynvyn,_strumento_nautico,_londra_1597.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>The loop.</b> <span>For hanging the disc so it stays upright.</span></div></li>
+          <li><div><b>The degree scale.</b> <span>All the way around the rim.</span></div></li>
+          <li><div><b>The rule.</b> <span>It pivots at the centre and points to the angle.</span></div></li>
+          <li><div><b>The grids.</b> <span>Engraved squares for working out results on the plate.</span></div></li>
+          <li><div><b>The signature.</b> <span>James Kynvyn's name and the year, 1597.</span></div></li>
+        </ol>
+      </div>
+
+      <figure>
+        <div class="frame"><img src="/img/dudley-western-mediterranean-1646-1280.jpg" alt="An engraved sea chart of the western Mediterranean with a compass rose, a grid of straight lines, a ship and a sea monster" loading="lazy"></div>
+        <figcaption>A chart from Dudley's <em>Dell'arcano del mare</em>, Florence, 1646: the Mediterranean from Gibraltar to Cartagena. Public domain, via <a href="https://commons.wikimedia.org/wiki/File:1646_map_of_the_Western_Mediterranean_and_Gibraltar_by_Robert_Dudley.jpg">Wikimedia Commons</a></figcaption>
+      </figure>
+
+      <p><strong>What you're looking at.</strong> The working kit of an English sea captain who became a Tuscan admiral. Robert Dudley was the son of the Earl of Leicester, Queen Elizabeth I's favourite. He led an expedition to the West Indies in 1594 and 1595. In 1605 an English court rejected his claim to his father's titles, and he left for good with his cousin Elizabeth Southwell. He settled in Florence and entered Medici service. His collection holds about twenty instruments, many by the best London makers of the day.</p>
+
+      <p><strong>How it works.</strong> Nearly everything in this case measures an angle. Some measure the angle between the horizon and the Sun or a star, which gives latitude. Others measure the angle between the ship's heading and north, which gives the course. The collection also includes devices for working out the tides.</p>
+
+      <p>The book puts it all together. <em>Dell'arcano del mare</em>, "The Secret of the Sea", was printed in three volumes, and the museum calls it the first sea atlas of the whole known world. It holds sea charts, instrument designs and proposals for better hull shapes. Its 130 maps were Dudley's own work, and they are an early use of Mercator's projection, the map grid on which a ship's steady compass course is a straight line. The museum shows a facsimile, open at a plate of Dudley's instrument designs.</p>
+
+      <p><strong>Why it matters for the story.</strong> Dudley is the link between the Medici and the sea. For the grand dukes he designed warships for the Livorno arsenal, worked on the harbour breakwater and drained the marshes between Pisa and the coast. He dedicated the atlas to Ferdinando II and left him the instruments. He died outside Florence in 1649. A landlocked capital produced the first world sea atlas because an English exile brought the knowledge with him.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The plate in the open book, then the real brass instruments beside it</li>
+        <li>Makers' names and dates engraved on the brass: Whitwell, Kynvyn, 1595, 1597</li>
+        <li>The size of the book page. This was a luxury object for a prince's library</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://catalogue.museogalileo.it/section/RobertDudleysInstruments.html">the museum's page on Dudley's instruments</a> · <a href="https://catalogue.museogalileo.it/object/RobertDudleyArcanoMareFacsimile.html">the atlas in the catalogue</a> · <a href="https://catalogue.museogalileo.it/biography/RobertDudleyDukeOfNorthumberland.html">the museum's biography of Dudley</a></p>
+      <div class="ends"><a class="back" href="#homem">Previous: Lopo Homem's map</a><a class="back" href="#jovilabe">Next: the Jovilabe</a></div>
+    </article>
+
+    <!-- 7 -->
+    <article class="entry" id="jovilabe">
+      <div class="entry-head">
+        <div class="num">7</div>
+        <div>
+          <h3>The Jovilabe</h3>
+          <p class="meta mono">Designed by Galileo; this one by an unknown maker, late 1600s · Brass, 40 cm by 19.5 cm · Room VII</p>
+        </div>
+      </div>
+
+      <div class="key">
+        <div class="mono">Reading key</div>
+        <h4>A calculator for the moons of Jupiter</h4>
+        <p class="note">Two discs joined by a rod, with tables of numbers around them.</p>
+        <figure style="margin: 0;">
+          <div class="marked">
+            <img src="/img/anonimo-giovilabio-inv-3178-960.jpg" alt="An upright brass plate with a large disc at the top engraved with parallel lines and concentric circles, a smaller disc below, a long brass arm joining them, and four tables of numbers, marked with numbers 1 to 5">
+            <span class="m" style="left: 63%; top: 33%;" aria-hidden="true">1</span>
+            <span class="m" style="left: 25%; top: 14%;" aria-hidden="true">2</span>
+            <span class="m" style="left: 39%; top: 67%;" aria-hidden="true">3</span>
+            <span class="m" style="left: 58%; top: 80%;" aria-hidden="true">4</span>
+            <span class="m" style="left: 23%; top: 58%;" aria-hidden="true">5</span>
+          </div>
+          <figcaption>Photo: <a href="https://commons.wikimedia.org/wiki/File:Anonimo,_giovilabio,_1650-1700_ca,_Museo_Galileo,_Florence,_Inv._3178,_224097.jpg">Zde</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</figcaption>
+        </figure>
+        <button class="toggle" type="button" aria-pressed="false">Hide the numbers</button>
+        <ol class="rings two">
+          <li><div><b>The grid.</b> <span>Upright lines one Jupiter-radius apart, with the four moons' orbits as circles.</span></div></li>
+          <li><div><b>The rim scale.</b> <span>It gives the correction for the Earth's own movement.</span></div></li>
+          <li><div><b>The rod.</b> <span>A movable arm linking the two discs.</span></div></li>
+          <li><div><b>The small disc.</b> <span>It sets where Jupiter and the Earth are around the Sun.</span></div></li>
+          <li><div><b>The tables.</b> <span>The average motion of each moon, in numbers.</span></div></li>
+        </ol>
+      </div>
+
+      <p><strong>What you're looking at.</strong> A brass calculator for the moons of Jupiter. "Jove" is Jupiter, and the name copies "astrolabe". Galileo found the four moons in January 1610 and named them after the Medici. He worked the calculator out as a diagram. This brass one was made after his death and came from the estate of Prince Leopoldo de' Medici.</p>
+
+      <p><strong>The problem it was meant to solve.</strong> Longitude is a time difference. The Earth turns 15 degrees every hour, so if you know the time at home and the time where you are, you know how far east or west you have gone. Local time is easy to get from the Sun. The time at home is the hard part, because in 1610 no clock kept time on a rolling ship.</p>
+
+      <p>Galileo's idea was to use a clock everyone could see. Jupiter's moons disappear into the planet's shadow and come out again on a strict timetable, and the event happens at the same instant for every observer on Earth. Print the timetable for one city, watch for the eclipse at sea, compare the two times, and you have your longitude.</p>
+
+      <p><strong>How it works.</strong> The moons look alike and their positions seem irregular, because we watch them from a moving Earth. The Jovilabe removes that problem.</p>
+
+      <div class="key">
+        <div class="mono">How it is used</div>
+        <h4>From a look through the telescope to a timetable</h4>
+        <ol class="rings">
+          <li><div><b>Estimate.</b> <span>Through the telescope, judge how far a moon sits from Jupiter, counted in Jupiter-radii.</span></div></li>
+          <li><div><b>Find.</b> <span>Take that distance on the grid. Where its line crosses a moon's orbit is where the moon is.</span></div></li>
+          <li><div><b>Set.</b> <span>Move the small disc to where Jupiter and the Earth are that day.</span></div></li>
+          <li><div><b>Correct.</b> <span>Read the correction on the rim. It turns what you saw from Earth into what you would see from the Sun, where the motion is regular.</span></div></li>
+        </ol>
+        <p class="note" style="margin: 0.9rem 0 0;">With the corrected positions, Galileo could build the timetable.</p>
+      </div>
+
+      <p><strong>Why it matters for the story.</strong> Galileo proposed the method in 1612 and offered it first to Spain and later to the Dutch Republic. Spain concluded that nobody could hold a telescope on Jupiter from a pitching deck. Galileo answered with a helmet that had a telescope fixed over one eye, and in September 1617 he tested a stabilised observing seat on a ship in the harbour of Livorno. It was never adopted at sea. On land it worked: by the late 1600s surveyors were using Jupiter's moons to fix longitudes and redraw maps.</p>
+
+      <p>In the same room are the only two surviving telescopes Galileo built, and the cracked lens, 38 mm wide, through which he first saw the moons.</p>
+
+      <div class="mono label">Focus on</div>
+      <ul class="focus">
+        <li>The four orbit circles on the grid, one per moon</li>
+        <li>The cracked lens in its ivory frame, which Galileo gave to Cosimo II</li>
+        <li>The longer telescope: wood wrapped in paper, 1.27 m long, magnifying about 20 times</li>
+      </ul>
+
+      <p class="explore">Explore: <a href="https://catalogue.museogalileo.it/object/Jovilabe.html">the museum's catalogue entry</a> · <a href="https://catalogue.museogalileo.it/multimedia/JovilabeBis.html">the museum's video on the Jovilabe</a> · <a href="https://www.rmg.co.uk/stories/blog/solving-longitude-jupiters-moons">Royal Museums Greenwich on longitude and Jupiter's moons</a></p>
+      <div class="ends"><a class="back" href="#dudley">Previous: Robert Dudley</a><a class="back" href="/florence/sea/">Background: the sea</a><a class="back" href="/florence/">Back to Florence</a></div>
+    </article>
+  </section>
+
+  <section id="sources">
+    <div class="mono">Where the facts come from</div>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://catalogue.museogalileo.it/object/Astrolabe_n14.html">Museo Galileo: Astrolabe, inv. 3361</a></li>
+      <li><a href="https://catalogue.museogalileo.it/multimedia/AstronomicalUsePlaneAstrolabeBis.html">Museo Galileo: Astronomical use of the plane astrolabe</a></li>
+      <li><a href="https://catalogue.museogalileo.it/object/MarinersAstrolabe.html">Museo Galileo: Mariner's astrolabe, inv. 1119</a></li>
+      <li><a href="https://catalogue.museogalileo.it/object/EgnazioDantiTrattatoUsoEtFabbricaAstrolabioFacsimile.html">Museo Galileo: Egnazio Danti's treatise on the astrolabe</a></li>
+      <li><a href="https://catalogue.museogalileo.it/object/CelestialGlobe_n14.html">Museo Galileo: Celestial globe, inv. 2712</a></li>
+      <li><a href="https://catalogue.museogalileo.it/multimedia/CelestialGlobeBis.html">Museo Galileo: Celestial globe (how it is read)</a></li>
+      <li><a href="https://catalogue.museogalileo.it/object/ArmillarySphere_n04.html">Museo Galileo: Armillary sphere, inv. 714</a></li>
+      <li><a href="https://catalogue.museogalileo.it/multimedia/SantuccisSphereBis.html">Museo Galileo: Santucci's sphere</a></li>
+      <li><a href="https://catalogue.museogalileo.it/section/VincenzoCoronellisGlobes.html">Museo Galileo: Vincenzo Coronelli's globes</a></li>
+      <li><a href="https://catalogue.museogalileo.it/object/CelestialGlobe_n08.html">Museo Galileo: Celestial globe, inv. 2366</a></li>
+      <li><a href="https://catalogue.museogalileo.it/object/TerrestrialGlobe_n08.html">Museo Galileo: Terrestrial globe, 1696</a></li>
+      <li><a href="https://catalogue.museogalileo.it/object/Planisphere.html">Museo Galileo: Planisphere, inv. 946</a></li>
+      <li><a href="https://catalogue.museogalileo.it/section/NauticalAtlases.html">Museo Galileo: Nautical atlases</a></li>
+      <li><a href="https://catalogue.museogalileo.it/section/RobertDudleysInstruments.html">Museo Galileo: Robert Dudley's instruments</a></li>
+      <li><a href="https://catalogue.museogalileo.it/object/NauticalInstrument.html">Museo Galileo: Nautical instrument, James Kynvyn, 1597</a></li>
+      <li><a href="https://catalogue.museogalileo.it/object/RobertDudleyArcanoMareFacsimile.html">Museo Galileo: Dell'arcano del mare</a></li>
+      <li><a href="https://catalogue.museogalileo.it/biography/RobertDudleyDukeOfNorthumberland.html">Museo Galileo: Robert Dudley, biography</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Robert_Dudley_(explorer)">Wikipedia: Robert Dudley (explorer)</a></li>
+      <li><a href="https://catalogue.museogalileo.it/object/Jovilabe.html">Museo Galileo: Jovilabe, inv. 3178</a></li>
+      <li><a href="https://catalogue.museogalileo.it/multimedia/JovilabeBis.html">Museo Galileo: Jovilabe (how it works)</a></li>
+      <li><a href="https://catalogue.museogalileo.it/indepth/GalileanMethodForDeterminingLongitude.html">Museo Galileo: Galilean method for determining the longitude</a></li>
+      <li><a href="https://catalogue.museogalileo.it/object/GalileosTelescope.html">Museo Galileo: Galileo's telescope, inv. 2427</a></li>
+      <li><a href="https://catalogue.museogalileo.it/object/GalileosObjectiveLens.html">Museo Galileo: Galileo's objective lens, inv. 2429</a></li>
+      <li><a href="https://artsandculture.google.com/story/the-medici-collections-museo-galileo/FgVxwhsvcRUA8A?hl=en-GB">Google Arts &amp; Culture: The Medici Collections at Museo Galileo</a></li>
+      <li><a href="https://www.rmg.co.uk/stories/blog/solving-longitude-jupiters-moons">Royal Museums Greenwich: Solving longitude, Jupiter's moons</a></li>
+      <li><a href="https://arxiv.org/pdf/2009.12778">European Longitude Prizes I: Longitude Determination in the Spanish Empire (arXiv)</a></li>
+      <li><a href="https://arxiv.org/html/2501.15884v1">Galileo Galilei and Satellite Navigation (arXiv)</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Galileo_Galilei">Wikipedia: Galileo Galilei</a></li>
+    </ul>
+  </section>
+
+  <footer class="mono">
+    <a href="/">beforeyougo.art</a>
+    <a href="/florence/">Florence</a>
+  </footer>
+
+</div>
+<script>
+  document.querySelectorAll('.key').forEach(function (k) {
+    var b = k.querySelector('.toggle'), m = k.querySelector('.marked');
+    if (!b || !m) return;
+    b.addEventListener('click', function () {
+      var off = m.classList.toggle('plain');
+      b.textContent = off ? 'Show the numbers' : 'Hide the numbers';
+      b.setAttribute('aria-pressed', off ? 'true' : 'false');
+    });
+  });
+</script>
+</body>
+</html>
