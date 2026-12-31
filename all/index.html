@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All pages · Before You Go</title>
+<meta name="description" content="Private index of every page on beforeyougo.art.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --ink: #1d1b18;
+    --muted: #6f685d;
+    --rule: #cfc6b6;
+    --accent: #9c3d22;
+    --card: #ece5d8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171512;
+      --ink: #efe9dd;
+      --muted: #9a9284;
+      --rule: #3a362f;
+      --accent: #e08a66;
+      --card: #201d19;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  .mono {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.18em; }
+  a:hover { text-decoration-color: var(--accent); }
+  .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Top bar */
+  .top {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--rule);
+  }
+  .top a { text-decoration: none; }
+  .brand { font-style: italic; font-size: 1.05rem; }
+
+  /* Hero */
+  .hero { padding: clamp(2.5rem, 9vw, 5rem) 0 clamp(2rem, 6vw, 3.5rem); }
+  h1 {
+    font-size: clamp(3.5rem, 17vw, 7.5rem);
+    font-weight: 400; line-height: 0.95; letter-spacing: -0.02em;
+    margin: 0.5rem 0 1.75rem;
+  }
+  .lede {
+    font-size: clamp(1.3rem, 4.6vw, 1.7rem);
+    line-height: 1.35; margin: 0; text-wrap: pretty;
+  }
+  .jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 2rem; }
+  .jump a { text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem; }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Sections */
+  section { padding: clamp(2rem, 7vw, 3.5rem) 0; border-top: 1px solid var(--rule); }
+  h2 {
+    font-size: clamp(1.7rem, 6vw, 2.3rem);
+    font-weight: 400; line-height: 1.1; letter-spacing: -0.01em;
+    margin: 0.35rem 0 1.5rem;
+  }
+  p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .note { color: var(--muted); font-size: 1rem; }
+
+  /* Top 5 entries */
+  .entry { padding: 2.25rem 0; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+  .entry:first-of-type { border-top: none; padding-top: 0; }
+  .entry:last-of-type { padding-bottom: 0; }
+  .entry-head { display: grid; grid-template-columns: auto 1fr; gap: 0.9rem; align-items: start; margin-bottom: 1.1rem; }
+  .num {
+    width: 2.4rem; height: 2.4rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.1rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1rem; font-weight: 600;
+  }
+  h3 { font-size: clamp(1.45rem, 5.4vw, 1.9rem); font-weight: 400; line-height: 1.15; margin: 0 0 0.35rem; }
+  .meta { margin: 0; line-height: 1.5; }
+  figure { margin: 0 0 1.1rem; }
+  .frame { background: var(--card); min-height: 8rem; }
+  figure img {
+    display: block; margin: 0 auto;
+    max-width: 100%; max-height: 85vh; width: auto; height: auto;
+  }
+  figcaption { font-size: 0.8rem; line-height: 1.45; color: var(--muted); margin-top: 0.5rem; }
+  .entry p:last-child { margin-bottom: 0; }
+  .back { display: inline-block; margin-top: 1rem; font-size: 0.95rem; color: var(--muted); }
+
+  /* Sources and footer */
+  .sources { font-size: 0.95rem; color: var(--muted); padding-left: 1.1rem; margin: 0; }
+  .sources li { margin-bottom: 0.4rem; }
+  footer {
+    border-top: 1px solid var(--rule); padding: 1.25rem 0 2.5rem;
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  footer a { text-decoration: none; }
+
+  /* Look-closer page */
+  h1 { font-size: clamp(2.6rem, 11.5vw, 5rem); line-height: 1; }
+  .crumb a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .crumb a:hover { color: var(--accent); border-color: var(--accent); }
+  .entry p strong { font-weight: 600; }
+  .focus { list-style: none; margin: 0 0 1.1em; padding: 0; }
+  .focus li { padding: 0.45rem 0 0.45rem 1.4rem; border-top: 1px solid var(--rule); position: relative; font-size: 1.05rem; line-height: 1.45; }
+  .focus li:last-child { border-bottom: 1px solid var(--rule); }
+  .focus li::before { content: ""; position: absolute; left: 0.2rem; top: 1rem; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+  .label { margin: 1.6rem 0 0.6rem; }
+  .explore { font-size: 0.95rem; color: var(--muted); }
+
+  /* Reading key */
+  .key { margin: 1.75rem 0; padding: 1.1rem 1rem 1.2rem; background: var(--card); border-radius: 0.5rem; }
+  .key h4 { font-size: 1.3rem; font-weight: 400; margin: 0.3rem 0 0.4rem; line-height: 1.2; }
+  .key .note { margin: 0 0 0.9rem; }
+  .jump { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.5rem; }
+  .jump a { text-decoration: none; border-bottom: none; padding-bottom: 0; font-size: 1.1rem; line-height: 1.3; color: var(--accent); }
+  .jump a::after { content: " \2193"; }
+  .jump a:hover { text-decoration: underline; color: var(--accent); }
+  .ends { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  @media (min-width: 40rem) { .jump { flex-direction: row; gap: 2rem; } }
+  .marked { position: relative; display: block; background: var(--bg); min-height: 8rem; }
+  .marked img { display: block; width: 100%; height: auto; }
+  .marked .m {
+    position: absolute; transform: translate(-50%, -50%);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%;
+    background: var(--accent); color: var(--bg); border: 1.5px solid var(--bg);
+    display: grid; place-items: center;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .marked.plain .m { display: none; }
+  .key figcaption { margin-top: 0.6rem; }
+  .toggle {
+    font: inherit; font-size: 0.85rem; color: var(--muted); background: none; cursor: pointer;
+    border: 1px solid var(--rule); border-radius: 0.4rem; padding: 0.3rem 0.7rem; margin-top: 0.75rem;
+  }
+  .toggle:hover { color: var(--accent); border-color: var(--accent); }
+  @media (min-width: 40rem) {
+    .marked .m { width: 1.75rem; height: 1.75rem; font-size: 0.85rem; }
+    .rings.two { columns: 2; column-gap: 1.5rem; }
+    .rings.two li { break-inside: avoid; }
+  }
+  .rings { list-style: none; margin: 1rem 0 0; padding: 0; counter-reset: ring; }
+  .rings li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0.6rem; padding: 0.4rem 0; font-size: 1rem; line-height: 1.4; }
+  .rings li::before {
+    counter-increment: ring; content: counter(ring);
+    width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: var(--bg);
+    display: grid; place-items: center; margin-top: 0.05rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 600;
+  }
+  .rings li.c::before { counter-increment: none; content: ""; border-radius: 0.2rem; opacity: 0.45; }
+  .rings b { font-weight: 600; }
+  .rings span { color: var(--muted); }
+  @media (min-width: 40rem) {
+    .key { padding: 1.25rem 1.4rem 1.4rem; }
+    .key-grid { display: grid; grid-template-columns: 6fr 5fr; gap: 1.25rem; align-items: center; }
+    .rings { margin-top: 0; }
+  }
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Before You Go">
+<script src="/offline.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="/">Before you go</a>
+    <span class="mono">Private index</span>
+  </header>
+
+  <div class="hero">
+    <div class="mono crumb">Not linked from the site</div>
+    <h1>All pages</h1>
+    <p class="lede">Every page on beforeyougo.art, including previews.</p>
+  </div>
+
+  <section>
+    <div class="mono">2 pages</div>
+    <h2>Start</h2>
+    <ul class="focus">
+      <li><a href="/">Landing page</a><br><span class="note">Before you go</span></li>
+      <li><a href="/florence/">Florence</a><br><span class="note">City guide: the story, the timeline and five things to see</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="mono">6 pages</div>
+    <h2>Florence: look closer</h2>
+    <ul class="focus">
+      <li><a href="/florence/hall-of-maps/">The Hall of Maps</a><br><span class="note">Palazzo Vecchio</span></li>
+      <li><a href="/florence/dome/">Brunelleschi's dome</a><br><span class="note">The cathedral</span></li>
+      <li><a href="/florence/botticelli/">Two Venuses</a><br><span class="note">Botticelli in the Uffizi</span></li>
+      <li><a href="/florence/david/">David</a><br><span class="note">Michelangelo in the Accademia</span></li>
+      <li><a href="/florence/corridor/">The Vasari Corridor</a><br><span class="note">The Uffizi and the walkway</span></li>
+      <li><a href="/florence/galileo/">Galileo and the sea</a><br><span class="note">Seven instruments in the Museo Galileo. Reached from The sea; no link from the Florence page</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="mono">5 pages</div>
+    <h2>Florence: background</h2>
+    <ul class="focus">
+      <li><a href="/florence/banking/">The bankers</a><br><span class="note">1200 to 1609</span></li>
+      <li><a href="/florence/cloth/">The cloth</a><br><span class="note">Wool and silk</span></li>
+      <li><a href="/florence/medici/">The Medici</a><br><span class="note">Three hundred years</span></li>
+      <li><a href="/florence/marble/">The marble</a><br><span class="note">The striped stone</span></li>
+      <li><a href="/florence/sea/">The sea</a><br><span class="note">1284 to 1649</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="mono">2 pages</div>
+    <h2>Artists</h2>
+    <ul class="focus">
+      <li><a href="/botticelli/">Sandro Botticelli</a><br><span class="note">Five paintings</span></li>
+      <li><a href="/michelangelo/">Michelangelo</a><br><span class="note">Five works</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="mono">2 pages</div>
+    <h2>Other</h2>
+    <ul class="focus">
+      <li><a href="/florence/story.mp3">Florence audio</a><br><span class="note">The three-minute story</span></li>
+      <li><a href="/florence/primavera/">Old Primavera address</a><br><span class="note">Forwards to Two Venuses</span></li>
+    </ul>
+  </section>
+
+  <footer class="mono">
+    <a href="/">beforeyougo.art</a>
+    <a href="/florence/">Florence</a>
+  </footer>
+
+</div>
+</body>
+</html>
